@@ -1,4 +1,4 @@
-// Purely decorative: a burst of sparkles when a card goes into the cart.
+// Purely decorative: a burst of blue Underworld flame (with a few embers) when a card goes into the cart.
 
 function sparkle(x, y) {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -12,6 +12,7 @@ function sparkle(x, y) {
     s.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
     s.style.setProperty('--dy', Math.sin(angle) * dist + 'px');
     s.style.fontSize = 10 + Math.random() * 10 + 'px';
+    if (i % 3 === 0) s.classList.add('ember');
     document.body.append(s);
     setTimeout(() => s.remove(), 900);
   }
