@@ -51,45 +51,56 @@ function printingLabel(card) {
   return `${f.Rarity || '?'} · ${f.Set || f['Set Code'] || ''} #${f['Set Number'] || ''}`;
 }
 
+// One line of a deck list: count, picture, name and a menu to pick which printing goes in the PDF.
+// Shared by "Deck to PDF" and "Meta decks"; `changed` redraws whichever list the row is in.
+function deckRowEl(row, changed) {
+  const select = el('select', { title: 'Which version of this card goes in the PDF' });
+  if (!row.chosen) select.append(el('option', { value: '', textContent: row.options.length ? 'Not found. Pick one…' : 'Not found' }));
+  for (const c of row.options) {
+    const label = row.exact ? printingLabel(c) : `${title(c)} - ${c.fields.Subname || ''} (${printingLabel(c)})`;
+    select.append(el('option', { value: c.id, textContent: label, selected: c === row.chosen }));
+  }
+  select.disabled = !row.options.length;
+  select.onchange = () => {
+    row.chosen = byId.get(select.value) || null;
+    if (row.chosen) deck.picks.set(row.key, row.chosen.id);
+    changed();
+  };
+  const img = el('img', { alt: '', src: row.chosen ? cardUrl(row.chosen.thumb) : 'icon.png' });
+  if (row.chosen) img.onclick = () => openViewer(row.chosen);
+  const card = row.chosen;
+  return el('div', { className: 'deck-row' + (card ? '' : ' missing') },
+    el('span', { className: 'qty', textContent: row.qty }), img,
+    el('div', { className: 'info' },
+      el('div', { textContent: card ? `${title(card)}${card.fields.Subname ? ' - ' + card.fields.Subname : ''}` : row.name }),
+      el('div', { className: 'sub', textContent: card ? card.fields.Set || '' : 'No card with this name and subtitle' })),
+    select);
+}
+
+function deckSummary(rows) {
+  const total = rows.reduce((n, r) => n + (r.chosen ? r.qty : 0), 0);
+  const missing = rows.filter((r) => !r.chosen);
+  const pages = Math.ceil(total / (LAYOUT.cols * LAYOUT.rows));
+  const parts = [];
+  if (rows.length) {
+    parts.push(`${total} card${total === 1 ? '' : 's'} on ${pages} page${pages === 1 ? '' : 's'}`);
+    if (missing.length) parts.push(' · ', el('span', { className: 'bad', textContent: `${missing.length} line${missing.length === 1 ? '' : 's'} not found (left out)` }));
+  }
+  return { total, parts };
+}
+
+const deckPdfCards = (rows) => rows.flatMap((r) => (r.chosen ? Array(r.qty).fill(r.chosen) : []));
+
 function renderDeck() {
   const list = $('deckList');
   const rows = deck.rows;
   if (!rows.length) {
     list.replaceChildren(el('div', { className: 'deck-empty', textContent: 'Paste a deck list and press "Find cards".' }));
   } else {
-    list.replaceChildren(...rows.map((row) => {
-      const select = el('select');
-      if (!row.chosen) select.append(el('option', { value: '', textContent: row.options.length ? 'Not found. Pick one…' : 'Not found' }));
-      for (const c of row.options) {
-        const label = row.exact ? printingLabel(c) : `${title(c)} - ${c.fields.Subname || ''} (${printingLabel(c)})`;
-        select.append(el('option', { value: c.id, textContent: label, selected: c === row.chosen }));
-      }
-      select.disabled = !row.options.length;
-      select.onchange = () => {
-        row.chosen = byId.get(select.value) || null;
-        if (row.chosen) deck.picks.set(row.key, row.chosen.id);
-        renderDeck();
-      };
-      const img = el('img', { alt: '', src: row.chosen ? cardUrl(row.chosen.thumb) : 'icon.png' });
-      if (row.chosen) img.onclick = () => openViewer(row.chosen);
-      const card = row.chosen;
-      return el('div', { className: 'deck-row' + (card ? '' : ' missing') },
-        el('span', { className: 'qty', textContent: row.qty }), img,
-        el('div', { className: 'info' },
-          el('div', { textContent: card ? `${title(card)}${card.fields.Subname ? ' - ' + card.fields.Subname : ''}` : row.name }),
-          el('div', { className: 'sub', textContent: card ? card.fields.Set || '' : 'No card with this name and subtitle' })),
-        select);
-    }));
+    list.replaceChildren(...rows.map((row) => deckRowEl(row, renderDeck)));
   }
-  const total = rows.reduce((n, r) => n + (r.chosen ? r.qty : 0), 0);
-  const missing = rows.filter((r) => !r.chosen);
-  const perPage = LAYOUT.cols * LAYOUT.rows;
-  const summary = $('deckSummary');
-  summary.replaceChildren();
-  if (rows.length) {
-    summary.append(`${total} card${total === 1 ? '' : 's'} on ${Math.ceil(total / perPage)} page${Math.ceil(total / perPage) === 1 ? '' : 's'}`);
-    if (missing.length) summary.append(' · ', el('span', { className: 'bad', textContent: `${missing.length} line${missing.length === 1 ? '' : 's'} not found (left out)` }));
-  }
+  const { total, parts } = deckSummary(rows);
+  $('deckSummary').replaceChildren(...parts);
   $('deckPdf').disabled = total === 0;
 }
 
@@ -181,8 +192,7 @@ async function makePdf(cards, btn, { outlines, backs }, fileLabel) {
 }
 
 function makeDeckPdf() {
-  const cards = deck.rows.flatMap((r) => (r.chosen ? Array(r.qty).fill(r.chosen) : []));
-  return makePdf(cards, $('deckPdf'), pdfOptions(), 'Deck');
+  return makePdf(deckPdfCards(deck.rows), $('deckPdf'), pdfOptions(), 'Deck');
 }
 
 function makeCartPdf() {
@@ -215,10 +225,11 @@ function initDeck() {
   $('deckFind').onclick = findDeckCards;
   $('deckPdf').onclick = makeDeckPdf;
   $('cartPdf').onclick = makeCartPdf;
-  // The PDF options show in both the deck window and the cart; keep each pair in step.
-  for (const [a, b] of [['deckOutlines', 'cartOutlines'], ['deckBacks', 'cartBacks']]) {
-    $(a).onchange = () => { $(b).checked = $(a).checked; };
-    $(b).onchange = () => { $(a).checked = $(b).checked; };
+  // The PDF options show in the deck window, the cart and Meta decks; keep each set in step.
+  for (const group of [['deckOutlines', 'cartOutlines', 'metaOutlines'], ['deckBacks', 'cartBacks', 'metaBacks']]) {
+    for (const id of group) {
+      $(id).onchange = () => { for (const other of group) $(other).checked = $(id).checked; };
+    }
   }
   if ($('deckText').value.trim()) findDeckCards();
   else renderDeck();

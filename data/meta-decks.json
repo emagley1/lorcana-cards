@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "updated": "2026-12-19",
+  "notes": "Starter lists: Core Constructed decks trending on Dreamborn this week (Set 14, Hyperia City). The strategy notes were written from the deck lists and will be replaced by the Grok bot's updates.",
+  "decks": [
+    {
+      "name": "Elinor Aggro",
+      "inks": [
+        "Amber",
+        "Emerald"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Aggro",
+      "tier": 1,
+      "source": "https://dreamborn.ink/decks/7TdJo13X54MqQiJ7dGa0",
+      "author": "Dan Arnold Lorcana",
+      "summary": "Amber/Emerald is the most-played colour pair in Core right now. This version floods the board with cheap characters and races for 20 lore.",
+      "strategy": {
+        "gamePlan": "Play a 1-cost character on turn 1 and keep adding cheap characters every turn so you are questing with several at once. Your opponent has to spend their turns answering your board instead of building their own.\n\nAround turns 4 and 5, Elinor - Renowned Diplomat, Dale - Ready for His Shot and the 4-cost Mickeys keep the pressure on. Lionheart and Pocahontas - Peacekeeper are the top of the curve for closing out the game.",
+        "mulligan": "Keep hands with at least two 1- or 2-cost characters. Put back 5- and 6-cost cards unless the rest of the hand is very cheap.",
+        "keyCards": [
+          "Elinor - Renowned Diplomat",
+          "Dale - Ready for His Shot",
+          "Grandmother Willow - Ancient Advisor",
+          "Mickey Mouse - Best in Town",
+          "Ursula - Deceiver"
+        ],
+        "tips": [
+          "Quest with almost everything early. This deck wins by being faster, not by trading characters.",
+          "Ink your extra high-cost cards early so the cheap ones stay in hand.",
+          "Against slow control decks, spread threats out rather than committing everything at once into a board wipe."
+        ]
+      },
+      "cards": [
+        "4 Mickey Mouse - Best in Town",
+        "4 Thomas - Wide-Eyed Recruit",
+        "4 Aurora - Holding Court",
+        "4 Pluto - Friendly Pooch",
+        "1 Finnick - Tiny Terror",
+        "1 Bobby Zimuruski - Spray Cheese Kid",
+        "4 Pocahontas - Guiding the Tribe",
+        "4 Mike Wazowski - Heroic Climber",
+        "3 David - Protective Snowboarder",
+        "4 Grandmother Willow - Ancient Advisor",
+        "2 Mowgli - Man Cub",
+        "4 Ursula - Deceiver",
+        "3 Nani - Stage Manager",
+        "4 Dale - Ready for His Shot",
+        "2 Mickey Mouse - Expedition Leader",
+        "3 Mickey Mouse - Amber Champion",
+        "4 Elinor - Renowned Diplomat",
+        "3 Pocahontas - Peacekeeper",
+        "2 Lionheart - Incumbent Mayor"
+      ]
+    },
+    {
+      "name": "Zootopia Detectives",
+      "inks": [
+        "Amber",
+        "Sapphire"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "tier": 1,
+      "source": "https://dreamborn.ink/decks/PdUtebfCGxef3WtboZK5",
+      "author": "Dan Arnold Lorcana",
+      "summary": "A Detective tribal deck built around Judy Hopps and Nick Wilde, among the top three decks in the current Core metagame reports.",
+      "strategy": {
+        "gamePlan": "Build a board of Detective characters (six different Judy Hopps, two Nick Wildes, Elisa Maza and the Zootopia officers) that work better together. Steady questing plus Sapphire's card flow lets you out-last aggro and out-pace control.\n\nBesties, Assemble! (1 cost) and The Horseman Strikes! (3 cost) are the only actions, for swinging the board when you fall behind.",
+        "mulligan": "Look for early Detectives such as Judy Hopps - Helpful Officer, Higgins - Undercover Officer and Nick Wilde - Providing Backup. One action card is fine to keep.",
+        "keyCards": [
+          "Judy Hopps - Uncovering Clues",
+          "Elisa Maza - Hardworking Detective",
+          "Judy Hopps - Always Vigilant",
+          "Nick Wilde - Toy Drive Officer",
+          "Judy Hopps - Lead Detective"
+        ],
+        "tips": [
+          "Count your Detectives before each turn. Many of the cards get better as the group grows.",
+          "Protect your best questers rather than racing when the opponent has a bigger board."
+        ]
+      },
+      "cards": [
+        "2 Judy Hopps - Helpful Officer",
+        "4 Higgins - Undercover Officer",
+        "3 Eilonwy - Princess of Llyr",
+        "4 Nick Wilde - Providing Backup",
+        "2 Hamm - Piggy Bank",
+        "2 Grandmother Willow - Ancient Advisor",
+        "2 Mowgli - Man Cub",
+        "4 Judy Hopps - Day Camp Instructor",
+        "2 Judy Hopps - On the Case",
+        "4 Nick Wilde - Toy Drive Officer",
+        "4 Elisa Maza - Hardworking Detective",
+        "4 Judy Hopps - Always Vigilant",
+        "2 Mickey Mouse - Expedition Leader",
+        "2 Belle - Snowfield Strategist",
+        "4 Judy Hopps - Uncovering Clues",
+        "3 Gaston - Superior Archer",
+        "3 Fangmeyer - Icy Officer",
+        "3 Judy Hopps - Lead Detective",
+        "3 Besties, Assemble!",
+        "3 The Horseman Strikes!"
+      ]
+    },
+    {
+      "name": "Amber/Amethyst Midrange",
+      "inks": [
+        "Amber",
+        "Amethyst"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "tier": 1,
+      "source": "https://dreamborn.ink/decks/Z3aU0vdGdSwwfdTo3Bt7",
+      "author": "Dan Arnold Lorcana",
+      "summary": "A sturdy midrange list with the Demona package, Hades and Isis Vanderchill, plus four copies of the new Merlin's Shop and Smithy location.",
+      "strategy": {
+        "gamePlan": "Spend the early turns on cheap characters (Luisa Madrigal - Pushing Through and Rafiki at 1, Hamm and Grandmother Willow at 2) and Merlin's Shop and Smithy. From turn 4 on, Isis Vanderchill, Hades and the Demonas take over with bigger bodies and more value.\n\nThe deck wins the long game: trade characters when it helps you, then quest with the threats your opponent can't remove.",
+        "mulligan": "Keep a 1-drop and a 2-drop, or Merlin's Shop and Smithy with one cheap character. One 4- or 5-cost card such as Isis Vanderchill or Hades is a fine keep with that curve.",
+        "keyCards": [
+          "Demona - Scourge of the Wyvern Clan",
+          "Hades - Looking for a Deal",
+          "Isis Vanderchill - Ice Queen of St. Canard",
+          "Cheshire Cat - Inexplicable",
+          "Merlin's Shop and Smithy - Magical Market"
+        ],
+        "tips": [
+          "Don't race faster aggro decks. Trade early and let your bigger mid-game cards take over.",
+          "Save The Horseman Strikes! for a threat you can't handle another way."
+        ]
+      },
+      "cards": [
+        "4 Luisa Madrigal - Pushing Through",
+        "4 Rafiki - Mystical Fighter",
+        "4 Hamm - Piggy Bank",
+        "4 Grandmother Willow - Ancient Advisor",
+        "2 Mowgli - Man Cub",
+        "3 Demona - Imperious Spellcaster",
+        "4 Cheshire Cat - Inexplicable",
+        "2 Goliath - Transformed Warrior",
+        "2 Tigger - Bouncing All the Way",
+        "4 Isis Vanderchill - Ice Queen of St. Canard",
+        "1 Demona - Betrayer of the Clan",
+        "2 Gaston - Superior Archer",
+        "2 Luisa Madrigal - Confident Climber",
+        "4 Hades - Looking for a Deal",
+        "3 Lionheart - Incumbent Mayor",
+        "4 Demona - Scourge of the Wyvern Clan",
+        "4 Besties, Assemble!",
+        "3 The Horseman Strikes!",
+        "4 Merlin's Shop and Smithy - Magical Market"
+      ]
+    },
+    {
+      "name": "Leviathan Control",
+      "inks": [
+        "Emerald",
+        "Ruby"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Songs Control",
+      "tier": 2,
+      "source": "https://dreamborn.ink/decks/RgSRVDjiH8oxWoH2tURZ",
+      "author": "Dan Arnold Lorcana",
+      "summary": "An Emerald/Ruby songs deck: 19 songs, cheap characters to sing them, and three big finishers led by The Leviathan.",
+      "strategy": {
+        "gamePlan": "Only 24 of the 60 cards are characters. The cheap ones (White Rabbit, Max Goof - Karaoke Star, Tod) are there to sing the 19 songs, like Malicious, Mean, and Scary and Strange Things, which keep the opponent's board under control.\n\nThe top end is Prince Phillip - Vanquisher of Foes, Olaf - Snowman of Action and The Leviathan - Guardian of Atlantis (9 and 10 cost). Once they land, they close out the game.",
+        "mulligan": "Keep a cheap singer plus cheap songs or actions. Without early answers, aggro decks will run you over.",
+        "keyCards": [
+          "The Leviathan - Guardian of Atlantis",
+          "Strange Things",
+          "Malicious, Mean, and Scary",
+          "Retro Evolution Device",
+          "Olaf - Snowman of Action"
+        ],
+        "tips": [
+          "Plan which characters will sing which songs a turn ahead.",
+          "Keep your singers alive. Without them, the songs get much more expensive to cast.",
+          "Don't spend removal on small characters when a bigger threat is coming."
+        ]
+      },
+      "cards": [
+        "4 White Rabbit - Late Again",
+        "4 Max Goof - Karaoke Star",
+        "4 Tod - Clever Fox",
+        "1 Vincenzo Santorini - On the Run",
+        "3 Prince Phillip - Vanquisher of Foes",
+        "4 Olaf - Snowman of Action",
+        "4 The Leviathan - Guardian of Atlantis",
+        "4 Improvise",
+        "4 Inner Strength",
+        "2 Dangerous Plan",
+        "4 Another Tale to Spin",
+        "4 Strike A Good Match",
+        "4 Malicious, Mean, and Scary",
+        "3 To Wither a Flower",
+        "4 Strange Things",
+        "4 Retro Evolution Device",
+        "2 The Torn Corner",
+        "1 Land of the Dead - Marigold Bridge"
+      ]
+    }
+  ]
+}
