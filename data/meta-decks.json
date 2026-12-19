@@ -1,60 +1,151 @@
 {
   "version": 1,
   "updated": "2026-12-19",
-  "notes": "Starter lists: Core Constructed decks trending on Dreamborn this week (Set 14, Hyperia City). The strategy notes were written from the deck lists and will be replaced by the Grok bot's updates.",
+  "notes": "Set 14 Core Constructed Top 10 from the Inkdecks metagame and last 50 tournaments plus Dreamborn Popular/Trending (data gathered Dec 17-19, 2026). Every list is a real tournament or Dreamborn list; Spicy ratings are from Inkdecks.",
   "decks": [
     {
-      "name": "Elinor Aggro",
+      "name": "Emerald/Steel Evasive",
+      "inks": [
+        "Emerald",
+        "Steel"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Tempo",
+      "tier": 1,
+      "metaShare": 15.7,
+      "trend": "steady",
+      "source": "https://inkdecks.com/lorcana-metagame/deck-sertralina-536560",
+      "author": "Danilo Ribeiro (Sertralina), 1st at 2ª Final Circuito Liga Lorcana, Dec 13 2026 (111 players)",
+      "summary": "The most-played Core deck at 15.7% meta share and 55% win rate. Evasive and tricky characters race for lore while Steel removal and Strength of a Raging Fire clear the way. Spicy rating: 25% (a very mainstream build).",
+      "strategy": {
+        "gamePlan": "Curve out with cheap characters from turn 1 (10 one-drops, 13 two-drops) and lean on Evasive bodies that are hard to challenge. Keep questing while the opponent struggles to find good blocks.\n\nSteel adds removal and reach: Strength of a Raging Fire (4 copies) plus mid-game threats like Elinor - Renowned Diplomat, Angel - Experiment 624 and Gaetan Moliere - Clever Burrower. Broadway - Sturdy and Strong is the top of the curve.\n\nThe deck wins by getting to 20 lore before slower decks stabilize, and by using removal to keep aggro mirrors from racing it.",
+        "mulligan": "Keep a hand with two or three 1- and 2-cost characters (Omnidroid - V.8, Tod - All Alone, Ursula - Deceiver, White Rabbit - Late Again). Send back Broadway - Sturdy and Strong and extra 4-drops unless the rest of the curve is smooth.",
+        "keyCards": [
+          "Mushu - Stealthy Dragon",
+          "Elinor - Renowned Diplomat",
+          "Angel - Experiment 624",
+          "Strength of a Raging Fire",
+          "Vixey - Forest Friend",
+          "Ursula - Deceiver"
+        ],
+        "tips": [
+          "Spicy rating 25%: this is the deck to beat, not a rogue pick.",
+          "Quest aggressively with Evasive characters; make the opponent spend removal rather than trading.",
+          "Save Strength of a Raging Fire for the character that is actually stopping your lore race.",
+          "Ink curve target: 1-drop on turn 1, a 2-drop on turn 2, two plays or a 3-drop on turn 3, Elinor or Angel on turn 4."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Sapphire Detectives",
+            "outlook": "even",
+            "note": "Detectives go wide with bodies; Evasive attackers dodge many of them, but a big Detective board can still race back."
+          },
+          {
+            "vs": "Amber/Emerald Circle",
+            "outlook": "even",
+            "note": "Circle's songs and board wipes punish a wide board, so don't overcommit into Circle of Life turns."
+          },
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "favored",
+            "note": "Removal plus Evasive makes it hard for a pure aggro deck to keep up in trades."
+          }
+        ]
+      },
+      "cards": [
+        "4 Omnidroid - V.8",
+        "2 Pegasus - Gift for Hercules",
+        "4 Tod - All Alone",
+        "2 Aladdin - Doing His Part",
+        "3 Flash - Efficient Clerk",
+        "4 Ursula - Deceiver",
+        "4 White Rabbit - Late Again",
+        "3 Angela - Night Warrior",
+        "2 Francine - Eyeing the Evidence",
+        "2 Lenny - Toy Binoculars",
+        "3 Max Goof - Rebellious Teen",
+        "4 Mushu - Stealthy Dragon",
+        "4 Vixey - Forest Friend",
+        "3 Woolter & Jesse - Bellwether's Henchmen",
+        "3 Angel - Experiment 624",
+        "4 Elinor - Renowned Diplomat",
+        "3 Gaetan Moliere - Clever Burrower",
+        "2 Broadway - Sturdy and Strong",
+        "4 Strength of a Raging Fire"
+      ]
+    },
+    {
+      "name": "Amber/Emerald Circle",
       "inks": [
         "Amber",
         "Emerald"
       ],
       "format": "Core Constructed",
-      "archetype": "Aggro",
+      "archetype": "Songs Midrange",
       "tier": 1,
-      "source": "https://dreamborn.ink/decks/7TdJo13X54MqQiJ7dGa0",
-      "author": "Dan Arnold Lorcana",
-      "summary": "Amber/Emerald is the most-played colour pair in Core right now. This version floods the board with cheap characters and races for 20 lore.",
+      "metaShare": 14.4,
+      "trend": "steady",
+      "source": "https://inkdecks.com/lorcana-metagame/deck-songs-liga-fest-536563",
+      "author": "Songs Liga fest, Top 4 at 2ª Final Circuito Liga Lorcana, Dec 13 2026 (player Thiago Sezotzki per Lorcanahunter standings)",
+      "summary": "The #2 Core deck: 14.4% meta share, 57% win rate and 82 Top 8s. A songs deck that sings cheap removal and card advantage, then closes with Circle of Life and big singers. Spicy rating: 45%. Note: this tournament list is registered at 61 cards.",
       "strategy": {
-        "gamePlan": "Play a 1-cost character on turn 1 and keep adding cheap characters every turn so you are questing with several at once. Your opponent has to spend their turns answering your board instead of building their own.\n\nAround turns 4 and 5, Elinor - Renowned Diplomat, Dale - Ready for His Shot and the 4-cost Mickeys keep the pressure on. Lionheart and Pocahontas - Peacekeeper are the top of the curve for closing out the game.",
-        "mulligan": "Keep hands with at least two 1- or 2-cost characters. Put back 5- and 6-cost cards unless the rest of the hand is very cheap.",
+        "gamePlan": "Set up singers early: Angel - Siren Singer and Ursula - Vanessa at 2, then Max Goof - Karaoke Star, Tod - Clever Fox and Meilin Lee - Losing Control at 3. They sing Strike a Good Match, Akood et Emuti and Malicious, Mean, and Scary to control the board and keep cards flowing.\n\nThe late game is where Circle pulls ahead. Milo Thatch - Getting His Hands Dirty, Max Goof - Chart Topper and Don Karnage - Debonair Pirate bridge into Circle of Life and Prince Phillip - Vanquisher of Foes, which swing the board and the lore count.\n\nThis list runs 61 cards, including 3 Don Karnage - Khan's Courier.",
+        "mulligan": "Keep 2-cost singers (Angel - Siren Singer, Ursula - Vanessa) plus a cheap song. Ship Circle of Life, Prince Phillip - Vanquisher of Foes and Milo Thatch early unless the hand already has singers and songs.",
         "keyCards": [
-          "Elinor - Renowned Diplomat",
-          "Dale - Ready for His Shot",
-          "Grandmother Willow - Ancient Advisor",
-          "Mickey Mouse - Best in Town",
-          "Ursula - Deceiver"
+          "Circle of Life",
+          "Prince Phillip - Vanquisher of Foes",
+          "Milo Thatch - Getting His Hands Dirty",
+          "Angel - Siren Singer",
+          "Malicious, Mean, and Scary",
+          "Akood et Emuti"
         ],
         "tips": [
-          "Quest with almost everything early. This deck wins by being faster, not by trading characters.",
-          "Ink your extra high-cost cards early so the cheap ones stay in hand.",
-          "Against slow control decks, spread threats out rather than committing everything at once into a board wipe."
+          "Spicy rating 45%: established, but tuned lists still stand out.",
+          "Plan singers a turn ahead so your songs cost no ink.",
+          "Don't fire Circle of Life just because you can; wait until it swings the board in your favor.",
+          "Curve: singer on turn 2, singer plus song on turn 3, removal songs on turns 3-4, big plays from turn 6 onward."
+        ],
+        "matchups": [
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Songs answer Evasive characters that are hard to challenge, but Evasive pressures lore early."
+          },
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "favored",
+            "note": "Cheap removal songs blunt the aggro flood, and the late game belongs to Circle."
+          },
+          {
+            "vs": "Emerald/Ruby Actions (Leviathan)",
+            "outlook": "even",
+            "note": "Both decks lean on songs and big finishers; the game often comes down to who lands their top end first."
+          }
         ]
       },
       "cards": [
-        "4 Mickey Mouse - Best in Town",
-        "4 Thomas - Wide-Eyed Recruit",
-        "4 Aurora - Holding Court",
-        "4 Pluto - Friendly Pooch",
-        "1 Finnick - Tiny Terror",
-        "1 Bobby Zimuruski - Spray Cheese Kid",
-        "4 Pocahontas - Guiding the Tribe",
-        "4 Mike Wazowski - Heroic Climber",
-        "3 David - Protective Snowboarder",
-        "4 Grandmother Willow - Ancient Advisor",
-        "2 Mowgli - Man Cub",
-        "4 Ursula - Deceiver",
-        "3 Nani - Stage Manager",
-        "4 Dale - Ready for His Shot",
-        "2 Mickey Mouse - Expedition Leader",
-        "3 Mickey Mouse - Amber Champion",
-        "4 Elinor - Renowned Diplomat",
-        "3 Pocahontas - Peacekeeper",
-        "2 Lionheart - Incumbent Mayor"
+        "3 Don Karnage - Khan's Courier",
+        "4 Angel - Siren Singer",
+        "4 Ursula - Vanessa",
+        "4 Max Goof - Karaoke Star",
+        "2 Max Goof - Rebellious Teen",
+        "3 Meilin Lee - Losing Control",
+        "4 Tod - Clever Fox",
+        "2 Ariel - Ethereal Voice",
+        "2 Chernabog - Unnatural Force",
+        "3 Don Karnage - Debonair Pirate",
+        "3 Max Goof - Chart Topper",
+        "4 Milo Thatch - Getting His Hands Dirty",
+        "4 Prince Phillip - Vanquisher of Foes",
+        "4 Strike a Good Match",
+        "4 Akood et Emuti",
+        "4 Malicious, Mean, and Scary",
+        "3 To Wither a Flower",
+        "4 Circle of Life"
       ]
     },
     {
-      "name": "Zootopia Detectives",
+      "name": "Amber/Sapphire Detectives",
       "inks": [
         "Amber",
         "Sapphire"
@@ -62,22 +153,44 @@
       "format": "Core Constructed",
       "archetype": "Midrange",
       "tier": 1,
-      "source": "https://dreamborn.ink/decks/PdUtebfCGxef3WtboZK5",
-      "author": "Dan Arnold Lorcana",
-      "summary": "A Detective tribal deck built around Judy Hopps and Nick Wilde, among the top three decks in the current Core metagame reports.",
+      "metaShare": 12.3,
+      "trend": "steady",
+      "source": "https://dreamborn.ink/decks/4gBonqmvVfiWetkHPS0o",
+      "author": "Kurt Spice, DLC London Main Event 1 Winner",
+      "summary": "DLC London Main Event 1 Winner (Kurt Spice). Detectives is #3 in Core at 12.3% meta share and leads the format with 90 Top 8s. A Judy Hopps and Nick Wilde Detective tribal midrange deck. Spicy rating: about 34-40%.",
       "strategy": {
-        "gamePlan": "Build a board of Detective characters (six different Judy Hopps, two Nick Wildes, Elisa Maza and the Zootopia officers) that work better together. Steady questing plus Sapphire's card flow lets you out-last aggro and out-pace control.\n\nBesties, Assemble! (1 cost) and The Horseman Strikes! (3 cost) are the only actions, for swinging the board when you fall behind.",
-        "mulligan": "Look for early Detectives such as Judy Hopps - Helpful Officer, Higgins - Undercover Officer and Nick Wilde - Providing Backup. One action card is fine to keep.",
+        "gamePlan": "Build a wide board of Detective characters: Higgins - Undercover Officer and Judy Hopps - Helpful Officer early, then Judy Hopps - Day Camp Instructor and Nick Wilde - Providing Backup. The deck rewards having many Detectives in play.\n\nTurn 4 is the payoff turn, with 20 four-drops: Nick Wilde - Toy Drive Officer, Elisa Maza - Hardworking Detective, Judy Hopps - Always Vigilant and Judy Hopps - Uncovering Clues. Gaston - Superior Archer, Fangmeyer - Icy Officer and Judy Hopps - Lead Detective finish.\n\nBesties, Assemble! and The Horseman Strikes! are the only actions, used to swing the board when behind.",
+        "mulligan": "Keep 1-cost Detectives (Higgins - Undercover Officer, Judy Hopps - Helpful Officer) and 2-cost follow-ups. Keep at most one action.",
         "keyCards": [
           "Judy Hopps - Uncovering Clues",
-          "Elisa Maza - Hardworking Detective",
           "Judy Hopps - Always Vigilant",
+          "Elisa Maza - Hardworking Detective",
           "Nick Wilde - Toy Drive Officer",
-          "Judy Hopps - Lead Detective"
+          "Judy Hopps - Lead Detective",
+          "Higgins - Undercover Officer"
         ],
         "tips": [
-          "Count your Detectives before each turn. Many of the cards get better as the group grows.",
-          "Protect your best questers rather than racing when the opponent has a bigger board."
+          "DLC London Main Event 1 Winner: Kurt Spice, Amber/Sapphire.",
+          "Spicy rating about 34-40%.",
+          "Count your Detectives before committing to a line; several cards scale with the tribe.",
+          "Curve: 1-drop on turn 1, 2-drop on turn 2, develop on turn 3, double up on 4-drops on turn 4."
+        ],
+        "matchups": [
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Evasive attackers dodge some Detective bodies, so pressure lore and use removal actions wisely."
+          },
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "favored",
+            "note": "A wide Detective board plus Amber support holds up well against small aggro characters."
+          },
+          {
+            "vs": "Amber/Amethyst Midrange",
+            "outlook": "even",
+            "note": "Both are midrange decks; the player who builds the wider, stickier board usually wins."
+          }
         ]
       },
       "cards": [
@@ -104,80 +217,121 @@
       ]
     },
     {
-      "name": "Amber/Amethyst Midrange",
+      "name": "Amber/Emerald Elinor Aggro",
       "inks": [
         "Amber",
-        "Amethyst"
+        "Emerald"
       ],
       "format": "Core Constructed",
-      "archetype": "Midrange",
-      "tier": 1,
-      "source": "https://dreamborn.ink/decks/Z3aU0vdGdSwwfdTo3Bt7",
-      "author": "Dan Arnold Lorcana",
-      "summary": "A sturdy midrange list with the Demona package, Hades and Isis Vanderchill, plus four copies of the new Merlin's Shop and Smithy location.",
+      "archetype": "Aggro",
+      "tier": 2,
+      "metaShare": 5.3,
+      "trend": "up",
+      "source": "https://dreamborn.ink/decks/YzzN2ChXdQiaFfeyJE8C",
+      "author": "Aiden, 1st Place The Collector Store $5,000 CCQ, Dec 12 2026",
+      "summary": "Spicy standout: 77% Spicy rating. This Amber/Emerald aggro list won The Collector Store $5,000 CCQ. The archetype sits at 5.3% meta share. It floods the board with cheap characters and races to 20 lore.",
       "strategy": {
-        "gamePlan": "Spend the early turns on cheap characters (Luisa Madrigal - Pushing Through and Rafiki at 1, Hamm and Grandmother Willow at 2) and Merlin's Shop and Smithy. From turn 4 on, Isis Vanderchill, Hades and the Demonas take over with bigger bodies and more value.\n\nThe deck wins the long game: trade characters when it helps you, then quest with the threats your opponent can't remove.",
-        "mulligan": "Keep a 1-drop and a 2-drop, or Merlin's Shop and Smithy with one cheap character. One 4- or 5-cost card such as Isis Vanderchill or Hades is a fine keep with that curve.",
+        "gamePlan": "All 60 cards are characters. Eighteen 1-drops (Mickey Mouse - Best in Town, Thomas - Wide-Eyed Recruit, Aurora - Holding Court, Pluto - Friendly Pooch) and twenty 2-drops let you play multiple characters early and quest with all of them.\n\nTurns 4 and 5 bring Dale - Ready for His Shot, Mickey Mouse - Amber Champion, Elinor - Renowned Diplomat and Pocahontas - Peacekeeper to keep the lore climbing. Lionheart - Incumbent Mayor tops the curve.\n\nThe deck wins by being faster than the opponent can answer.",
+        "mulligan": "Keep hands with at least two 1-drops and a 2-drop. Send back Lionheart - Incumbent Mayor and extra 5-drops.",
         "keyCards": [
-          "Demona - Scourge of the Wyvern Clan",
-          "Hades - Looking for a Deal",
-          "Isis Vanderchill - Ice Queen of St. Canard",
-          "Cheshire Cat - Inexplicable",
-          "Merlin's Shop and Smithy - Magical Market"
+          "Elinor - Renowned Diplomat",
+          "Dale - Ready for His Shot",
+          "Mickey Mouse - Amber Champion",
+          "Ursula - Deceiver",
+          "Grandmother Willow - Ancient Advisor"
         ],
         "tips": [
-          "Don't race faster aggro decks. Trade early and let your bigger mid-game cards take over.",
-          "Save The Horseman Strikes! for a threat you can't handle another way."
+          "Spicy rating 77%: the spiciest deck in this Top 10, and it won a $5,000 CCQ.",
+          "Quest with almost everything early; this deck wins races, not value wars.",
+          "Against board wipes, keep a threat in hand to rebuild.",
+          "Ink list mirror on Inkdecks: https://inkdecks.com/lorcana-metagame/deck-amber-emerald-535924"
+        ],
+        "matchups": [
+          {
+            "vs": "Emerald/Ruby Actions (Leviathan)",
+            "outlook": "favored",
+            "note": "Aggro pressures before the Leviathan deck reaches its expensive finishers."
+          },
+          {
+            "vs": "Amber/Emerald Circle",
+            "outlook": "unfavored",
+            "note": "Circle's removal songs and Circle of Life punish a wide board of small characters."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "unfavored",
+            "note": "Steel removal and Evasive attackers make the race harder."
+          }
         ]
       },
       "cards": [
-        "4 Luisa Madrigal - Pushing Through",
-        "4 Rafiki - Mystical Fighter",
-        "4 Hamm - Piggy Bank",
+        "4 Mickey Mouse - Best in Town",
+        "4 Thomas - Wide-Eyed Recruit",
+        "4 Aurora - Holding Court",
+        "2 The Queen - Regal Monarch",
+        "4 Pluto - Friendly Pooch",
+        "4 Pocahontas - Guiding the Tribe",
+        "4 Mike Wazowski - Heroic Climber",
+        "3 David - Protective Snowboarder",
         "4 Grandmother Willow - Ancient Advisor",
         "2 Mowgli - Man Cub",
-        "3 Demona - Imperious Spellcaster",
-        "4 Cheshire Cat - Inexplicable",
-        "2 Goliath - Transformed Warrior",
-        "2 Tigger - Bouncing All the Way",
-        "4 Isis Vanderchill - Ice Queen of St. Canard",
-        "1 Demona - Betrayer of the Clan",
-        "2 Gaston - Superior Archer",
-        "2 Luisa Madrigal - Confident Climber",
-        "4 Hades - Looking for a Deal",
-        "3 Lionheart - Incumbent Mayor",
-        "4 Demona - Scourge of the Wyvern Clan",
-        "4 Besties, Assemble!",
-        "3 The Horseman Strikes!",
-        "4 Merlin's Shop and Smithy - Magical Market"
+        "3 Ursula - Deceiver",
+        "3 Nani - Stage Manager",
+        "4 Dale - Ready for His Shot",
+        "2 Mickey Mouse - Expedition Leader",
+        "4 Mickey Mouse - Amber Champion",
+        "4 Elinor - Renowned Diplomat",
+        "3 Pocahontas - Peacekeeper",
+        "2 Lionheart - Incumbent Mayor"
       ]
     },
     {
-      "name": "Leviathan Control",
+      "name": "Emerald/Ruby Actions (Leviathan)",
       "inks": [
         "Emerald",
         "Ruby"
       ],
       "format": "Core Constructed",
-      "archetype": "Songs Control",
+      "archetype": "Control",
       "tier": 2,
+      "metaShare": 5.1,
+      "trend": "steady",
       "source": "https://dreamborn.ink/decks/RgSRVDjiH8oxWoH2tURZ",
-      "author": "Dan Arnold Lorcana",
-      "summary": "An Emerald/Ruby songs deck: 19 songs, cheap characters to sing them, and three big finishers led by The Leviathan.",
+      "author": "Leviathan Week 10 Meta Update (Dreamborn)",
+      "summary": "Emerald/Ruby songs and actions control, 5.1% meta share and 56% win rate. Only 24 characters; 19 songs and 10 actions control the board until The Leviathan, Olaf and Prince Phillip close. Spicy rating: about 12-17%.",
       "strategy": {
-        "gamePlan": "Only 24 of the 60 cards are characters. The cheap ones (White Rabbit, Max Goof - Karaoke Star, Tod) are there to sing the 19 songs, like Malicious, Mean, and Scary and Strange Things, which keep the opponent's board under control.\n\nThe top end is Prince Phillip - Vanquisher of Foes, Olaf - Snowman of Action and The Leviathan - Guardian of Atlantis (9 and 10 cost). Once they land, they close out the game.",
-        "mulligan": "Keep a cheap singer plus cheap songs or actions. Without early answers, aggro decks will run you over.",
+        "gamePlan": "Play cheap singers (White Rabbit - Late Again, Max Goof - Karaoke Star, Tod - Clever Fox) and cheap actions like Improvise, Inner Strength and Dangerous Plan. Sing Strike a Good Match, Malicious, Mean, and Scary, Strange Things and To Wither a Flower to keep opposing boards small.\n\nRetro Evolution Device and The Torn Corner support the plan. The finishers are huge: Prince Phillip - Vanquisher of Foes and Olaf - Snowman of Action at 9, The Leviathan - Guardian of Atlantis at 10.\n\nThe deck wins long games by controlling the board and landing finishers the opponent can't handle.",
+        "mulligan": "Keep a cheap singer plus cheap actions or songs. Hands without early interaction lose to aggro.",
         "keyCards": [
           "The Leviathan - Guardian of Atlantis",
+          "Olaf - Snowman of Action",
+          "Prince Phillip - Vanquisher of Foes",
           "Strange Things",
           "Malicious, Mean, and Scary",
-          "Retro Evolution Device",
-          "Olaf - Snowman of Action"
+          "Retro Evolution Device"
         ],
         "tips": [
-          "Plan which characters will sing which songs a turn ahead.",
-          "Keep your singers alive. Without them, the songs get much more expensive to cast.",
-          "Don't spend removal on small characters when a bigger threat is coming."
+          "Spicy rating about 12-17%: a well-known, tuned control deck.",
+          "Protect your singers; without them the songs cost full ink.",
+          "Don't spend premium removal on small characters when a bigger threat is coming.",
+          "Curve: cheap action on turn 1, singer on turn 2, songs on turns 3-4, finishers late."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "unfavored",
+            "note": "Fast aggro can win before the big finishers arrive."
+          },
+          {
+            "vs": "Amber/Sapphire Detectives",
+            "outlook": "even",
+            "note": "Board-control songs slow the Detective swarm, but Detectives rebuild quickly."
+          },
+          {
+            "vs": "Amethyst/Emerald Retro",
+            "outlook": "even",
+            "note": "A control mirror decided by card advantage and top-end threats."
+          }
         ]
       },
       "cards": [
@@ -199,6 +353,346 @@
         "4 Retro Evolution Device",
         "2 The Torn Corner",
         "1 Land of the Dead - Marigold Bridge"
+      ]
+    },
+    {
+      "name": "Amber/Amethyst Midrange",
+      "inks": [
+        "Amber",
+        "Amethyst"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "tier": 2,
+      "metaShare": 5.1,
+      "trend": "steady",
+      "source": "https://dreamborn.ink/decks/lYMjLQwleIeazQj21P3p",
+      "author": "(Set 14) Y/P Rapunzel (Dreamborn Popular #13, Trending #8)",
+      "summary": "Amber/Amethyst midrange, 5.1% meta share and 53% win rate. All characters: a fast Amber/Amethyst early game that hands off to Hades, Luisa Madrigal and Demona. Spicy rating: 43%.",
+      "strategy": {
+        "gamePlan": "Twenty 1-drops and twenty 2-drops give this list an aggressive start: Mickey Mouse - Best in Town, Rapunzel - Outgoing Artist, Luisa Madrigal - Pushing Through, Aurora - Holding Court, then Pocahontas, Rex - Protective Dinosaur and Grandmother Willow - Ancient Advisor.\n\nThe top end is where it becomes midrange: Dale - Ready for His Shot, Pocahontas - Peacekeeper, Luisa Madrigal - Confident Climber, Hades - Looking for a Deal and Demona - Scourge of the Wyvern Clan.\n\nIt wins by contesting the board early and closing with bigger characters.",
+        "mulligan": "Keep two or three 1-drops and a 2-drop. Send back Demona - Scourge of the Wyvern Clan and extra 5-drops.",
+        "keyCards": [
+          "Hades - Looking for a Deal",
+          "Demona - Scourge of the Wyvern Clan",
+          "Luisa Madrigal - Confident Climber",
+          "Rapunzel - Outgoing Artist",
+          "Dale - Ready for His Shot"
+        ],
+        "tips": [
+          "Spicy rating 43%.",
+          "Use the cheap characters to contest the board, not just to race.",
+          "Curve: 1-drop turn 1, 2-drop turn 2, Rajah - Devoted Protector on turn 3, then 5-drops from turn 5."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "even",
+            "note": "Both start fast; board presence in the first three turns decides it."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Evasive characters are awkward to block, so keep lore pressure up."
+          },
+          {
+            "vs": "Amethyst/Ruby Midrange",
+            "outlook": "even",
+            "note": "Similar midrange shells; top-end threats decide the long game."
+          }
+        ]
+      },
+      "cards": [
+        "4 Mickey Mouse - Best in Town",
+        "4 Mike Wazowski - Well-Rounded Entertainer",
+        "4 Aurora - Holding Court",
+        "4 Rapunzel - Outgoing Artist",
+        "4 Luisa Madrigal - Pushing Through",
+        "4 Pocahontas - Guiding the Tribe",
+        "4 Mike Wazowski - Heroic Climber",
+        "4 Rex - Protective Dinosaur",
+        "4 Grandmother Willow - Ancient Advisor",
+        "4 Pocahontas - Following the Wind",
+        "4 Rajah - Devoted Protector",
+        "3 Dale - Ready for His Shot",
+        "3 Pocahontas - Peacekeeper",
+        "3 Luisa Madrigal - Confident Climber",
+        "4 Hades - Looking for a Deal",
+        "3 Demona - Scourge of the Wyvern Clan"
+      ]
+    },
+    {
+      "name": "Amethyst/Emerald Retro",
+      "inks": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Combo",
+      "tier": 2,
+      "metaShare": 5,
+      "trend": "steady",
+      "source": "https://inkdecks.com/lorcana-metagame/deck-gax-sey-536609",
+      "author": "Gax Sey on Inkdecks; Lorcanahunter lists the same 60 cards as IHT_Pivox, 1st at Fall League 2026, Dec 12",
+      "summary": "Amethyst/Emerald Retro, 5.0% meta share, 57% win rate and 45 Top 8s. Built around Retro Evolution Device, Junior Woodchuck Guidebook and big finishers Milo Thatch and Prince Phillip. Spicy rating: 37%.",
+      "strategy": {
+        "gamePlan": "Early turns set up with Luisa Madrigal - Pushing Through, Aladdin - Doing His Part, Junior Woodchuck Guidebook and Retro Evolution Device, while Tod - Clever Fox sings removal songs like Malicious, Mean, and Scary.\n\nThe middle turns use Hades - Looking for a Deal, Aladdin & Genie - Mischievous Pals, Luisa Madrigal - Confident Climber, Above the Crowd and Everyone Knows Juanita to keep up on cards and board.\n\nMilo Thatch - Getting His Hands Dirty and Prince Phillip - Vanquisher of Foes are the finishers that close games.",
+        "mulligan": "Keep early characters plus Retro Evolution Device or Junior Woodchuck Guidebook. Send back Prince Phillip - Vanquisher of Foes and Milo Thatch early.",
+        "keyCards": [
+          "Retro Evolution Device",
+          "Junior Woodchuck Guidebook",
+          "Prince Phillip - Vanquisher of Foes",
+          "Milo Thatch - Getting His Hands Dirty",
+          "Hades - Looking for a Deal",
+          "Malicious, Mean, and Scary"
+        ],
+        "tips": [
+          "Spicy rating 37%.",
+          "Placement note: Inkdecks names this list Gax Sey and places it 2nd at Fall League 2026; Lorcanahunter shows the identical 60 as the event winner under IHT_Pivox.",
+          "Use removal songs to survive aggro until the big finishers land.",
+          "Curve: 1-drop turn 1, 2-drops and items turns 2-3, 5-drops from turn 5, Milo and Phillip late."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "even",
+            "note": "Removal songs help, but a fast start can still punish a slow setup."
+          },
+          {
+            "vs": "Emerald/Ruby Actions (Leviathan)",
+            "outlook": "even",
+            "note": "Both want the long game and big finishers."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Evasive lore pressure tests how quickly Retro sets up."
+          }
+        ]
+      },
+      "cards": [
+        "4 Luisa Madrigal - Pushing Through",
+        "4 Aladdin - Doing His Part",
+        "2 Elsa - Exploring the Unknown",
+        "1 Lenny - Toy Binoculars",
+        "4 Tod - Clever Fox",
+        "4 Aladdin & Genie - Mischievous Pals",
+        "4 Hades - Looking for a Deal",
+        "3 Luisa Madrigal - Confident Climber",
+        "2 Taran - Magically Armed",
+        "4 Milo Thatch - Getting His Hands Dirty",
+        "4 Prince Phillip - Vanquisher of Foes",
+        "3 Piercing Attack",
+        "4 Malicious, Mean, and Scary",
+        "4 Above the Crowd",
+        "3 Everyone Knows Juanita",
+        "2 Creative Inspiration",
+        "4 Junior Woodchuck Guidebook",
+        "4 Retro Evolution Device"
+      ]
+    },
+    {
+      "name": "Amethyst/Ruby Midrange",
+      "inks": [
+        "Amethyst",
+        "Ruby"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "tier": 2,
+      "metaShare": 4.5,
+      "trend": "steady",
+      "source": "https://dreamborn.ink/decks/Pw1XPq0KTiiF63tQ8Nar",
+      "author": "(Set 14) Top Tier S the Evolution (Dreamborn Popular #2, Trending #2)",
+      "summary": "Amethyst/Ruby midrange, 4.5% meta share and 52% win rate. Dreamborn Popular #2 and Trending #2. Efficient characters and Demona, Hades and Mulan close games. Spicy rating: 35%.",
+      "strategy": {
+        "gamePlan": "Open with 1-drops Rapunzel - Outgoing Artist, Luisa Madrigal - Pushing Through, Mr. Incredible - Bob Parr and Mulan - Injured Soldier, then Pepita - Watchful Alebrije and Jebidiah Farnsworth - Cookie.\n\nTurns 4 and 5 bring Isis Vanderchill - Ice Queen of St. Canard, Dumbo - Ninth Wonder of the Universe, Mulan - Martial Arts Master, Luisa Madrigal - Confident Climber, Hades - Looking for a Deal and Mr. Incredible - Super Strong. Demona - Scourge of the Wyvern Clan and Mulan - Elite Archer top the curve.\n\nPetrify is the only action.",
+        "mulligan": "Keep two 1-drops and a 2-drop. Send back 6-drops.",
+        "keyCards": [
+          "Demona - Scourge of the Wyvern Clan",
+          "Hades - Looking for a Deal",
+          "Isis Vanderchill - Ice Queen of St. Canard",
+          "Mulan - Elite Archer",
+          "Mr. Incredible - Super Strong"
+        ],
+        "tips": [
+          "Spicy rating 35%.",
+          "Very popular on Dreamborn, so expect opponents to know the list.",
+          "Curve: 1-drop turn 1, 2-drop turn 2, Dumbo - The Flying Elephant turn 3, 4-drops turn 4, 5-drops turn 5."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Amethyst Midrange",
+            "outlook": "even",
+            "note": "Similar midrange shells."
+          },
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "even",
+            "note": "Solid early characters help contest aggro."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Evasive threats are hard to challenge, so race lore when trades aren't favorable."
+          }
+        ]
+      },
+      "cards": [
+        "4 Rapunzel - Outgoing Artist",
+        "4 Luisa Madrigal - Pushing Through",
+        "4 Mr. Incredible - Bob Parr",
+        "2 Mulan - Injured Soldier",
+        "4 Pepita - Watchful Alebrije",
+        "4 Jebidiah Farnsworth - Cookie",
+        "4 Dumbo - The Flying Elephant",
+        "4 Isis Vanderchill - Ice Queen of St. Canard",
+        "4 Dumbo - Ninth Wonder of the Universe",
+        "4 Mulan - Martial Arts Master",
+        "4 Luisa Madrigal - Confident Climber",
+        "4 Hades - Looking for a Deal",
+        "4 Mr. Incredible - Super Strong",
+        "4 Demona - Scourge of the Wyvern Clan",
+        "4 Mulan - Elite Archer",
+        "2 Petrify"
+      ]
+    },
+    {
+      "name": "Amethyst/Steel Midrange",
+      "inks": [
+        "Amethyst",
+        "Steel"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "tier": 2,
+      "metaShare": 4,
+      "trend": "steady",
+      "source": "https://dreamborn.ink/decks/MJwaENwvOezHFlyQWE2k",
+      "author": "2026 Yakima CCQ 1st Place, Strength of a Raging Tink",
+      "summary": "Amethyst/Steel midrange, 4.0% meta share and 56% win rate. This Yakima CCQ-winning list pairs Tinker Bell and Demona threats with Strength of a Raging Fire and Merlin's Shop and Smithy. Spicy rating: 41%.",
+      "strategy": {
+        "gamePlan": "Start with Tinker Bell - Curious Fairy and Rafiki - Mystical Fighter, then Pepita - Watchful Alebrije, and set up Merlin's Shop and Smithy - Magical Market.\n\nThe middle turns develop Peter Pan's Shadow - Elusive Prankster, Demona - Imperious Spellcaster, Cheshire Cat - Inexplicable, Dumbo - Ninth Wonder of the Universe and Shere Khan - Khan Industries CEO, with Strength of a Raging Fire as removal.\n\nHades - Looking for a Deal, Demona - Scourge of the Wyvern Clan, Goliath - Clan Leader and Tinker Bell - Giant Fairy close out the game.",
+        "mulligan": "Keep 1-drops, a 2-drop, and Merlin's Shop and Smithy. Send back multiple 6-drops.",
+        "keyCards": [
+          "Tinker Bell - Giant Fairy",
+          "Demona - Scourge of the Wyvern Clan",
+          "Shere Khan - Khan Industries CEO",
+          "Strength of a Raging Fire",
+          "Merlin's Shop and Smithy - Magical Market",
+          "Hades - Looking for a Deal"
+        ],
+        "tips": [
+          "Spicy rating 41%.",
+          "Strength of a Raging Fire gives the deck reach that other midrange decks lack.",
+          "Curve: 1-drop turn 1, 2-drop or location turn 2, 3-drops turn 3, 4-drops turn 4, big threats turns 5-6."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "favored",
+            "note": "Strength of a Raging Fire and sturdy midrange bodies punish small aggro characters."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Both play Strength of a Raging Fire; board control matters."
+          },
+          {
+            "vs": "Amber/Sapphire Detectives",
+            "outlook": "even",
+            "note": "Removal helps against wide Detective boards."
+          }
+        ]
+      },
+      "cards": [
+        "4 Tinker Bell - Curious Fairy",
+        "4 Rafiki - Mystical Fighter",
+        "4 Pepita - Watchful Alebrije",
+        "2 Flash - Efficient Clerk",
+        "2 Black Heron - Real Bad Egg",
+        "3 Peter Pan's Shadow - Elusive Prankster",
+        "3 Demona - Imperious Spellcaster",
+        "3 Cheshire Cat - Inexplicable",
+        "2 Wildcat - Unconventional Mechanic",
+        "4 Dumbo - Ninth Wonder of the Universe",
+        "4 Shere Khan - Khan Industries CEO",
+        "2 Angel - Experiment 624",
+        "4 Hades - Looking for a Deal",
+        "4 Demona - Scourge of the Wyvern Clan",
+        "2 Goliath - Clan Leader",
+        "4 Tinker Bell - Giant Fairy",
+        "4 Strength of a Raging Fire",
+        "1 Hyperia City Express",
+        "4 Merlin's Shop and Smithy - Magical Market"
+      ]
+    },
+    {
+      "name": "Amber/Emerald Songs",
+      "inks": [
+        "Amber",
+        "Emerald"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Songs Aggro",
+      "tier": 2,
+      "metaShare": 1.5,
+      "trend": "up",
+      "source": "https://inkdecks.com/lorcana-metagame/deck-amber-emerald-535925",
+      "author": "NickD, 2nd Place The Collector Store $5,000 CCQ, Dec 12 2026",
+      "summary": "Spicy pick: 58% Spicy rating, and a 58% win rate, the highest in the format, despite only 1.5% meta share. NickD took 2nd at The Collector Store $5,000 CCQ with this songs list.",
+      "strategy": {
+        "gamePlan": "Open with 1-cost characters: Miguel Rivera - Street Musician, Bobby Zimuruski - Spray Cheese Kid and Aurora - Holding Court. Then play singers like Angel - Siren Singer and Ursula - Vanessa, followed by Aurora - Delightful Musician, Max Goof - Karaoke Star and Meilin Lee - Losing Control.\n\nSongs do the heavy lifting: Strike a Good Match, Akood et Emuti, Malicious, Mean, and Scary, Mother Knows Best and To Wither a Flower. Chief Powhatan - Protective Leader, Elinor - Renowned Diplomat and Ariel - Ethereal Voice add mid-game pressure, and Max Goof - Chart Topper tops the curve.\n\nIt wins by combining aggro-style lore pressure with efficient songs.",
+        "mulligan": "Keep 1-cost characters and a 2-cost singer. Send back Max Goof - Chart Topper.",
+        "keyCards": [
+          "Elinor - Renowned Diplomat",
+          "Chief Powhatan - Protective Leader",
+          "Angel - Siren Singer",
+          "Akood et Emuti",
+          "Malicious, Mean, and Scary",
+          "Miguel Rivera - Street Musician"
+        ],
+        "tips": [
+          "Spicy rating 58%: a strong off-meta pick with the format's best win rate.",
+          "Keep singers untapped when you plan to sing next turn.",
+          "Curve: 1-drop turn 1, singer turn 2, singer or song turn 3, 4-drops turn 4."
+        ],
+        "matchups": [
+          {
+            "vs": "Amber/Sapphire Detectives",
+            "outlook": "even",
+            "note": "Songs help manage a wide Detective board."
+          },
+          {
+            "vs": "Emerald/Ruby Actions (Leviathan)",
+            "outlook": "favored",
+            "note": "Early lore pressure hits before the control deck's finishers land."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Evasive decks pressure lore too, so removal songs need to land on time."
+          }
+        ]
+      },
+      "cards": [
+        "2 Aurora - Holding Court",
+        "4 Bobby Zimuruski - Spray Cheese Kid",
+        "4 Miguel Rivera - Street Musician",
+        "4 Angel - Siren Singer",
+        "4 Ursula - Vanessa",
+        "4 Aurora - Delightful Musician",
+        "4 Max Goof - Karaoke Star",
+        "4 Meilin Lee - Losing Control",
+        "2 Ariel - Ethereal Voice",
+        "4 Chief Powhatan - Protective Leader",
+        "4 Elinor - Renowned Diplomat",
+        "2 Max Goof - Chart Topper",
+        "4 Strike a Good Match",
+        "4 Akood et Emuti",
+        "4 Malicious, Mean, and Scary",
+        "3 Mother Knows Best",
+        "3 To Wither a Flower"
       ]
     }
   ]
