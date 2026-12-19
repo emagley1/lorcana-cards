@@ -1,0 +1,54 @@
+# Keeps data/meta-decks.json in step with the Grok bot.
+#
+# Pulls the latest file from the address in the repository variable META_DECKS_URL
+# (Settings > Secrets and variables > Actions > Variables), checks it, and commits it if it changed.
+# Runs every morning, and any time from the Actions tab ("Run workflow").
+# Also checks the file whenever someone edits it by hand.
+name: Update meta decks
+
+on:
+  schedule:
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['data/meta-decks.json']
+  pull_request:
+    paths: ['data/meta-decks.json']
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the latest decks
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          META_DECKS_URL: ${{ vars.META_DECKS_URL }}
+        run: |
+          if [ -z "$META_DECKS_URL" ]; then
+            echo "META_DECKS_URL is not set, so there is nothing to download."
+            exit 0
+          fi
+          curl -fsSL "$META_DECKS_URL" -o /tmp/meta-decks.json
+          node tools/check-meta-decks.mjs /tmp/meta-decks.json
+          cp /tmp/meta-decks.json data/meta-decks.json
+
+      - name: Check the file
+        run: node tools/check-meta-decks.mjs
+
+      - name: Commit if it changed
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          if git diff --quiet data/meta-decks.json; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "meta-decks bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meta-decks.json
+          git commit -m "Update meta decks"
+          git push
