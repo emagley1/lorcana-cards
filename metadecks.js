@@ -74,6 +74,38 @@ function safeHost(url) {
   } catch { return ''; }
 }
 
+// A Red/Purple (Amethyst/Ruby) matchup entry, but not the mirror.
+function isRedPurpleMatchup(m) {
+  const vs = m.vs.toLowerCase();
+  if (/\bmirror\b/.test(vs)) return false;
+  const redPurple = /red\s*\/\s*purple|purple\s*\/\s*red/.test(vs);
+  const amethyst = /\b(amethyst|purple)\b/.test(vs);
+  const ruby = /\b(ruby|red)\b/.test(vs);
+  return redPurple || (amethyst && ruby);
+}
+
+// The deck's favored Red/Purple matchup, or null. Drives the small purple/red check badge on the card.
+function redPurpleFavored(d) {
+  return d.strategy.matchups.find((m) => m.outlook === 'favored' && isRedPurpleMatchup(m)) || null;
+}
+
+const SVG_NS = 'http://www.w3.org/2000/svg';
+
+function redPurpleBadge(m) {
+  const label = `Strong vs. Red/Purple (Amethyst/Ruby)${m.note ? ': ' + m.note : ''}`;
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 16 16');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  const path = document.createElementNS(SVG_NS, 'path');
+  path.setAttribute('d', 'M3.6 8.4 6.6 11.3 12.4 5');
+  svg.append(path);
+  const badge = el('span', { className: 'rp-strong', title: label }, svg);
+  badge.setAttribute('role', 'img');
+  badge.setAttribute('aria-label', label);
+  return badge;
+}
+
 function badges(d) {
   const out = [];
   if (d.tier) out.push(el('span', { className: 'badge-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
@@ -82,6 +114,8 @@ function badges(d) {
   if (d.metaShare) out.push(el('span', { className: 'pill', textContent: `${d.metaShare.replace(/%$/, '')}% of meta` }));
   const arrow = { up: '▲ Rising', down: '▼ Falling', steady: '● Steady' }[d.trend];
   if (arrow) out.push(el('span', { className: `pill trend-${d.trend}`, textContent: arrow }));
+  const rp = redPurpleFavored(d);
+  if (rp) out.push(redPurpleBadge(rp));
   return out;
 }
 

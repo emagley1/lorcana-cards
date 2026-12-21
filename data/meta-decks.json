@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-20",
-  "notes": "Set 14 Core Constructed Top 20 (Dec 20, 2026), from the Inkdecks Core metagame snapshot plus Dreamborn Popular/Trending. DLC Tampa Main Event 1 final (Dec 18, 1,515 players): 1st Jsho, \"YP DKP Special\" (Amber/Amethyst Midrange; reported as yellow/purple), 15-2-1, 43% Spicy; 2nd Justin Nguyen, \"GY Aggro\" (Amber/Emerald Elinor), 14-3-1; 3rd Scott, \"Fetty GUUap\" (Amber/Sapphire Detectives), 13-3-1, 29% Spicy; Top 4 Haymak3r, \"Phillip! In the Discard\" (Amber/Emerald Circle), 13-3-1, 49% Spicy; Top 8 Doug Rice (Detectives, 13-3-0), FPG_Casemind (Circle, 12-2-2), RSG Anatidae (Emerald/Steel Evasive, 12-2-2) and (RL) doutor (\"Tampa YP\", 12-3-1). Every deck's first Matchups entry is its record into Amethyst/Ruby Midrange, the most popular Red/Purple variant (4.3% meta, 49% WR, Tier 3), from Inkdecks Set 14 Core matchup data. Best into Red/Purple: Emerald/Ruby Actions 80%, Amethyst/Emerald Retro 79%, Amber/Amethyst Merida and Amber/Ruby Actions 70%, Amber/Emerald Circle and Amethyst/Steel Midrange 69%. Worst into Red/Purple: Amber/Amethyst Pocahontas 17%, Amber/Steel Aggro 23%, Amber/Emerald Elinor 28%. Movement: Amethyst/Steel Midrange up to #5, Emerald/Ruby Actions down to #6. Standout spicy decks: Emerald/Steel Merida Combo (Reach For The Sky) 92%, Amber/Amethyst Pocahontas 84%, Amber/Emerald Elinor Aggro 74-77%, Amber/Sapphire Princesses 71%. Every list is a real tournament or Dreamborn list; Spicy ratings are from Inkdecks.",
+  "notes": "Set 14 Core Constructed Top 20 · DLC Tampa finals & Red/Purple matchups included.",
   "decks": [
     {
       "name": "Amber/Emerald Circle",
