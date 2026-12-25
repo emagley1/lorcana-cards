@@ -726,3 +726,35 @@ a.mover:hover { background: var(--panel-2); }
 @media (max-width: 340px) {
   .pair-row .winbar { display: none; }
 }
+
+/* ---- Stacked layout: Ink Pairs as a compact grid above full-width Meta Deck Standings ---- */
+.meta-panels, .meta-panels:not(:has(.overview)) { grid-template-columns: minmax(0, 1fr); }
+.meta-panels > .ink-pairs, .meta-panels > .meta-panel.standings { grid-column: 1 / -1; }
+
+@media (min-width: 600px) {
+  .pair-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .pair-head { display: none; }
+  .pair-list .pair-row {
+    grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "name name name" "games play win";
+    row-gap: 2px; column-gap: 10px; padding: 6px 10px; border-bottom: 0; border-radius: 10px;
+    background: rgba(5, 8, 14, .38); box-shadow: inset 0 0 0 1px rgba(92, 200, 255, .12);
+  }
+  .pair-list .pair-games { padding-left: 31px; white-space: nowrap; }
+  /* If the "Most played" tag leaves no room for the name, drop the tag onto its own line instead of cutting the name. */
+  .pair-list .pair-name { flex-wrap: wrap; row-gap: 2px; }
+  .pair-list .pair-name > span:nth-child(2) { flex: 1 1 auto; min-width: min-content; }
+  .pair-list .pair-top { margin-left: 31px; }
+  .pair-list .pair-row .winbar { display: inline-block; width: 40px; }
+  .pair-list .pair-row.top { background: linear-gradient(90deg, rgba(92, 200, 255, .16), rgba(92, 200, 255, .04)); box-shadow: inset 0 0 0 1px rgba(92, 200, 255, .4), inset 2px 0 0 var(--glow); }
+}
+@media (min-width: 900px) {
+  .pair-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .standings .stand-stats { gap: 2px 28px; }
+  .standings .stand-row { padding: 7px 8px; }
+}
+
+/* Narrow two-column cards: show the game count as a bare number (full text stays in the tooltip). */
+@media (min-width: 600px) and (max-width: 699px) {
+  .pair-list .pair-games { font-size: 0; }
+  .pair-list .pair-games::before { content: attr(data-short); font-size: 11px; }
+}

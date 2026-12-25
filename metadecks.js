@@ -379,6 +379,7 @@ function inkPairsEl() {
     const name = p.inks.join(' / ');
     const games = el('span', { className: 'pair-games', textContent: p.games !== null ? `${shortGames(p.games)} games` : '' });
     if (p.games !== null) games.title = `${count(p.games)} games`;
+    if (p.games !== null) games.dataset.short = shortGames(p.games);
     return el('li', { className: `pair-row${p === top ? ' top' : ''}` },
       el('span', { className: 'pair-name' }, inkDots(p.inks), el('span', { textContent: name }),
         p === top ? el('span', { className: 'pair-top', textContent: 'Most played' }) : ''),
