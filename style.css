@@ -57,7 +57,7 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
     radial-gradient(closest-side at 68% 58%, rgba(80, 120, 160, .09), transparent),
     radial-gradient(closest-side at 45% 80%, rgba(62, 224, 143, .08), transparent),
     radial-gradient(closest-side at 85% 25%, rgba(62, 170, 255, .08), transparent);
-  filter: blur(30px);
+  will-change: transform;
   animation: drift 38s ease-in-out infinite alternate;
 }
 .smoke-2 { animation-duration: 52s; animation-delay: -20s; transform: scaleX(-1); opacity: .8; }
@@ -68,7 +68,7 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
 /* Faceted glimmer crystals drifting in the dark, like the ones around Hades in the key art. */
 .gem {
   position: absolute; width: 70px; height: 77px; opacity: .55;
-  filter: drop-shadow(0 0 14px rgba(76, 195, 255, .55));
+  filter: drop-shadow(0 0 14px rgba(76, 195, 255, .55)); will-change: transform;
   animation: float 16s ease-in-out infinite alternate;
 }
 .gem.g1 { left: -24px; top: 16vh; width: 150px; height: 165px; rotate: -18deg; opacity: .35; }
@@ -83,7 +83,7 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
   position: absolute; bottom: -20px; width: 6px; height: 6px; border-radius: 50%;
   background: radial-gradient(circle, #e6f7ff, #4cc3ff 45%, transparent 70%);
   box-shadow: 0 0 10px 2px rgba(76, 195, 255, .55);
-  opacity: 0; animation: rise linear infinite;
+  opacity: 0; animation: rise linear infinite; will-change: transform, opacity;
 }
 .embers i:nth-child(3n) { width: 8px; height: 8px; background: radial-gradient(circle, #eafff4, #3ee08f 45%, transparent 70%); box-shadow: 0 0 14px 3px rgba(62, 224, 143, .4); }
 .embers i:nth-child(5n) { background: radial-gradient(circle, #ffe6f4, #e06ad8 45%, transparent 70%); box-shadow: 0 0 10px 2px rgba(224, 106, 216, .45); }
@@ -109,14 +109,13 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
 
 /* Hades' fire: a few small blue flames that drift across the page now and then, like the Hyperia City petals did. */
 .wisps i {
-  position: absolute; top: 105vh; width: 16px; height: 26px; opacity: 0;
-  animation: wisp linear infinite;
+  position: absolute; top: 105vh; width: 26px; height: 32px; opacity: 0;
+  animation: wisp linear infinite; will-change: transform, opacity;
 }
 .wisps i::before {
   content: ""; position: absolute; inset: 0;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.78' r='.75'%3E%3Cstop offset='0' stop-color='%23f2fcff'/%3E%3Cstop offset='.35' stop-color='%236fd0ff'/%3E%3Cstop offset='1' stop-color='%231f6fd0' stop-opacity='.15'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='url%28%23g%29' d='M10 1C12 7 18 11 18 20a8 8 0 0 1-16 0c0-4 2-6 3-9 1 3 2 4 3 4-1-5 0-9 2-14z'/%3E%3Cpath fill='%23f2fcff' opacity='.8' d='M10 14c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-5 0 1 1 2 1 2 0-2 0-3 1-5z'/%3E%3C/svg%3E") center / contain no-repeat;
-  filter: drop-shadow(0 0 6px rgba(76, 195, 255, .85));
-  transform-origin: 50% 90%; animation: wispflick .9s ease-in-out infinite alternate;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -4 32 40'%3E%3Cdefs%3E%3CradialGradient id='h'%3E%3Cstop offset='0' stop-color='%234cc3ff' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%234cc3ff' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='g' cx='.5' cy='.78' r='.75'%3E%3Cstop offset='0' stop-color='%23f2fcff'/%3E%3Cstop offset='.35' stop-color='%236fd0ff'/%3E%3Cstop offset='1' stop-color='%231f6fd0' stop-opacity='.15'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cellipse cx='10' cy='20' rx='16' ry='19' fill='url%28%23h%29'/%3E%3Cpath fill='url%28%23g%29' d='M10 1C12 7 18 11 18 20a8 8 0 0 1-16 0c0-4 2-6 3-9 1 3 2 4 3 4-1-5 0-9 2-14z'/%3E%3Cpath fill='%23f2fcff' opacity='.8' d='M10 14c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-5 0 1 1 2 1 2 0-2 0-3 1-5z'/%3E%3C/svg%3E") center / contain no-repeat;
+  transform-origin: 50% 90%; animation: wispflick .9s ease-in-out infinite alternate; will-change: transform;
 }
 .wisps i:nth-child(1) { left: 8%; animation-duration: 26s; animation-delay: -3s; }
 .wisps i:nth-child(2) { left: 27%; animation-duration: 31s; animation-delay: -17s; scale: .7; }
@@ -126,7 +125,7 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
 .wisps i:nth-child(6) { left: 92%; animation-duration: 33s; animation-delay: -28s; scale: .75; }
 .wisps i:nth-child(7) { left: 18%; animation-duration: 37s; animation-delay: -31s; scale: .55; }
 .wisps i:nth-child(8) { left: 54%; animation-duration: 40s; animation-delay: -5s; scale: .65; }
-.wisps i:nth-child(3n)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.78' r='.75'%3E%3Cstop offset='0' stop-color='%23f0fff7'/%3E%3Cstop offset='.35' stop-color='%237ff0b8'/%3E%3Cstop offset='1' stop-color='%231fa86a' stop-opacity='.15'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='url%28%23g%29' d='M10 1C12 7 18 11 18 20a8 8 0 0 1-16 0c0-4 2-6 3-9 1 3 2 4 3 4-1-5 0-9 2-14z'/%3E%3Cpath fill='%23f0fff7' opacity='.8' d='M10 14c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-5 0 1 1 2 1 2 0-2 0-3 1-5z'/%3E%3C/svg%3E"); filter: drop-shadow(0 0 6px rgba(62, 224, 143, .75)); }
+.wisps i:nth-child(3n)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -4 32 40'%3E%3Cdefs%3E%3CradialGradient id='h'%3E%3Cstop offset='0' stop-color='%233ee08f' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%233ee08f' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='g' cx='.5' cy='.78' r='.75'%3E%3Cstop offset='0' stop-color='%23f0fff7'/%3E%3Cstop offset='.35' stop-color='%237ff0b8'/%3E%3Cstop offset='1' stop-color='%231fa86a' stop-opacity='.15'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cellipse cx='10' cy='20' rx='16' ry='19' fill='url%28%23h%29'/%3E%3Cpath fill='url%28%23g%29' d='M10 1C12 7 18 11 18 20a8 8 0 0 1-16 0c0-4 2-6 3-9 1 3 2 4 3 4-1-5 0-9 2-14z'/%3E%3Cpath fill='%23f0fff7' opacity='.8' d='M10 14c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-5 0 1 1 2 1 2 0-2 0-3 1-5z'/%3E%3C/svg%3E"); }
 @keyframes wisp {
   0% { translate: 0 0; rotate: 0deg; opacity: 0; }
   8% { opacity: .55; }
@@ -174,8 +173,8 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
 .hero-fire i {
   position: absolute; bottom: -10px; width: 9%; min-width: 50px; height: 86px;
   border-radius: 50% 50% 40% 40% / 75% 75% 25% 25%;
-  background: radial-gradient(ellipse 50% 70% at 50% 100%, #f0fcff 0%, #8fdcff 22%, #2f86e8 48%, rgba(31, 111, 208, 0) 72%);
-  filter: blur(3px); mix-blend-mode: screen; opacity: .9;
+  background: radial-gradient(ellipse 50% 70% at 50% 100%, rgba(240, 252, 255, .9) 0%, rgba(143, 220, 255, .75) 20%, rgba(47, 134, 232, .45) 45%, rgba(31, 111, 208, 0) 70%);
+  opacity: .85; will-change: transform, opacity;
   transform-origin: 50% 100%; animation: flame 1.8s ease-in-out infinite alternate;
 }
 .hero-fire i:nth-child(odd) { animation-duration: 2.3s; height: 62px; }
@@ -220,23 +219,21 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; color: 
 
 /* ---- Header ---- */
 .topbar {
-  position: sticky; top: 0; z-index: 5;
+  overflow-x: clip; position: sticky; top: 0; z-index: 5;
   display: flex; align-items: center; gap: 20px;
   padding: 12px 24px;
   background: linear-gradient(180deg, rgba(6, 12, 22, .96), rgba(12, 20, 34, .9));
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--gilt-line);
 }
 /* Thin line of Hades' blue fire fading into toxic green. */
 .topbar::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px;
-  background: linear-gradient(90deg, #1f6fd0, #4cc3ff, #d4f1ff, #4cc3ff, #1f6fd0, #3ee08f, #9ff7cf, #3ee08f, #1f6fd0);
-  background-size: 200% 100%; animation: inkflow 12s linear infinite; opacity: .9;
+  content: ""; position: absolute; left: 0; width: 200%; bottom: -2px; height: 2px;
+  background: linear-gradient(90deg, #1f6fd0, #4cc3ff, #d4f1ff, #4cc3ff, #1f6fd0, #3ee08f, #9ff7cf, #3ee08f, #1f6fd0, #4cc3ff, #d4f1ff, #4cc3ff, #1f6fd0, #3ee08f, #9ff7cf, #3ee08f, #1f6fd0);
+  animation: inkflow 12s linear infinite; opacity: .9; will-change: transform;
 }
-@keyframes inkflow { to { background-position: 200% 0; } }
+@keyframes inkflow { to { transform: translateX(-50%); } }
 .brand { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
-.brand-icon { width: 42px; height: 42px; border-radius: 50%; filter: drop-shadow(0 0 10px rgba(76, 195, 255, .7)) drop-shadow(0 -4px 10px rgba(62, 170, 255, .5)); animation: hadesglow 2.4s ease-in-out infinite alternate; }
-@keyframes hadesglow { to { filter: drop-shadow(0 0 16px rgba(76, 195, 255, .95)) drop-shadow(0 -6px 14px rgba(62, 224, 143, .45)); } }
+.brand-icon { width: 42px; height: 42px; border-radius: 50%; filter: drop-shadow(0 0 12px rgba(76, 195, 255, .8)) drop-shadow(0 -4px 10px rgba(62, 224, 143, .35)); }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
 .brand-kicker { font-family: var(--heading); font-size: 10px; letter-spacing: .5em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; padding-left: 2px; }
 .brand-name {
@@ -244,9 +241,7 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; color: 
   background: linear-gradient(100deg, #9fe9ff 0%, #e6f7ff 22%, #4cc3ff 40%, #2f86e8 58%, #9fe9ff 76%, #e6f7ff 100%);
   background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(0 0 10px rgba(62, 170, 255, .55));
-  animation: hadesflame 7s ease-in-out infinite alternate;
 }
-@keyframes hadesflame { to { background-position: 100% 0; } }
 .brand-sub { font-family: var(--heading); font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: 3px; padding-left: 2px; }
 .search { flex: 1; position: relative; }
 .search::before {
@@ -367,7 +362,7 @@ main { padding: 0 24px 60px; }
 }
 .cart-head h2::before, .deck-head h2::before, .viewer-info h2::before { content: "✦ "; color: var(--glow); font-size: .8em; }
 
-.scrim { position: fixed; inset: 0; background: rgba(2, 5, 10, .6); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 9; }
+.scrim { position: fixed; inset: 0; background: rgba(2, 5, 10, .72); opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 9; }
 .scrim.show { opacity: 1; pointer-events: auto; }
 .cart {
   position: fixed; top: 0; right: 0; bottom: 0; width: 400px; max-width: 92vw; z-index: 10;
@@ -395,7 +390,7 @@ main { padding: 0 24px 60px; }
 .cart-foot .check { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 13px; }
 .cart-foot .check input { accent-color: var(--glow); width: 16px; height: 16px; }
 
-.viewer { position: fixed; inset: 0; z-index: 20; display: none; align-items: center; justify-content: center; background: rgba(2, 5, 10, .82); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); padding: 30px; }
+.viewer { position: fixed; inset: 0; z-index: 20; display: none; align-items: center; justify-content: center; background: rgba(2, 5, 10, .9); padding: 30px; }
 .viewer.open { display: flex; animation: fadein .25s ease; }
 .viewer-body { position: relative; display: flex; gap: 28px; border-radius: 20px; padding: 24px; max-height: 100%; max-width: 1100px; animation: rise .35s cubic-bezier(.2, .8, .3, 1.1); }
 .viewer-body img { max-height: calc(100vh - 110px); max-width: 55vw; object-fit: contain; border-radius: 12px; box-shadow: 0 0 30px rgba(70, 190, 255, .35), 0 0 0 1px rgba(76, 195, 255, .4); }
@@ -432,7 +427,7 @@ main { padding: 0 24px 60px; }
 
 /* ---- Deck to PDF ---- */
 .deck-button { white-space: nowrap; }
-.deck { position: fixed; inset: 0; z-index: 15; display: none; align-items: center; justify-content: center; background: rgba(2, 5, 10, .82); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); padding: 24px; }
+.deck { position: fixed; inset: 0; z-index: 15; display: none; align-items: center; justify-content: center; background: rgba(2, 5, 10, .9); padding: 24px; }
 .deck.open { display: flex; animation: fadein .25s ease; }
 .deck-body { border-radius: 20px; width: 100%; max-width: 1100px; height: 100%; max-height: 820px; display: flex; flex-direction: column; overflow: hidden; animation: rise .35s cubic-bezier(.2, .8, .3, 1.1); }
 .deck-head { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; }
@@ -616,7 +611,6 @@ main { padding: 0 24px 60px; }
   position: sticky; top: var(--topbar-h, 0px); z-index: 4;
   gap: 12px; padding: 8px 0; margin: 0 -8px;
   background: linear-gradient(180deg, rgba(8, 10, 18, .97), rgba(10, 13, 22, .94));
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
   box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .8);
 }
@@ -695,7 +689,6 @@ th[aria-sort] .sort { color: var(--glow-light); }
 .meta-foot {
   position: sticky; bottom: 0; z-index: 4; margin: 0 -24px; padding: 12px 24px;
   background: linear-gradient(180deg, rgba(14, 18, 30, .94), rgba(10, 13, 22, .98));
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
 .meta-detail { padding-bottom: 10px; }
 
