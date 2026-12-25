@@ -1,4 +1,4 @@
-# Lorcana InkForge (web)
+# CardForge (web)
 
 From deck list to tabletop. Explore cards. Discover decks. Print your favorites.
 
