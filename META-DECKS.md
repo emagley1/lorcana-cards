@@ -27,7 +27,7 @@ To check a file yourself: `node tools/check-meta-decks.mjs path/to/file.json`.
   "version": 1,
   "updated": "2026-12-19",            // date the data was gathered, YYYY-MM-DD
   "notes": "Optional sentence shown above the list.",
-  "overview": {                        // optional: the "meta right now" panel, e.g. from duels.ink
+  "overview": {                        // optional: duels.ink summary; feeds the source caption and Ink pairs
     "title": "The meta right now",
     "source": "duels.ink",
     "sourceUrl": "https://duels.ink/stats/core-bo1",
@@ -82,8 +82,9 @@ To check a file yourself: `node tools/check-meta-decks.mjs path/to/file.json`.
 ```
 
 Only `name` and `cards` are required; leave out anything you don't have.
-`overview`, `stats` and matchup `winRate`/`games` are all optional: the overview panel, the stat tiles and the
-Play rate / Win rate columns of the Deck standings table appear only when the file has them.
+`overview`, `stats` and matchup `winRate`/`games` are all optional: the source caption, the Ink pairs panel,
+the stat tiles and the Win / Play rates in Meta Deck Standings appear only when the file has them. The
+"meta right now" overview panel was removed on 2026-12-24; `overview.summary` and `overview.trends` are no longer shown.
 `metaShare` (share of tournament fields) and `stats.playRate` (share of online games) are shown separately.
 Card names must match the printed card: character name, a space-hyphen-space, then the subtitle
 (actions, songs and items have no subtitle). Upper/lower case and punctuation don't matter.
@@ -167,8 +168,8 @@ The whole online meta from duels.ink.
   against the week before. Shares are a percent of that week's games; `shareChange` is in percentage points.
 - `trends.partial` is `true` when the latest week isn't finished yet. Say so on the page when it is.
 - `redPurple.bestInto` and `worstInto` are archetypes' win rates into Amethyst/Ruby Midrange.
-- This is separate from the older top-level `overview` above. The page shows `overview` today and doesn't read
-  the top-level `duelsInk` yet.
+- This is separate from the older top-level `overview` above. The page reads `overview` for the source caption and Ink pairs, and `duelsInk` for the caption's
+  player/turn/going-first numbers, the weekly risers and fallers, and the Red/Purple line in Meta Deck Standings.
 
 ### `window` (top level)
 
@@ -194,7 +195,7 @@ current set became legal.
 - Done: a "Set 14" badge on each deck from `set`.
 - Done: decks whose `duelsInk.match` is `"close"` or `"pair"` show their win/play-rate pills and stat tiles with a
   dashed outline and "≈", a line on the deck page saying whose numbers they are (plus `duelsInk.note`), and "≈"
-  next to the name in Deck standings. The numbers themselves still come from `stats`.
+  next to the name in Meta Deck Standings. The numbers themselves still come from `stats`.
 - Add a separate duels.ink meta section from the top-level `duelsInk`: the overview numbers, the color-pair
   table, the archetype table with weekly shares, the weekly risers and fallers, and best/worst into Red/Purple.
 - Optionally show the `window` dates and rule near the "Updated" line.

@@ -1,5 +1,5 @@
-// "Meta decks", the site's home tab: an overview of the current meta (trends, standings with play
-// and win rates), then trending decks and how to play them, from data/meta-decks.json (format in
+// "Meta decks", the site's home tab: meta stats (a duels.ink source caption, Ink pairs, and Meta Deck
+// Standings with weekly risers and fallers), then trending decks and how to play them, from data/meta-decks.json (format in
 // META-DECKS.md), plus decks saved on this device from "Deck to PDF". Each deck shows its stats,
 // strategy and card list, lets you pick which version of every card to print, and makes the PDF.
 // The address bar says what is open: #cards is the card finder, #deck/<name> one deck, anything
@@ -10,7 +10,7 @@ const MY_DECKS_KEY = 'lorcana-my-decks';
 const INK_COLORS = { amber: '#f4b223', amethyst: '#8b4fbf', emerald: '#2fa65a', ruby: '#d1283c', sapphire: '#1f8ad6', steel: '#9aa6b2' };
 const OUTLOOK = { favored: 'Favored', even: 'Even', unfavored: 'Unfavored' };
 
-const meta = { updated: '', notes: '', overview: null, shared: [], mine: [], current: null, rows: [], loaded: false, sort: null };
+const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [], mine: [], current: null, rows: [], loaded: false, sort: null };
 
 const str = (v) => (typeof v === 'string' ? v.trim() : typeof v === 'number' ? String(v) : '');
 const strList = (v) => (Array.isArray(v) ? v.map((x) => (x && typeof x === 'object' ? str(x.text ?? x.title) : str(x))).filter(Boolean) : str(v) ? [str(v)] : []);
@@ -247,134 +247,255 @@ function winBar(v, label) {
   return bar;
 }
 
-function statCell(v, kind, max, label) {
-  if (v === null) return el('td', { className: 'num na', textContent: '–' });
-  return el('td', { className: 'num' },
-    el('span', { className: 'cell-val', textContent: pct(v) }),
-    kind === 'win' ? winBar(v, label) : shareBar(v, max, label));
-}
-
 function changeEl(v, unit) {
   if (v === null) return '';
   return el('span', { className: `chg ${v > 0 ? 'up' : v < 0 ? 'down' : ''}`, textContent: `${v > 0 ? '▲' : v < 0 ? '▼' : '●'} ${signed(v)}${unit}` });
 }
 
-// ---- Meta overview ----
 
-function overviewEl() {
-  const o = meta.overview;
-  if (!o) return null;
-  const bits = [o.format, o.period, o.games !== null && `${count(o.games)} games`].filter(Boolean);
-  const host = safeHost(o.sourceUrl);
-  const line = el('p', { className: 'sub overview-line', textContent: bits.join(' · ') });
-  if (host || o.source) {
-    line.append(bits.length ? ' · ' : '', 'Data from ');
-    line.append(host ? el('a', { href: o.sourceUrl, target: '_blank', rel: 'noopener', textContent: o.source || host }) : o.source);
-  }
-  const parts = [el('h3', { textContent: o.title || 'The meta right now' }), line];
-  if (o.summary) parts.push(...paragraphs(o.summary));
-  if (o.trends.length) parts.push(el('ul', { className: 'trends' }, ...o.trends.map((t) => el('li', { textContent: t }))));
-  return el('section', { className: 'meta-panel overview' }, ...parts);
+
+// ---- Meta stats: source caption, weekly movers, Ink pairs and Meta Deck Standings ----
+
+// duels.ink names its archetypes differently from our deck names; these are the same decks.
+const DUELS_ALIASES = {
+  'emerald/steel midrange': 'emerald/steel evasive',
+  'amber/emerald circle of life': 'amber/emerald circle',
+  'amethyst/emerald retro device': 'amethyst/emerald retro',
+  'amber/emerald princess aggro': 'amber/emerald elinor aggro',
+  'emerald/ruby ruby r.e.d.': 'emerald/ruby actions (leviathan)',
+  'amber/steel rockstar aggro': 'amber/steel aggro (lilo & stitch)',
+  'amber/emerald aggro songs': 'amber/emerald songs',
+  'amber/steel lilo & stitch songs': 'amber/steel steelsong',
+  'sapphire/steel big ramp': 'sapphire/steel princesses',
+  'emerald/sapphire mouse house': 'emerald/sapphire mickey & minnie',
+  'amber/sapphire control': 'amber/sapphire princesses',
+  'amber/ruby candle control': 'amber/ruby actions (miracle olaf)',
+  'amber/amethyst aggro': 'amber/amethyst pocahontas',
+  'amber/amethyst remember merida': 'amber/amethyst merida',
+};
+
+// The Top 20 deck a duels.ink archetype name refers to, or null when it isn't one of ours.
+function deckForDuelsName(name) {
+  const key = str(name).toLowerCase();
+  if (!key) return null;
+  const alias = DUELS_ALIASES[key];
+  const exact = meta.shared.find((d) => d.name.toLowerCase() === key || (alias && d.name.toLowerCase() === alias));
+  if (exact) return exact;
+  const byArchetype = meta.shared.filter((d) => d.statsMatch && d.statsMatch.match !== 'pair' && d.statsMatch.archetype.toLowerCase() === key);
+  return byArchetype.length === 1 ? byArchetype[0] : null;
 }
 
-const COLUMNS = [
-  { key: 'rank', label: '#', get: (r) => r.rank },
-  { key: 'name', label: 'Deck', get: (r) => r.d.name.toLowerCase() },
-  { key: 'tier', label: 'Tier', get: (r) => num(r.d.tier) ?? 99 },
-  { key: 'share', label: 'Meta share', get: (r) => num(r.d.metaShare) ?? -1, desc: true },
-  { key: 'play', label: 'Play rate', get: (r) => r.d.stats?.playRate ?? -1, desc: true },
+const shortGames = (v) => (v >= 1e6 ? `${(v / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : v >= 1e4 ? `${Math.round(v / 1e3)}K` : count(v));
+
+// "duels.ink · Core BO1 · Set 14 season · 1,510,461 games · 17,805 players · going first wins 57%"
+function sourceCaption() {
+  const o = meta.overview || {};
+  const du = meta.duelsInk && typeof meta.duelsInk === 'object' ? meta.duelsInk : {};
+  const duo = du.overview && typeof du.overview === 'object' ? du.overview : {};
+  const games = o.games ?? num(duo.games);
+  const bits = [o.format || str(du.queue), o.period || (str(du.season) && `${str(du.season)} season`),
+    games !== null && games !== undefined && `${count(games)} games`,
+    num(duo.players) !== null && `${count(num(duo.players))} players`,
+    num(duo.avgTurns) !== null && `${num(duo.avgTurns)} turns avg${str(duo.avgGameLength) ? ` (${str(duo.avgGameLength)})` : ''}`,
+    num(duo.goingFirstWinRate) !== null && `going first wins ${pct(num(duo.goingFirstWinRate))}`].filter(Boolean);
+  const url = o.sourceUrl || str(du.source);
+  const host = safeHost(url);
+  const name = o.source || host;
+  if (!bits.length && !name) return null;
+  const cap = el('p', { className: 'meta-source' });
+  if (name) cap.append(host ? el('a', { href: url, target: '_blank', rel: 'noopener', textContent: name }) : name);
+  if (bits.length) cap.append(name ? ' · ' : '', bits.join(' · '));
+  return cap;
+}
+
+// A <details> panel, open by default; remembers being collapsed while you look at a deck.
+function statsPanel(key, title, hint, ...content) {
+  const panel = el('details', { className: `meta-panel ${key}` },
+    el('summary', { className: 'panel-head' },
+      el('h3', { textContent: title }),
+      hint ? el('span', { className: 'panel-hint', textContent: hint }) : '',
+      el('span', { className: 'panel-caret', 'aria-hidden': 'true' })),
+    ...content.filter(Boolean));
+  panel.open = meta.closed?.[key] !== true;
+  panel.addEventListener('toggle', () => { meta.closed = { ...(meta.closed || {}), [key]: !panel.open }; });
+  return panel;
+}
+
+// Weekly risers and fallers from duels.ink, as small chips that open the matching deck when there is one.
+function moversEl() {
+  const t = meta.duelsInk?.trends;
+  if (!t || typeof t !== 'object') return null;
+  const pick = (list, dir) => (Array.isArray(list) ? list : [])
+    .filter((x) => x && str(x.name) && num(x.shareChange) !== null)
+    .slice(0, 3).map((x) => ({ dir, name: str(x.name), change: num(x.shareChange), winRate: num(x.winRate) }));
+  const movers = [...pick(t.risers, 'up'), ...pick(t.fallers, 'down')];
+  if (!movers.length) return null;
+  const week = /^\d{4}-\d{2}-\d{2}$/.test(str(t.week)) ? friendlyDate(str(t.week)).replace(/, \d{4}$/, '') : '';
+  const chips = movers.map((m) => {
+    const d = deckForDuelsName(m.name);
+    const label = `${m.dir === 'up' ? 'Rising' : 'Falling'}: ${m.name}, share ${signed(m.change)} pts${m.winRate !== null ? `, ${pct(m.winRate)} win rate this week` : ''}`;
+    const kids = [
+      el('span', { className: 'mover-arrow', 'aria-hidden': 'true', textContent: m.dir === 'up' ? '▲' : '▼' }),
+      el('span', { className: 'mover-name', textContent: m.name }),
+      el('b', { textContent: signed(m.change) }),
+      m.winRate !== null ? el('span', { className: 'mover-wr', textContent: `${pct(m.winRate)} WR` }) : '',
+    ];
+    const chip = d ? el('a', { className: `mover ${m.dir}`, href: deckLink(d, false) }, ...kids) : el('span', { className: `mover ${m.dir}` }, ...kids);
+    chip.title = label + (d && d.name.toLowerCase() !== m.name.toLowerCase() ? ` (our ${d.name})` : '');
+    return chip;
+  });
+  return el('div', { className: 'movers' },
+    el('span', { className: 'movers-label', textContent: `This week${week ? ` (${week}${t.partial ? ', partial' : ''})` : ''}`, title: str(t.note) }),
+    ...chips);
+}
+
+// Red/Purple (Amethyst/Ruby) in one line: its own win rate, and the best and worst decks into it.
+function redPurpleLine() {
+  const rp = meta.duelsInk?.redPurple;
+  if (!rp || typeof rp !== 'object') return null;
+  const best = Array.isArray(rp.bestInto) ? rp.bestInto[0] : null;
+  const worst = Array.isArray(rp.worstInto) ? rp.worstInto[0] : null;
+  const pairWr = num(rp.pairWinRate);
+  if (pairWr === null && !best && !worst) return null;
+  const line = el('p', { className: 'rp-line', title: str(rp.note) });
+  line.append(el('span', { className: 'rp-dot', 'aria-hidden': 'true' }), el('b', { textContent: 'Red/Purple' }));
+  if (pairWr !== null) line.append(` wins ${pct(pairWr)}${num(rp.pairGames) !== null ? ` of ${count(num(rp.pairGames))} games` : ''}`);
+  const into = (x, word) => {
+    if (!x || !str(x.name) || num(x.winRate) === null) return;
+    const d = deckForDuelsName(x.name);
+    line.append(` · ${word} into it: `, d ? el('a', { href: deckLink(d, false), textContent: str(x.name) }) : str(x.name), ` ${pct(num(x.winRate))}`);
+  };
+  into(best, 'best');
+  into(worst, 'worst');
+  return line;
+}
+
+function inkPairsEl() {
+  const pairs = [...(meta.overview?.inkPairs || [])].sort((a, b) => (b.playRate ?? -1) - (a.playRate ?? -1) || (b.games ?? 0) - (a.games ?? 0));
+  if (!pairs.length) return null;
+  const maxPlay = Math.max(...pairs.map((p) => p.playRate ?? 0));
+  const top = pairs.find((p) => p.playRate !== null) || null;
+  const rows = pairs.map((p) => {
+    const name = p.inks.join(' / ');
+    const games = el('span', { className: 'pair-games', textContent: p.games !== null ? `${shortGames(p.games)} games` : '' });
+    if (p.games !== null) games.title = `${count(p.games)} games`;
+    return el('li', { className: `pair-row${p === top ? ' top' : ''}` },
+      el('span', { className: 'pair-name' }, inkDots(p.inks), el('span', { textContent: name }),
+        p === top ? el('span', { className: 'pair-top', textContent: 'Most played' }) : ''),
+      el('span', { className: 'pair-play', title: p.playRate !== null ? `${name}: played in ${p.playRate}% of games` : '' },
+        p.playRate !== null ? shareBar(p.playRate, maxPlay, `${name}: played in ${p.playRate}% of games`) : '',
+        el('b', { textContent: p.playRate !== null ? pct(p.playRate) : '–' })),
+      el('span', { className: 'pair-win' },
+        p.winRate !== null ? winBar(p.winRate, `${name}: wins ${p.winRate}% of games`) : '',
+        el('b', { className: p.winRate === null ? '' : p.winRate >= 50 ? 'above' : 'below', textContent: p.winRate !== null ? pct(p.winRate) : '–' })),
+      games);
+  });
+  const head = el('li', { className: 'pair-row pair-head', 'aria-hidden': 'true' },
+    el('span', { textContent: 'Inks' }), el('span', { className: 'pair-games', textContent: 'Games' }),
+    el('span', { className: 'pair-play', textContent: 'Play' }), el('span', { className: 'pair-win', textContent: 'Win' }));
+  return statsPanel('ink-pairs', 'Ink pairs', 'by play rate', el('ol', { className: 'pair-list' }, head, ...rows));
+}
+
+const STAND_SORTS = [
+  { key: 'rank', label: 'Rank', get: (r) => r.rank },
   { key: 'win', label: 'Win rate', get: (r) => r.d.stats?.winRate ?? -1, desc: true },
-  { key: 'games', label: 'Games', get: (r) => r.d.stats?.games ?? -1, desc: true },
+  { key: 'play', label: 'Play rate', get: (r) => r.d.stats?.playRate ?? -1, desc: true },
+  { key: 'share', label: 'Meta share', get: (r) => num(r.d.metaShare) ?? -1, desc: true },
 ];
 
-// Every deck in one sortable table, when the file has numbers to compare.
+// Tournament record from the deck summary, e.g. "32 top-cut slots (54 weighted) and 5 wins".
+function tourneyRecord(d) {
+  const m = /(\d+) top-cut slots? \((\d+) weighted\)(?:\s+and\s+(\d+) wins?)?/.exec(d.summary || '');
+  return m ? { slots: Number(m[1]), weighted: Number(m[2]), wins: m[3] !== undefined ? Number(m[3]) : null } : null;
+}
+
+function miniStat(label, value, change, kind, max, title) {
+  const box = el('span', { className: `mini mini-${kind}`, title });
+  box.append(el('span', { className: 'mini-label', textContent: label }));
+  const vals = el('span', { className: 'mini-vals' });
+  box.append(vals);
+  if (value === null || value === undefined) { vals.append(el('b', { className: 'na', textContent: '–' })); return box; }
+  vals.append(el('b', { textContent: pct(value) }));
+  if (kind === 'win') vals.append(winBar(value, title));
+  else vals.append(shareBar(value, max, title));
+  if (change !== null && change !== undefined) vals.append(changeEl(change, ''));
+  return box;
+}
+
+// Every deck as a tight ranked list; each row opens that deck.
 function standingsEl() {
   const rows = meta.shared.map((d, i) => ({ d, rank: i + 1 }));
   const has = {
-    tier: rows.some((r) => r.d.tier),
     share: rows.some((r) => num(r.d.metaShare) !== null),
     play: rows.some((r) => r.d.stats?.playRate != null),
     win: rows.some((r) => r.d.stats?.winRate != null),
-    games: rows.some((r) => r.d.stats?.games != null),
   };
-  if (!has.share && !has.play && !has.win) return null;
-  const cols = COLUMNS.filter((c) => has[c.key] !== false);
+  if (!rows.length || (!has.share && !has.play && !has.win)) return null;
+  const sorts = STAND_SORTS.filter((s) => s.key === 'rank' || has[s.key]);
   const sort = meta.sort || { key: 'rank', desc: false };
-  const col = cols.find((c) => c.key === sort.key) || cols[0];
+  const col = sorts.find((s) => s.key === sort.key) || sorts[0];
   rows.sort((a, b) => {
     const x = col.get(a); const y = col.get(b);
     return (x < y ? -1 : x > y ? 1 : a.rank - b.rank) * (sort.desc ? -1 : 1);
   });
   const maxShare = Math.max(...rows.map((r) => num(r.d.metaShare) ?? 0));
   const maxPlay = Math.max(...rows.map((r) => r.d.stats?.playRate ?? 0));
+  const anyLoose = rows.some((r) => looseMatch(r.d));
+  const anyRecord = rows.some((r) => tourneyRecord(r.d));
 
-  const headRow = el('tr', {}, ...cols.map((c) => {
-    const active = c.key === col.key;
-    const btn = el('button', { type: 'button', className: 'sort', textContent: c.label + (active ? (sort.desc ? ' ▼' : ' ▲') : '') });
-    btn.onclick = () => {
-      meta.sort = { key: c.key, desc: active ? !sort.desc : !!c.desc };
-      const old = document.querySelector('.standings');
-      if (old) old.replaceWith(standingsEl());
-    };
-    const th = el('th', { scope: 'col', className: ['rank', 'name'].includes(c.key) ? c.key : `num col-${c.key}` }, btn);
-    if (active) th.setAttribute('aria-sort', sort.desc ? 'descending' : 'ascending');
-    return th;
-  }));
+  const sortBar = el('div', { className: 'stand-sort', role: 'group', 'aria-label': 'Sort standings' },
+    el('span', { className: 'stand-sort-label', textContent: 'Sort' }),
+    ...sorts.map((s) => {
+      const active = s.key === col.key;
+      const btn = el('button', { type: 'button', className: `sort-chip${active ? ' active' : ''}`, textContent: s.label + (active && s.key !== 'rank' ? (sort.desc ? ' ▼' : ' ▲') : '') });
+      btn.setAttribute('aria-pressed', String(active));
+      btn.onclick = () => {
+        meta.sort = { key: s.key, desc: active && s.key !== 'rank' ? !sort.desc : !!s.desc };
+        const old = document.querySelector('.standings');
+        if (old) old.replaceWith(standingsEl());
+      };
+      return btn;
+    }));
 
-  const body = rows.map(({ d, rank }) => {
+  const list = rows.map(({ d, rank }) => {
     const st = d.stats || {};
-    const cells = {
-      rank: el('td', { className: 'rank', textContent: rank }),
-      name: el('td', { className: 'name' }, el('a', { href: deckLink(d, false) }, inkDots(d.inks), el('span', { textContent: d.name })),
-        looseMatch(d) && (has.play || has.win) ? el('span', { className: 'approx', textContent: '≈', title: looseText(d) }) : ''),
-      tier: el('td', { className: 'num col-tier', textContent: d.tier || '–' }),
-      share: statCell(num(d.metaShare), 'share', maxShare, `${d.name}: ${d.metaShare}% of the tournament meta`),
-      play: (() => {
-        const td = statCell(st.playRate ?? null, 'share', maxPlay, `${d.name}: played in ${st.playRate}% of games`);
-        if (st.playRateChange != null) td.append(changeEl(st.playRateChange, ''));
-        return td;
-      })(),
-      win: (() => {
-        const td = statCell(st.winRate ?? null, 'win', 0, `${d.name}: wins ${st.winRate}% of games`);
-        if (st.winRateChange != null) td.append(changeEl(st.winRateChange, ''));
-        return td;
-      })(),
-      games: el('td', { className: 'num col-games', textContent: st.games != null ? count(st.games) : '–' }),
-    };
-    return el('tr', {}, ...cols.map((c) => cells[c.key]));
+    const loose = looseMatch(d);
+    const rec = tourneyRecord(d);
+    const rp = redPurpleFavored(d);
+    const facts = [];
+    if (d.set) facts.push(el('span', { className: 'pill pill-set', textContent: /^\d+$/.test(d.set) ? `Set ${d.set}` : d.set }));
+    if (d.tier) facts.push(el('span', { className: 'stand-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
+    if (rec) {
+      facts.push(el('span', { className: 'stand-cuts',
+        title: `${rec.slots} top-cut slot${rec.slots === 1 ? '' : 's'}, ${rec.weighted} weighted (DLC ×3, CCQ ×2)${rec.wins !== null ? `, ${rec.wins} win${rec.wins === 1 ? '' : 's'}` : ''}`,
+        textContent: `${rec.weighted} wtd · ${rec.slots} cut${rec.slots === 1 ? '' : 's'}${rec.wins ? ` · ${rec.wins} win${rec.wins === 1 ? '' : 's'}` : ''}` }));
+    }
+    if (st.games != null) facts.push(el('span', { className: 'stand-games', textContent: `${shortGames(st.games)} games`, title: `${count(st.games)} online games` }));
+    const name = el('span', { className: 'stand-name' }, inkDots(d.inks), el('span', { className: 'stand-title', textContent: d.name }));
+    if (loose && (has.play || has.win)) name.append(el('span', { className: 'approx', textContent: '≈', title: looseText(d) }));
+    if (rp) name.append(redPurpleBadge(rp));
+    const stats = el('span', { className: 'stand-stats' });
+    if (has.win) stats.append(miniStat('Win', st.winRate ?? null, st.winRateChange ?? null, 'win', 0, `${d.name}: wins ${st.winRate}% of online games`));
+    if (has.play) stats.append(miniStat('Play', st.playRate ?? null, st.playRateChange ?? null, 'play', maxPlay, `${d.name}: played in ${st.playRate}% of online games`));
+    if (has.share) stats.append(miniStat('Meta', num(d.metaShare), null, 'share', maxShare, `${d.name}: ${d.metaShare}% of the tournament meta`));
+    if (loose) stats.classList.add('loose');
+    return el('li', {}, el('a', { className: `stand-row${rank <= 3 ? ' podium' : ''}`, href: deckLink(d, false) },
+      el('span', { className: 'stand-rank', textContent: rank }),
+      el('span', { className: 'stand-main' }, name, facts.length ? el('span', { className: 'stand-facts' }, ...facts) : ''),
+      stats));
   });
 
   const notes = [];
-  if (has.share) notes.push('Meta share is the deck\'s part of recent tournament fields.');
-  if (has.play || has.win) notes.push(`Play and win rates come from ${meta.overview?.source || 'online games'}; the bar marks 50%, and ▲▼ show the change in points since the last update.`);
-  if ((has.play || has.win) && rows.some((r) => looseMatch(r.d))) notes.push('≈ means the online numbers are for a similar deck or the whole ink pair, not that exact list.');
-  return el('section', { className: 'meta-panel standings' },
-    el('h3', { textContent: 'Deck standings' }),
-    el('div', { className: 'table-wrap' }, el('table', {}, el('thead', {}, headRow), el('tbody', {}, ...body))),
+  if (has.win || has.play) notes.push(`Win and play rates: ${meta.overview?.source || 'duels.ink'}; ▲▼ = change since last update.`);
+  if (has.share) notes.push('Meta = tournament meta share.');
+  if (anyRecord) notes.push('Wtd = weighted top-cut slots.');
+  if (anyLoose) notes.push('≈ = online stats for a similar deck or ink pair.');
+  return statsPanel('standings', 'Meta Deck Standings', `${rows.length} decks`,
+    moversEl(),
+    sortBar,
+    el('ol', { className: 'stand-list' }, ...list),
+    redPurpleLine(),
     el('p', { className: 'sub table-note', textContent: notes.join(' ') }));
-}
-
-function inkPairsEl() {
-  const pairs = meta.overview?.inkPairs || [];
-  if (!pairs.length) return null;
-  const maxPlay = Math.max(...pairs.map((p) => p.playRate ?? 0));
-  const hasGames = pairs.some((p) => p.games !== null);
-  return el('section', { className: 'meta-panel ink-pairs' },
-    el('h3', { textContent: 'Ink pairs' }),
-    el('div', { className: 'table-wrap' }, el('table', {},
-      el('thead', {}, el('tr', {},
-        el('th', { scope: 'col', className: 'name', textContent: 'Inks' }),
-        el('th', { scope: 'col', className: 'num', textContent: 'Play rate' }),
-        el('th', { scope: 'col', className: 'num', textContent: 'Win rate' }),
-        hasGames ? el('th', { scope: 'col', className: 'num col-games', textContent: 'Games' }) : '')),
-      el('tbody', {}, ...pairs.map((p) => {
-        const name = p.inks.join(' / ');
-        return el('tr', {},
-          el('td', { className: 'name' }, el('span', { className: 'pair' }, inkDots(p.inks), el('span', { textContent: name }))),
-          statCell(p.playRate, 'share', maxPlay, `${name}: played in ${p.playRate}% of games`),
-          statCell(p.winRate, 'win', 0, `${name}: wins ${p.winRate}% of games`),
-          hasGames ? el('td', { className: 'num col-games', textContent: p.games !== null ? count(p.games) : '–' }) : '');
-      })))));
 }
 
 const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -417,8 +538,12 @@ function renderMetaList() {
   const parts = [];
   if (meta.updated) parts.push(updatedStamp(meta.updated));
   if (meta.notes) parts.push(el('p', { className: 'meta-intro', textContent: meta.notes }));
-  const panels = [overviewEl(), inkPairsEl(), standingsEl()].filter(Boolean);
-  if (panels.length) parts.push(el('div', { className: 'meta-panels' }, ...panels));
+  const panels = [inkPairsEl(), standingsEl()].filter(Boolean);
+  if (panels.length) {
+    const caption = sourceCaption();
+    if (caption) parts.push(caption);
+    parts.push(el('div', { className: 'meta-panels' }, ...panels));
+  }
   if (meta.shared.length) {
     parts.push(el('h3', { textContent: 'Decks' }));
     parts.push(el('div', { className: 'top-deck-grid' }, ...meta.shared.map((d) => metaTile(d, false))));
@@ -628,6 +753,7 @@ async function initMetaDecks() {
       meta.updated = str(data.updated);
       meta.notes = str(data.notes);
       meta.overview = cleanOverview(data.overview);
+      meta.duelsInk = data.duelsInk && typeof data.duelsInk === 'object' ? data.duelsInk : null;
     }
   } catch (err) {
     console.error('Could not read', META_URL, err);
