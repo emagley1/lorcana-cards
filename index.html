@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="icon.png">
-  <title>Lorcana Card Finder</title>
+  <title>Lorcana InkForge · From deck list to tabletop</title>
+  <meta name="description" content="Lorcana InkForge: explore cards, discover decks, print your favorites.">
   <meta name="theme-color" content="#03060c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
-  <!-- Asset version 20261225b: bump the ?v= value on every local CSS and JS include below whenever any CSS or JS file changes, so browsers never mix new files with cached old ones. -->
-  <link rel="stylesheet" href="style.css?v=20261225b">
+  <!-- Asset version 20261225d: bump the ?v= value on every local CSS and JS include below whenever any CSS or JS file changes, so browsers never mix new files with cached old ones. -->
+  <link rel="stylesheet" href="style.css?v=20261225d">
 </head>
 <body>
   <div class="underworld" aria-hidden="true">
@@ -41,6 +42,7 @@
     <svg class="gem g5"><use href="#gem"/></svg>
     <svg class="gem g6"><use href="#gem"/></svg>
     <svg class="gem g7"><use href="#gem"/></svg>
+    <div class="wisps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="embers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 
@@ -48,8 +50,9 @@
     <div class="brand">
       <img src="icon.png" alt="" class="brand-icon">
       <div class="brand-text">
-        <span class="brand-name">Lorcana</span>
-        <span class="brand-sub">Card Finder</span>
+        <span class="brand-kicker">Lorcana</span>
+        <span class="brand-name">InkForge</span>
+        <span class="brand-sub">From deck list to tabletop</span>
       </div>
     </div>
     <div class="search">
@@ -61,7 +64,10 @@
   <div class="hero" aria-hidden="true">
     <div class="hero-art"></div>
     <img class="hero-logo" src="assets/inkdark-logo.png" alt="">
-    <p class="hero-tag">Villains rise from the shadows</p>
+    <div class="hero-tag">
+      <p class="hero-tagline">From deck list to tabletop</p>
+      <p class="hero-pitch">Explore cards. Discover decks. Print your favorites.</p>
+    </div>
     <div class="hero-fire"><i style="left:-2%"></i><i style="left:5%"></i><i style="left:12%"></i><i style="left:19%"></i><i style="left:26%"></i><i style="left:33%"></i><i style="left:40%"></i><i style="left:47%"></i><i style="left:54%"></i><i style="left:61%"></i><i style="left:68%"></i><i style="left:75%"></i><i style="left:82%"></i><i style="left:89%"></i><i style="left:96%"></i></div>
   </div>
 
@@ -165,12 +171,12 @@
   </div>
 
   <div id="toast" class="toast"></div>
-  <script src="vendor/jspdf.umd.min.js?v=20261225b"></script>
-  <script src="vendor/jszip.min.js?v=20261225b"></script>
-  <script src="app.js?v=20261225b"></script>
-  <script src="deck.js?v=20261225b"></script>
-  <script src="coconut.js?v=20261225b"></script>
-  <script src="metadecks.js?v=20261225b"></script>
-  <script src="magic.js?v=20261225b"></script>
+  <script src="vendor/jspdf.umd.min.js?v=20261225d"></script>
+  <script src="vendor/jszip.min.js?v=20261225d"></script>
+  <script src="app.js?v=20261225d"></script>
+  <script src="deck.js?v=20261225d"></script>
+  <script src="coconut.js?v=20261225d"></script>
+  <script src="metadecks.js?v=20261225d"></script>
+  <script src="magic.js?v=20261225d"></script>
 </body>
 </html>

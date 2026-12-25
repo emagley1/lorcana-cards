@@ -1,4 +1,6 @@
-# Lorcana Card Finder (web)
+# Lorcana InkForge (web)
+
+From deck list to tabletop. Explore cards. Discover decks. Print your favorites.
 
 Static site: open index.html from any web server. No build step.
 

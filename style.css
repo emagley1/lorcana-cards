@@ -107,10 +107,40 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
   100% { translate: -25px -110vh; opacity: 0; }
 }
 
+/* Hades' fire: a few small blue flames that drift across the page now and then, like the Hyperia City petals did. */
+.wisps i {
+  position: absolute; top: 105vh; width: 16px; height: 26px; opacity: 0;
+  animation: wisp linear infinite;
+}
+.wisps i::before {
+  content: ""; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.78' r='.75'%3E%3Cstop offset='0' stop-color='%23f2fcff'/%3E%3Cstop offset='.35' stop-color='%236fd0ff'/%3E%3Cstop offset='1' stop-color='%231f6fd0' stop-opacity='.15'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='url%28%23g%29' d='M10 1C12 7 18 11 18 20a8 8 0 0 1-16 0c0-4 2-6 3-9 1 3 2 4 3 4-1-5 0-9 2-14z'/%3E%3Cpath fill='%23f2fcff' opacity='.8' d='M10 14c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-5 0 1 1 2 1 2 0-2 0-3 1-5z'/%3E%3C/svg%3E") center / contain no-repeat;
+  filter: drop-shadow(0 0 6px rgba(76, 195, 255, .85));
+  transform-origin: 50% 90%; animation: wispflick .9s ease-in-out infinite alternate;
+}
+.wisps i:nth-child(1) { left: 8%; animation-duration: 26s; animation-delay: -3s; }
+.wisps i:nth-child(2) { left: 27%; animation-duration: 31s; animation-delay: -17s; scale: .7; }
+.wisps i:nth-child(3) { left: 46%; animation-duration: 28s; animation-delay: -9s; scale: .85; }
+.wisps i:nth-child(4) { left: 63%; animation-duration: 34s; animation-delay: -24s; scale: .6; }
+.wisps i:nth-child(5) { left: 79%; animation-duration: 29s; animation-delay: -12s; }
+.wisps i:nth-child(6) { left: 92%; animation-duration: 33s; animation-delay: -28s; scale: .75; }
+.wisps i:nth-child(7) { left: 18%; animation-duration: 37s; animation-delay: -31s; scale: .55; }
+.wisps i:nth-child(8) { left: 54%; animation-duration: 40s; animation-delay: -5s; scale: .65; }
+.wisps i:nth-child(3n)::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.78' r='.75'%3E%3Cstop offset='0' stop-color='%23f0fff7'/%3E%3Cstop offset='.35' stop-color='%237ff0b8'/%3E%3Cstop offset='1' stop-color='%231fa86a' stop-opacity='.15'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath fill='url%28%23g%29' d='M10 1C12 7 18 11 18 20a8 8 0 0 1-16 0c0-4 2-6 3-9 1 3 2 4 3 4-1-5 0-9 2-14z'/%3E%3Cpath fill='%23f0fff7' opacity='.8' d='M10 14c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-5 0 1 1 2 1 2 0-2 0-3 1-5z'/%3E%3C/svg%3E"); filter: drop-shadow(0 0 6px rgba(62, 224, 143, .75)); }
+@keyframes wisp {
+  0% { translate: 0 0; rotate: 0deg; opacity: 0; }
+  8% { opacity: .55; }
+  30% { translate: 45px -38vh; rotate: 12deg; }
+  60% { translate: -30px -75vh; rotate: -10deg; opacity: .45; }
+  90% { opacity: .3; }
+  100% { translate: 25px -118vh; rotate: 6deg; opacity: 0; }
+}
+@keyframes wispflick { from { transform: scaleY(.8) scaleX(1.05); } to { transform: scaleY(1.12) scaleX(.92); } }
+
 /* ---- Hero banner: Into the Inkdark key art, set logo and a line of Hades' blue fire ---- */
 .hero {
-  position: relative; height: clamp(160px, 22vw, 270px); overflow: hidden;
-  display: flex; align-items: center; padding: 0 4vw;
+  position: relative; height: clamp(180px, 24vw, 290px); overflow: hidden;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; padding: 0 4vw 18px;
 }
 .hero-art {
   position: absolute; inset: 0 0 0 22%;
@@ -125,14 +155,16 @@ h2 { font-family: var(--heading); font-weight: 700; letter-spacing: .03em; }
   background: radial-gradient(ellipse 45% 80% at 18% 55%, rgba(2, 4, 10, .75), transparent 75%);
 }
 .hero-logo {
-  position: relative; width: min(42vw, 440px); height: auto;
+  position: relative; width: min(36vw, 380px); height: auto;
   filter: drop-shadow(0 0 22px rgba(76, 195, 255, .45)) drop-shadow(0 6px 18px rgba(0, 0, 0, .7));
 }
-.hero-tag {
-  position: absolute; left: 4vw; bottom: 22px; margin: 0;
-  font-family: var(--heading); font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--glow-light);
-  text-shadow: 0 0 10px rgba(76, 195, 255, .8);
+.hero-tag { position: relative; padding-left: 6px; }
+.hero-tag p { margin: 0; }
+.hero-tagline {
+  font-family: var(--heading); font-weight: 700; font-size: clamp(13px, 1.6vw, 20px); letter-spacing: .18em; text-transform: uppercase; color: var(--glow-light);
+  text-shadow: 0 0 12px rgba(76, 195, 255, .85), 0 2px 6px rgba(0, 0, 0, .8);
 }
+.hero-pitch { margin-top: 3px !important; font-size: clamp(12px, 1.2vw, 15px); color: var(--muted); text-shadow: 0 1px 4px rgba(0, 0, 0, .9); }
 .hero-fire { position: absolute; left: 0; right: 0; bottom: 0; height: 80px; pointer-events: none; }
 .hero-fire::before {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
@@ -206,6 +238,7 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; color: 
 .brand-icon { width: 42px; height: 42px; border-radius: 50%; filter: drop-shadow(0 0 10px rgba(76, 195, 255, .7)) drop-shadow(0 -4px 10px rgba(62, 170, 255, .5)); animation: hadesglow 2.4s ease-in-out infinite alternate; }
 @keyframes hadesglow { to { filter: drop-shadow(0 0 16px rgba(76, 195, 255, .95)) drop-shadow(0 -6px 14px rgba(62, 224, 143, .45)); } }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
+.brand-kicker { font-family: var(--heading); font-size: 10px; letter-spacing: .5em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; padding-left: 2px; }
 .brand-name {
   font-family: var(--heading); font-weight: 700; font-size: 27px; letter-spacing: .1em;
   background: linear-gradient(100deg, #9fe9ff 0%, #e6f7ff 22%, #4cc3ff 40%, #2f86e8 58%, #9fe9ff 76%, #e6f7ff 100%);
@@ -214,7 +247,7 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; color: 
   animation: hadesflame 7s ease-in-out infinite alternate;
 }
 @keyframes hadesflame { to { background-position: 100% 0; } }
-.brand-sub { font-family: var(--heading); font-size: 11px; letter-spacing: .38em; text-transform: uppercase; color: var(--muted); margin-top: 3px; padding-left: 2px; }
+.brand-sub { font-family: var(--heading); font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: 3px; padding-left: 2px; }
 .search { flex: 1; position: relative; }
 .search::before {
   content: "✦"; position: absolute; left: 18px; top: 50%; transform: translateY(-50%);
@@ -554,8 +587,9 @@ main { padding: 0 24px 60px; }
   .viewer-info { width: auto; overflow: visible; }
 }
 @media (max-width: 520px) {
-  .hero-tag { font-size: 9px; letter-spacing: .22em; bottom: 14px; }
-  .hero-logo { width: 48vw; margin-top: -14px; }
+  .hero-logo { width: 46vw; }
+  .hero-tagline { font-size: 11px; letter-spacing: .12em; }
+  .hero-pitch { font-size: 11px; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .brand-sub { display: none; }
   .deck-button, .cart-button { padding: 9px 12px; }
@@ -692,7 +726,7 @@ th[aria-sort] .sort { color: var(--glow-light); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .embers, .hero-fire { display: none; }
+  .embers, .hero-fire, .wisps { display: none; }
 }
 
 /* ---- Meta stats: source caption, Ink pairs and Meta Deck Standings ---- */
