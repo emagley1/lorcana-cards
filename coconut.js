@@ -31,6 +31,8 @@ function cleanCoconutDeck(d) {
   if (!out) return null;
   out.isCoconut = true;
   if (!out.coconut) out.coconut = cleanCoconut(d && d.coconut);
+  // Share of Coconut decks built on duels.ink with this leader (cleanStats keeps only the Core fields).
+  if (out.stats && d && d.stats && typeof d.stats === 'object') out.stats.metaShare = num(d.stats.metaShare);
   return out;
 }
 
@@ -144,6 +146,100 @@ function coconutCombosEl() {
   return panel;
 }
 
+const COCO_STAND_SORTS = [
+  { key: 'rank', label: 'Rank', get: (r) => r.rank },
+  { key: 'win', label: 'Win rate', get: (r) => r.d.stats?.winRate ?? -1, desc: true },
+  { key: 'play', label: 'Play rate', get: (r) => r.d.stats?.playRate ?? -1, desc: true },
+  { key: 'share', label: 'Meta share', get: (r) => r.d.stats?.metaShare ?? -1, desc: true },
+];
+
+// Same fixed slots as the Meta tab's miniStat, but the win bar is centered on the Coconut average.
+function coconutMiniStat(label, value, change, kind, max, title) {
+  const box = el('span', { className: `mini mini-${kind}`, title });
+  box.append(el('span', { className: 'mini-label', textContent: label }));
+  const vals = el('span', { className: 'mini-vals' });
+  box.append(vals);
+  if (value === null || value === undefined) vals.append(el('b', { className: 'na', textContent: '\u2013' }));
+  else vals.append(el('b', { textContent: pct(value) }));
+  const barSlot = el('span', { className: 'mini-bar' });
+  if (value !== null && value !== undefined) {
+    barSlot.append(kind === 'win' ? coconutWinBar(value, title) : shareBar(value, max, title));
+  }
+  vals.append(barSlot);
+  const chgSlot = el('span', { className: 'mini-chg' });
+  if (change !== null && change !== undefined) chgSlot.append(changeEl(change, ''));
+  vals.append(chgSlot);
+  return box;
+}
+
+// "Coconut Deck Standings": every Coconut deck as a tight ranked list, built like Meta Deck Standings.
+// Win, play and meta numbers are the deck's leader's duels.ink stats.
+function coconutStandingsEl() {
+  const rows = coco.decks.map((d, i) => ({ d, rank: i + 1 }));
+  const has = {
+    share: rows.some((r) => r.d.stats?.metaShare != null),
+    play: rows.some((r) => r.d.stats?.playRate != null),
+    win: rows.some((r) => r.d.stats?.winRate != null),
+  };
+  if (!rows.length || (!has.share && !has.play && !has.win)) return null;
+  const sorts = COCO_STAND_SORTS.filter((s) => s.key === 'rank' || has[s.key]);
+  const sort = coco.sort || { key: 'rank', desc: false };
+  const col = sorts.find((s) => s.key === sort.key) || sorts[0];
+  rows.sort((a, b) => {
+    const x = col.get(a); const y = col.get(b);
+    // Ties keep the original rank order, whichever way the column is sorted.
+    if (x === y) return a.rank - b.rank;
+    return (x < y ? -1 : 1) * (sort.desc ? -1 : 1);
+  });
+  const maxShare = Math.max(...rows.map((r) => r.d.stats?.metaShare ?? 0));
+  const maxPlay = Math.max(...rows.map((r) => r.d.stats?.playRate ?? 0));
+
+  const sortBar = el('div', { className: 'stand-sort', role: 'group', 'aria-label': 'Sort standings' },
+    el('span', { className: 'stand-sort-label', textContent: 'Sort' }),
+    ...sorts.map((s) => {
+      const active = s.key === col.key;
+      const btn = el('button', { type: 'button', className: `sort-chip${active ? ' active' : ''}`, textContent: s.label + (active && s.key !== 'rank' ? (sort.desc ? ' ▼' : ' ▲') : '') });
+      btn.setAttribute('aria-pressed', String(active));
+      btn.onclick = () => {
+        coco.sort = { key: s.key, desc: active && s.key !== 'rank' ? !sort.desc : !!s.desc };
+        const old = document.querySelector('.coconut-standings');
+        if (old) old.replaceWith(coconutStandingsEl());
+      };
+      return btn;
+    }));
+
+  const list = rows.map(({ d, rank }) => {
+    const st = d.stats || {};
+    const c = d.coconut;
+    const facts = [];
+    if (d.tier) facts.push(el('span', { className: 'stand-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
+    if (st.games != null) facts.push(el('span', { className: 'stand-games', textContent: `${shortGames(st.games)} games`, title: `${count(st.games)} duels.ink games with this leader` }));
+    const name = el('span', { className: 'stand-name' }, inkDots(d.inks), el('span', { className: 'stand-title', textContent: d.name }));
+    if (c) {
+      name.append(el('span', { className: 'stand-leader', title: `Leader: ${c.name}` },
+        c.ink ? inkDots([c.ink]) : '',
+        el('span', { className: 'stand-leader-label', textContent: 'Leader' }),
+        el('span', { className: 'stand-leader-name', textContent: c.name })));
+    }
+    const stats = el('span', { className: 'stand-stats' });
+    if (has.win) stats.append(coconutMiniStat('Win', st.winRate ?? null, st.winRateChange ?? null, 'win', 0, `${d.name}: ${c ? c.name : 'leader'} wins ${st.winRate}% of games (average ${COCONUT_AVG_WIN}%)`));
+    if (has.play) stats.append(coconutMiniStat('Play', st.playRate ?? null, st.playRateChange ?? null, 'play', maxPlay, `${d.name}: ${c ? c.name : 'leader'} played in ${st.playRate}% of seats`));
+    if (has.share) stats.append(coconutMiniStat('Meta', st.metaShare ?? null, null, 'share', maxShare, `${d.name}: ${st.metaShare}% of Coconut decks built`));
+    return el('li', {}, el('a', { className: `stand-row${rank <= 3 ? ' podium' : ''}`, href: deckLink(d, false) },
+      el('span', { className: 'stand-rank', textContent: rank }),
+      el('span', { className: 'stand-main' }, name, facts.length ? el('span', { className: 'stand-facts' }, ...facts) : ''),
+      stats));
+  });
+
+  const panel = statsPanel('coconut-standings', 'Coconut Deck Standings', `${rows.length} decks`,
+    sortBar,
+    el('ol', { className: 'stand-list' }, ...list),
+    el('p', { className: 'sub table-note', textContent: 'Win and play rates: duels.ink, by leader, all-time; ▲▼ = last 30 days vs all-time. Meta = share of Coconut decks built. Average seat win rate in 3–4 player games ≈ 27.5%.' }));
+  // "standings" reuses the Meta Deck Standings layout and fixed stat columns.
+  panel.classList.add('standings', 'coconut-standings');
+  return panel;
+}
+
 function renderCoconutList() {
   meta.current = null;
   $('metaTitle').textContent = 'Coconut decks';
@@ -154,9 +250,10 @@ function renderCoconutList() {
   if (coco.updated) parts.push(updatedStamp(coco.updated));
   if (coco.notes) parts.push(el('p', { className: 'meta-intro', textContent: coco.notes }));
   const combos = coconutCombosEl();
-  if (combos) {
+  const standings = coconutStandingsEl();
+  if (combos || standings) {
     parts.push(el('p', { className: 'meta-source', textContent: 'duels.ink · Coconut · win rates vs ~27.5% average in 3–4 player games' }));
-    parts.push(el('div', { className: 'meta-panels' }, combos));
+    parts.push(el('div', { className: 'meta-panels' }, ...[combos, standings].filter(Boolean)));
   }
   if (coco.decks.length) {
     parts.push(el('h3', { textContent: 'Decks' }));

@@ -522,7 +522,10 @@
       "stats": {
         "winRate": 47.6,
         "playRate": 6.5,
+        "metaShare": 2.7,
         "games": 429,
+        "winRateChange": -1.4,
+        "playRateChange": -2.9,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -626,7 +629,10 @@
       "stats": {
         "winRate": 44.2,
         "playRate": 3.1,
+        "metaShare": 3.0,
         "games": 206,
+        "winRateChange": -4.2,
+        "playRateChange": -2.1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -732,7 +738,10 @@
       "stats": {
         "winRate": 36.3,
         "playRate": 5.8,
+        "metaShare": 6.0,
         "games": 383,
+        "winRateChange": 0.9,
+        "playRateChange": 0.2,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -836,7 +845,10 @@
       "stats": {
         "winRate": 35.5,
         "playRate": 4.5,
+        "metaShare": 3.0,
         "games": 293,
+        "winRateChange": 2.0,
+        "playRateChange": 0.0,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -940,7 +952,10 @@
       "stats": {
         "winRate": 34.2,
         "playRate": 3.9,
+        "metaShare": 3.0,
         "games": 257,
+        "winRateChange": 8.4,
+        "playRateChange": 2.6,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1044,7 +1059,10 @@
       "stats": {
         "winRate": 37.5,
         "playRate": 0.6,
+        "metaShare": 0.3,
         "games": 40,
+        "winRateChange": 1.5,
+        "playRateChange": 2.2,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1150,7 +1168,10 @@
       "stats": {
         "winRate": 31.3,
         "playRate": 6.7,
+        "metaShare": 5.3,
         "games": 441,
+        "winRateChange": -1.3,
+        "playRateChange": 0.2,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1254,7 +1275,10 @@
       "stats": {
         "winRate": 30.5,
         "playRate": 2.3,
+        "metaShare": 2.0,
         "games": 151,
+        "winRateChange": 16.2,
+        "playRateChange": -1.3,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1357,7 +1381,10 @@
       "stats": {
         "winRate": 28.4,
         "playRate": 2.5,
+        "metaShare": 4.0,
         "games": 162,
+        "winRateChange": -10.2,
+        "playRateChange": -0.9,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1460,7 +1487,10 @@
       "stats": {
         "winRate": 27.4,
         "playRate": 3.6,
+        "metaShare": 3.7,
         "games": 237,
+        "winRateChange": 1.8,
+        "playRateChange": -0.3,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1564,7 +1594,10 @@
       "stats": {
         "winRate": 26.8,
         "playRate": 3.3,
+        "metaShare": 5.3,
         "games": 220,
+        "winRateChange": 8.7,
+        "playRateChange": 1.0,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1673,7 +1706,10 @@
       "stats": {
         "winRate": 25.2,
         "playRate": 2.4,
+        "metaShare": 1.0,
         "games": 155,
+        "winRateChange": -5.8,
+        "playRateChange": -0.2,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1787,7 +1823,10 @@
       "stats": {
         "winRate": 24.2,
         "playRate": 3.5,
+        "metaShare": 3.0,
         "games": 231,
+        "winRateChange": 7.8,
+        "playRateChange": 0.0,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1891,7 +1930,10 @@
       "stats": {
         "winRate": 24,
         "playRate": 4.1,
+        "metaShare": 6.3,
         "games": 271,
+        "winRateChange": 9.9,
+        "playRateChange": 0.2,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1994,7 +2036,10 @@
       "stats": {
         "winRate": 23.9,
         "playRate": 3.9,
+        "metaShare": 1.7,
         "games": 255,
+        "winRateChange": -6.6,
+        "playRateChange": -0.3,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2103,7 +2148,10 @@
       "stats": {
         "winRate": 23.9,
         "playRate": 2.5,
+        "metaShare": 1.7,
         "games": 163,
+        "winRateChange": -4.8,
+        "playRateChange": 0.8,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2206,7 +2254,10 @@
       "stats": {
         "winRate": 23,
         "playRate": 4.7,
+        "metaShare": 5.3,
         "games": 309,
+        "winRateChange": -3.3,
+        "playRateChange": 0.6,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2319,7 +2370,10 @@
       "stats": {
         "winRate": 22.4,
         "playRate": 2.6,
+        "metaShare": 4.3,
         "games": 170,
+        "winRateChange": -5.0,
+        "playRateChange": -1.0,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2432,7 +2486,10 @@
       "stats": {
         "winRate": 21.2,
         "playRate": 2.6,
+        "metaShare": 4.3,
         "games": 170,
+        "winRateChange": 5.0,
+        "playRateChange": 1.7,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2537,7 +2594,10 @@
       "stats": {
         "winRate": 16.3,
         "playRate": 4.1,
+        "metaShare": 6.0,
         "games": 270,
+        "winRateChange": 5.4,
+        "playRateChange": 0.7,
         "source": "duels.ink (leader)"
       },
       "strategy": {
