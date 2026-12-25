@@ -11,7 +11,8 @@ Static site: open index.html from any web server. No build step.
 - deck.js: "Deck to PDF". Paste a list like `4 Flash - Efficient Clerk`; each line picks the
   highest-rarity printing (Iconic > Enchanted > Promo > Epic > Legendary > Super Rare > Rare > Uncommon > Common;
   ties go to the newest set). PDF is 300 x 225 mm, 3x3 cards of 88 x 63 mm turned sideways, 3 mm gaps, R3 corners, grid centred.
-- metadecks.js: "Meta decks". Lists the trending decks in data/meta-decks.json (format, update options and a
+- metadecks.js: the "Meta decks" tab, which is the home page (#cards opens the card finder tab). Shows an optional
+  meta overview, ink-pair and deck-standings tables (play/win rates, e.g. from duels.ink), then the trending decks in data/meta-decks.json (format, update options and a
   ready-made Grok prompt in META-DECKS.md) plus decks saved on that device with "Save to Meta decks" in the
   deck window. Each deck shows its strategy and card list, a version menu for every card, and "Make PDF".
 - Cart downloads a zip of full-size JPEGs.

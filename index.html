@@ -73,14 +73,34 @@
       </div>
     </div>
     <div class="search">
-      <input id="search" type="search" placeholder="Search by name, set, character, ink, anything..." autofocus>
+      <input id="search" type="search" placeholder="Search by name, set, character, ink, anything...">
     </div>
-    <button id="metaDecksButton" class="secondary deck-button"><span class="btn-icon" aria-hidden="true">★</span> Meta decks</button>
     <button id="deckButton" class="secondary deck-button"><span class="btn-icon" aria-hidden="true">✦</span> Deck to PDF</button>
     <button id="cartButton" class="cart-button"><span class="btn-icon" aria-hidden="true">❖</span> Cart <span id="cartCount" class="badge">0</span></button>
   </header>
   <div class="meander" aria-hidden="true"></div>
 
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button id="tabMeta" class="tab" role="tab" aria-controls="metaView" aria-selected="true"><span class="btn-icon" aria-hidden="true">★</span> Meta decks</button>
+    <button id="tabCards" class="tab" role="tab" aria-controls="cardsView" aria-selected="false"><span class="btn-icon" aria-hidden="true">✦</span> Card finder</button>
+  </nav>
+
+  <section id="metaView" class="meta-view" role="tabpanel" aria-labelledby="tabMeta">
+    <div class="meta-head">
+      <button id="metaBack" class="secondary meta-back" title="All decks" hidden>‹<span class="meta-back-label"> All decks</span></button>
+      <h2 id="metaTitle" class="meta-title">Meta decks</h2>
+    </div>
+    <div id="metaBody" class="meta-body"><div class="deck-empty">Loading meta decks…</div></div>
+    <div id="metaFoot" class="deck-foot meta-foot" hidden>
+      <label class="check"><input id="metaOutlines" type="checkbox"> Draw thin cut lines around each card</label>
+      <label class="check"><input id="metaBacks" type="checkbox"> Add card backs (print double-sided)</label>
+      <span class="deck-note">300 × 225 mm pages, 9 cards each. Print at 100%.</span>
+      <button id="metaEdit" class="secondary">Edit list</button>
+      <button id="metaPdf" class="primary">Make PDF</button>
+    </div>
+  </section>
+
+  <section id="cardsView" role="tabpanel" aria-labelledby="tabCards" hidden>
   <div class="filters" id="filters"></div>
 
   <main>
@@ -94,6 +114,7 @@
     <div id="grid" class="grid"></div>
     <div class="more"><button id="moreButton" class="secondary">Show more cards</button></div>
   </main>
+  </section>
 
   <aside id="cart" class="cart" aria-hidden="true">
     <div class="cart-head">
@@ -152,24 +173,6 @@
         <label class="check"><input id="deckBacks" type="checkbox"> Add card backs (print double-sided)</label>
         <span class="deck-note">Prints on a 300 × 225 mm page, 9 cards per page. Print at 100% / actual size.</span>
         <button id="deckPdf" class="primary" disabled>Make PDF</button>
-      </div>
-    </div>
-  </div>
-
-  <div id="metaDecks" class="deck top-decks" aria-hidden="true">
-    <div class="deck-body">
-      <div class="deck-head">
-        <button id="metaBack" class="secondary meta-back" title="All decks" hidden>‹<span class="meta-back-label"> All decks</span></button>
-        <h2 id="metaTitle" class="meta-title">Meta decks</h2>
-        <button id="closeMetaDecks" class="icon-button" title="Close">✕</button>
-      </div>
-      <div id="metaBody" class="top-decks-list"></div>
-      <div id="metaFoot" class="deck-foot" hidden>
-        <label class="check"><input id="metaOutlines" type="checkbox"> Draw thin cut lines around each card</label>
-        <label class="check"><input id="metaBacks" type="checkbox"> Add card backs (print double-sided)</label>
-        <span class="deck-note">300 × 225 mm pages, 9 cards each. Print at 100%.</span>
-        <button id="metaEdit" class="secondary">Edit list</button>
-        <button id="metaPdf" class="primary">Make PDF</button>
       </div>
     </div>
   </div>

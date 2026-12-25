@@ -1,6 +1,6 @@
 # Meta decks
 
-The site's **Meta decks** window reads one file: [`data/meta-decks.json`](data/meta-decks.json).
+The site's **Meta decks** tab (the home page) reads one file: [`data/meta-decks.json`](data/meta-decks.json).
 Replace that file and the page updates (GitHub Pages takes a minute or two). Nothing else needs changing.
 
 ## How to update it
@@ -27,6 +27,19 @@ To check a file yourself: `node tools/check-meta-decks.mjs path/to/file.json`.
   "version": 1,
   "updated": "2026-12-19",            // date the data was gathered, YYYY-MM-DD
   "notes": "Optional sentence shown above the list.",
+  "overview": {                        // optional: the "meta right now" panel, e.g. from duels.ink
+    "title": "The meta right now",
+    "source": "duels.ink",
+    "sourceUrl": "https://duels.ink/stats/core-bo1",
+    "format": "Core Bo1",
+    "period": "Dec 10–24",              // the time span the numbers cover
+    "games": 184230,                    // games behind the numbers
+    "summary": "A short paragraph on the state of the meta.",
+    "trends": ["One sentence per trend, e.g. who is rising or falling and why."],
+    "inkPairs": [                       // optional ink-pair table
+      { "inks": ["Amber", "Sapphire"], "playRate": 16.2, "winRate": 51.8, "games": 29800 }
+    ]
+  },
   "decks": [
     {
       "name": "Elinor Aggro",                  // required
@@ -39,13 +52,24 @@ To check a file yourself: `node tools/check-meta-decks.mjs path/to/file.json`.
       "source": "https://...",                 // link to the list or the event
       "author": "Player or creator name",
       "summary": "One or two sentences on what the deck does.",
+      "stats": {                               // optional, e.g. from duels.ink; percents as plain numbers
+        "winRate": 54.3,
+        "playRate": 12.1,                      // percent of games this deck shows up in
+        "games": 8420,
+        "winRateOnPlay": 56.1,                 // going first
+        "winRateOnDraw": 52.4,                 // going second
+        "winRateChange": 1.2,                  // points up (+) or down (-) since the last update
+        "playRateChange": -0.5,
+        "source": "duels.ink"
+      },
       "strategy": {
         "gamePlan": "A few short paragraphs. Separate paragraphs with a blank line (\n\n).",
         "mulligan": "Which opening hands to keep.",
         "keyCards": ["Elinor - Renowned Diplomat", "Dale - Ready for His Shot"],
         "tips": ["One short tip per entry."],
         "matchups": [
-          { "vs": "Zootopia Detectives", "outlook": "favored", "note": "Why, in a sentence." }
+          { "vs": "Zootopia Detectives", "outlook": "favored", "note": "Why, in a sentence.",
+            "winRate": 56.2, "games": 1320 }       // winRate and games are optional
         ]
       },
       "cards": [                               // required: one string per card, "<count> <Name> - <Subtitle>"
@@ -58,6 +82,9 @@ To check a file yourself: `node tools/check-meta-decks.mjs path/to/file.json`.
 ```
 
 Only `name` and `cards` are required; leave out anything you don't have.
+`overview`, `stats` and matchup `winRate`/`games` are all optional: the overview panel, the stat tiles and the
+Play rate / Win rate columns of the Deck standings table appear only when the file has them.
+`metaShare` (share of tournament fields) and `stats.playRate` (share of online games) are shown separately.
 Card names must match the printed card: character name, a space-hyphen-space, then the subtitle
 (actions, songs and items have no subtitle). Upper/lower case and punctuation don't matter.
 The site picks the highest-rarity printing of each card for the PDF, and the person printing can change it.
@@ -78,6 +105,17 @@ Reply with ONLY a JSON object, no other text and no code fences, in exactly this
   "version": 1,
   "updated": "YYYY-MM-DD",
   "notes": "One sentence on where the data came from.",
+  "overview": {
+    "title": "The meta right now",
+    "source": "duels.ink",
+    "sourceUrl": "https://duels.ink/stats/core-bo1",
+    "format": "Core Bo1",
+    "period": "Mon DD–Mon DD",
+    "games": 184230,
+    "summary": "2-4 sentences on the state of the meta.",
+    "trends": ["3-6 one-sentence trends"],
+    "inkPairs": [{ "inks": ["Amber", "Sapphire"], "playRate": 16.2, "winRate": 51.8, "games": 29800 }]
+  },
   "decks": [
     {
       "name": "Short deck name",
@@ -90,12 +128,17 @@ Reply with ONLY a JSON object, no other text and no code fences, in exactly this
       "source": "https link to the decklist or event results",
       "author": "Player name, Event name",
       "summary": "One or two sentences.",
+      "stats": {
+        "winRate": 54.3, "playRate": 12.1, "games": 8420,
+        "winRateOnPlay": 56.1, "winRateOnDraw": 52.4,
+        "winRateChange": 1.2, "playRateChange": -0.5, "source": "duels.ink"
+      },
       "strategy": {
         "gamePlan": "2-3 short paragraphs separated by \n\n",
         "mulligan": "Which opening hands to keep.",
         "keyCards": ["Card Name - Subtitle"],
         "tips": ["3-5 short tips"],
-        "matchups": [{ "vs": "Other deck name from this list", "outlook": "favored | even | unfavored", "note": "One sentence." }]
+        "matchups": [{ "vs": "Other deck name from this list", "outlook": "favored | even | unfavored", "note": "One sentence.", "winRate": 56.2, "games": 1320 }]
       },
       "cards": ["4 Card Name - Subtitle", "4 Song Name"]
     }
@@ -110,5 +153,10 @@ Rules:
 - "tier" is a number (1 is best). "metaShare" is a number without the % sign. Leave out any field
   you can't support with a source rather than guessing.
 - Order decks from strongest to weakest.
+- "overview", "stats" and matchup "winRate"/"games" come from duels.ink's statistics
+  (https://duels.ink/), for the most recent period it shows. All rates are percents as plain
+  numbers (54.3, not "54.3%"); "winRateChange" and "playRateChange" are the change in percentage
+  points since the previous period (negative when falling). "trends" are short, plain sentences
+  about what is rising, falling or over-performing. Leave out any stat duels.ink doesn't show.
 - The output must be valid JSON (double quotes, no comments, no trailing commas).
 ````
