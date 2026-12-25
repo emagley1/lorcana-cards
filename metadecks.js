@@ -569,6 +569,7 @@ function renderMetaList() {
   meta.current = null;
   $('metaTitle').textContent = 'Meta decks';
   $('metaBack').hidden = true;
+  document.querySelector('.meta-head').classList.remove('deck-open');
   $('metaFoot').hidden = true;
   const parts = [];
   if (meta.updated) parts.push(updatedStamp(meta.updated));
@@ -685,8 +686,18 @@ function showMetaDeck(d, mine) {
   meta.rows = parseDeck(d.lines.join('\n'));
   $('metaTitle').replaceChildren(inkDots(d.inks), el('span', { textContent: d.name }));
   $('metaBack').hidden = false;
-  $('metaBack').title = d.isCoconut ? 'All Coconut decks' : 'All decks';
-  $('metaBack').querySelector('.meta-back-label').textContent = d.isCoconut ? ' All Coconut decks' : ' All decks';
+  const backLabel = d.isCoconut ? 'Back to Coconut decks' : 'Back to Meta decks';
+  $('metaBack').title = backLabel;
+  $('metaBack').setAttribute('aria-label', backLabel);
+  $('metaBack').querySelector('.meta-back-label').textContent = backLabel;
+  document.querySelector('.meta-head').classList.add('deck-open');
+  syncStickyOffset();
+  // A second way back at the end of a long deck page.
+  const bottomBack = el('button', { className: 'meta-back meta-back-bottom', type: 'button' });
+  bottomBack.innerHTML = $('metaBack').innerHTML;
+  bottomBack.title = backLabel;
+  bottomBack.setAttribute('aria-label', backLabel);
+  bottomBack.onclick = backToList;
   $('metaFoot').hidden = false;
   $('metaCoconutWrap').hidden = !(d.isCoconut && coconutCard(d.coconut));
   const cardsCol = el('div', { className: 'meta-cards' },
@@ -712,7 +723,8 @@ function showMetaDeck(d, mine) {
     };
     info.append(remove);
   }
-  $('metaBody').replaceChildren(el('div', { className: 'meta-detail' }, info, cardsCol));
+  $('metaBody').replaceChildren(el('div', { className: 'meta-detail' }, info, cardsCol),
+    el('div', { className: 'meta-back-end' }, bottomBack));
   renderMetaCards();
 }
 
@@ -779,6 +791,31 @@ function route() {
   else renderMetaList();
 }
 
+// Deck pages opened from a list on this site carry { lorcanaFromList: true } in their history entry,
+// so the Back button can step back through history (keeping the list's scroll position) instead of
+// adding another entry. A deck opened from a direct link has no such entry, so Back goes to its list.
+let deckLinkFromList = false;
+document.addEventListener('click', (e) => {
+  const a = e.target.closest && e.target.closest('a[href^="#deck/"], a[href^="#coconut/"]');
+  deckLinkFromList = !!a && !$('metaView').hidden && !meta.current && a.getAttribute('href') !== location.hash;
+}, true);
+
+function backToList() {
+  if (meta.current && history.state && history.state.lorcanaFromList) {
+    history.back();
+    return;
+  }
+  const list = meta.tab === 'coconut' ? '#coconut' : '#meta';
+  if (location.hash !== list) history.pushState(null, '', list);
+  routeAndScroll();
+}
+
+// The deck header sticks just under the sticky top bar (search bar), whose height changes by screen size.
+function syncStickyOffset() {
+  const bar = document.querySelector('.topbar');
+  if (bar) document.documentElement.style.setProperty('--topbar-h', `${Math.round(bar.getBoundingClientRect().height)}px`);
+}
+
 // Coming back to the list puts you where you were in it; anything else starts at the top.
 function routeAndScroll() {
   meta.listScroll = meta.listScroll || {};
@@ -787,6 +824,10 @@ function routeAndScroll() {
   if (wasList) meta.listScroll[wasTab] = window.scrollY;
   route();
   const isList = !$('metaView').hidden && !meta.current;
+  if (!isList && meta.current && deckLinkFromList && wasList && !(history.state && history.state.lorcanaFromList)) {
+    history.replaceState({ lorcanaFromList: true }, '');
+  }
+  deckLinkFromList = false;
   window.scrollTo(0, isList && !(wasList && wasTab === meta.tab) ? meta.listScroll[meta.tab] || 0 : 0);
 }
 
@@ -803,7 +844,10 @@ async function initMetaDecks() {
   $('tabCards').onclick = () => go('#cards');
   // Typing a search on the Meta tab jumps to the card finder.
   $('search').addEventListener('input', () => { if ($('cardsView').hidden && $('search').value.trim()) go('#cards'); });
-  $('metaBack').onclick = () => go(meta.tab === 'coconut' ? '#coconut' : '#meta');
+  $('metaBack').onclick = backToList;
+  syncStickyOffset();
+  if (window.ResizeObserver) new ResizeObserver(syncStickyOffset).observe(document.querySelector('.topbar'));
+  window.addEventListener('resize', syncStickyOffset);
   $('metaPdf').onclick = makeMetaPdf;
   $('metaEdit').onclick = editMetaDeck;
   $('deckSave').onclick = saveCurrentDeck;

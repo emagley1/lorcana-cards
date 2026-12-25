@@ -142,6 +142,7 @@ function renderCoconutList() {
   meta.current = null;
   $('metaTitle').textContent = 'Coconut decks';
   $('metaBack').hidden = true;
+  document.querySelector('.meta-head').classList.remove('deck-open');
   $('metaFoot').hidden = true;
   const parts = [];
   if (coco.updated) parts.push(updatedStamp(coco.updated));
