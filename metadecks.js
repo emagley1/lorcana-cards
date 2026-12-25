@@ -377,16 +377,46 @@ function inkPairsEl() {
       })))));
 }
 
+const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+// "2026-12-24" -> "Dec 24, 2026". Reads the date parts directly, so no time zone can shift the day.
+// Anything that isn't a real YYYY-MM-DD date comes back unchanged.
+function friendlyDate(value) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!m) return value;
+  const [year, month, day] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  const d = new Date(Date.UTC(year, month - 1, day));
+  if (month < 1 || month > 12 || d.getUTCFullYear() !== year || d.getUTCMonth() !== month - 1 || d.getUTCDate() !== day) return value;
+  return `${MONTHS_SHORT[month - 1]} ${day}, ${year}`;
+}
+
+function calendarIcon() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 16 16');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  const path = document.createElementNS(ns, 'path');
+  path.setAttribute('d', 'M5 1.5v2M11 1.5v2M2.5 6h11M3.5 3h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z');
+  svg.append(path);
+  return svg;
+}
+
+// Small pill under the "Meta decks" heading: "Updated Dec 24, 2026".
+function updatedStamp(value) {
+  const stamp = el('time', { className: 'meta-updated-stamp' }, calendarIcon(), el('span', { textContent: `Updated ${friendlyDate(value)}` }));
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value) && friendlyDate(value) !== value) stamp.dateTime = value;
+  return el('div', { className: 'meta-updated' }, stamp);
+}
+
 function renderMetaList() {
   meta.current = null;
   $('metaTitle').textContent = 'Meta decks';
   $('metaBack').hidden = true;
   $('metaFoot').hidden = true;
   const parts = [];
-  const intro = [];
-  if (meta.updated) intro.push(`Updated ${meta.updated}.`);
-  if (meta.notes) intro.push(meta.notes);
-  if (intro.length) parts.push(el('p', { className: 'meta-intro', textContent: intro.join(' ') }));
+  if (meta.updated) parts.push(updatedStamp(meta.updated));
+  if (meta.notes) parts.push(el('p', { className: 'meta-intro', textContent: meta.notes }));
   const panels = [overviewEl(), inkPairsEl(), standingsEl()].filter(Boolean);
   if (panels.length) parts.push(el('div', { className: 'meta-panels' }, ...panels));
   if (meta.shared.length) {

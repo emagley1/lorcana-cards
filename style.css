@@ -388,6 +388,18 @@ main { padding: 0 24px 60px; }
 .top-decks-list { flex: 1; overflow-y: auto; padding: 8px 20px 20px; }
 .top-decks-list h3 { color: var(--glow); font-family: var(--heading); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; margin: 14px 4px 10px; }
 .meta-intro { color: var(--muted); margin: 0 4px 14px; }
+/* Small "Updated Dec 24, 2026" stamp under the Meta decks heading. */
+.meta-updated { display: flex; margin: 0 0 14px; }
+.meta-updated-stamp {
+  display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
+  padding: 3px 11px 3px 9px; border-radius: 999px;
+  background: rgba(5, 8, 14, .55); box-shadow: 0 0 0 1px var(--line);
+  color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .03em; line-height: 1.5;
+  white-space: nowrap;
+}
+.meta-updated-stamp svg { width: 13px; height: 13px; flex: none; color: var(--glow); opacity: .85; }
+.meta-updated-stamp path { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.meta-updated + .meta-intro { margin-top: -6px; }
 .meta-title { flex: 1; display: flex; align-items: center; gap: 10px; min-width: 0; margin: 0 12px !important; }
 .meta-title span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .meta-back { white-space: nowrap; padding: 8px 14px; }
