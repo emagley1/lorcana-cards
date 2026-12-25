@@ -25,6 +25,30 @@ try {
 if (!data || !Array.isArray(data.decks)) errors.push('Top level must be an object with a "decks" array.');
 if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(data.updated)) warnings.push('"updated" should look like 2026-12-19.');
 
+// Stats are shown as percents; a string like "54%" still works on the site but a plain number is expected.
+const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
+function checkNumbers(obj, fields, at) {
+  if (obj === undefined) return;
+  if (!obj || typeof obj !== 'object') { warnings.push(`${at}: should be an object.`); return; }
+  for (const f of fields) {
+    const v = obj[f];
+    if (v === undefined || v === null) continue;
+    if (!isNum(v)) warnings.push(`${at}: "${f}" should be a plain number, not ${JSON.stringify(v)}.`);
+    else if (/Rate$/.test(f) && (v < 0 || v > 100)) warnings.push(`${at}: "${f}" is ${v}; rates are percents from 0 to 100.`);
+  }
+}
+
+const o = data && data.overview;
+if (o !== undefined) {
+  checkNumbers(o, ['games'], 'overview');
+  if (o && o.trends !== undefined && !Array.isArray(o.trends)) warnings.push('overview: "trends" should be a list of sentences.');
+  if (o && o.sourceUrl && !/^https?:\/\//.test(o.sourceUrl)) warnings.push('overview: "sourceUrl" should be a full https:// link.');
+  for (const [j, p] of ((o && o.inkPairs) || []).entries()) {
+    checkNumbers(p, ['playRate', 'winRate', 'games'], `overview.inkPairs ${j + 1}`);
+    for (const ink of (p && p.inks) || []) if (!INKS.includes(ink)) warnings.push(`overview.inkPairs ${j + 1}: unknown ink "${ink}".`);
+  }
+}
+
 for (const [i, d] of (data.decks || []).entries()) {
   const at = `deck ${i + 1}${d && d.name ? ` (${d.name})` : ''}`;
   if (!d || typeof d !== 'object') { errors.push(`${at}: must be an object.`); continue; }
@@ -32,6 +56,8 @@ for (const [i, d] of (data.decks || []).entries()) {
   if (!Array.isArray(d.cards) || !d.cards.length) { errors.push(`${at}: "cards" must be a non-empty list.`); continue; }
   for (const ink of d.inks || []) if (!INKS.includes(ink)) warnings.push(`${at}: unknown ink "${ink}".`);
   if (d.strategy !== undefined && typeof d.strategy !== 'object' && typeof d.strategy !== 'string') errors.push(`${at}: "strategy" must be an object.`);
+  checkNumbers(d.stats, ['winRate', 'playRate', 'games', 'winRateOnPlay', 'winRateOnDraw', 'winRateChange', 'playRateChange'], `${at} stats`);
+  for (const m of (d.strategy && d.strategy.matchups) || []) checkNumbers(m, ['winRate', 'games'], `${at} matchup vs ${m && m.vs}`);
   if (d.source && !/^https?:\/\//.test(d.source)) warnings.push(`${at}: "source" should be a full https:// link.`);
   let total = 0;
   for (const line of d.cards) {
