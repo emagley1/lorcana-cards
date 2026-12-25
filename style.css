@@ -26,7 +26,10 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; min-height: 100%; }
+/* viewport-fit=cover (index.html) lets the page fill the window's top safe area, which iPad Chrome
+   otherwise left as an empty dark band above the header. Keep side insets for phone notches. */
 body {
+  padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);
   background: var(--bg-deep);
   color: var(--text);
   font: 15px/1.45 "Nunito", "Segoe UI", system-ui, sans-serif;
@@ -224,12 +227,6 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; color: 
   padding: 12px 24px;
   background: linear-gradient(180deg, rgba(6, 12, 22, .96), rgba(12, 20, 34, .9));
   border-bottom: 1px solid var(--gilt-line);
-}
-/* Touch tablets and phones: the header scrolls away with the page. iPad Chrome drew the sticky
-   header about 44px below the top of the page (an empty band above it, with the header covering
-   the top of the banner), so the header stays in normal flow there. Desktop keeps it pinned. */
-@media (hover: none) and (pointer: coarse) {
-  .topbar { position: relative; }
 }
 /* Thin line of Hades' blue fire fading into toxic green. */
 .topbar::after {
