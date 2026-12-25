@@ -497,51 +497,6 @@
       "playRate": 1.57,
       "winRate": 24.04,
       "games": 104
-    },
-    {
-      "inks": [
-        "Amethyst",
-        "Ruby"
-      ],
-      "playRate": 0.03,
-      "winRate": 50,
-      "games": 2
-    },
-    {
-      "inks": [
-        "Amethyst",
-        "Steel"
-      ],
-      "playRate": 0.03,
-      "winRate": 50,
-      "games": 2
-    },
-    {
-      "inks": [
-        "Emerald",
-        "Steel"
-      ],
-      "playRate": 0.02,
-      "winRate": 100,
-      "games": 1
-    },
-    {
-      "inks": [
-        "Amber",
-        "Steel"
-      ],
-      "playRate": 0.02,
-      "winRate": 0,
-      "games": 1
-    },
-    {
-      "inks": [
-        "Sapphire",
-        "Steel"
-      ],
-      "playRate": 0.02,
-      "winRate": 0,
-      "games": 1
     }
   ],
   "decks": [
