@@ -73,7 +73,15 @@ too many inks) and card names it can't find are warnings, and the deck page show
       "source": "https://...",                  // link to the list or the event
       "author": "Player or creator name",
       "summary": "One or two sentences on what the deck does.",
-      "stats": { "winRate": 31.5, "playRate": 6.2, "games": 900, "source": "Site name" },  // optional
+      "stats": {                              // optional: the leader's duels.ink Coconut stats, shown in Coconut Deck Standings
+        "winRate": 31.5,                       // leader's all-time seat win %
+        "playRate": 6.2,                      // leader's all-time share of seats, %
+        "metaShare": 4.0,                     // leader's share of all Coconut decks built on duels.ink, % (its decks / total decks)
+        "games": 900,
+        "winRateChange": 1.2,                 // last 30 days vs all-time, in points; left out if the leader has under 10 games in 30d
+        "playRateChange": -0.4,               // last 30 days vs all-time, in points; left out if the leader has under 10 games in 30d
+        "source": "duels.ink (leader)"
+      },
       "strategy": {
         "gamePlan": "A few short paragraphs. Separate paragraphs with a blank line (\n\n).",
         "mulligan": "Which opening hands to keep.",
@@ -92,7 +100,7 @@ too many inks) and card names it can't find are warnings, and the deck page show
 }
 ```
 
-The Coconut tab no longer shows the "How Coconut works" rules box or the "Coconut cards" leaders table. In their place it shows a collapsible **Ink combos** grid built like the Meta tab's Ink pairs, from `inkCombos` (all-time duels.ink Coconut stats, `https://duels.ink/api/stats/coconut?window=all`, summed across leaders). The win-rate bar and colors are centered on the ~27.5% average seat win rate, not 50%. `leaders` stays in the file for deck pages but is not displayed as a table.
+The Coconut tab no longer shows the "How Coconut works" rules box or the "Coconut cards" leaders table. In their place it shows a collapsible **Ink combos** grid built like the Meta tab's Ink pairs, from `inkCombos` (all-time duels.ink Coconut stats, `https://duels.ink/api/stats/coconut?window=all`, summed across leaders). The win-rate bar and colors are centered on the ~27.5% average seat win rate, not 50%. `leaders` stays in the file for deck pages but is not displayed as a table. Below it, a collapsible **Coconut Deck Standings** list, built like Meta Deck Standings, shows each deck's rank, inks, name, leader, tier and games, with WIN, PLAY and META from `stats` (`winRate`, `playRate`, `metaShare`, with `winRateChange` / `playRateChange` as ▲▼). Its win bars are centered on the ~27.5% average seat win rate.
 
 Only `name` and `cards` are required; leave out anything you don't have. Panels appear only when the file has their data.
 Card names follow the same rules as Meta decks: character name, space-hyphen-space, subtitle; actions, songs and items
