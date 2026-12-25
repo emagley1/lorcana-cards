@@ -82,6 +82,7 @@
 
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button id="tabMeta" class="tab" role="tab" aria-controls="metaView" aria-selected="true"><span class="btn-icon" aria-hidden="true">★</span> Meta decks</button>
+    <button id="tabCoconut" class="tab" role="tab" aria-controls="metaView" aria-selected="false"><span class="btn-icon" aria-hidden="true">🥥</span> Coconut decks</button>
     <button id="tabCards" class="tab" role="tab" aria-controls="cardsView" aria-selected="false"><span class="btn-icon" aria-hidden="true">✦</span> Card finder</button>
   </nav>
 
@@ -94,6 +95,7 @@
     <div id="metaFoot" class="deck-foot meta-foot" hidden>
       <label class="check"><input id="metaOutlines" type="checkbox"> Draw thin cut lines around each card</label>
       <label class="check"><input id="metaBacks" type="checkbox"> Add card backs (print double-sided)</label>
+      <label id="metaCoconutWrap" class="check" hidden><input id="metaCoconut" type="checkbox" checked> Print the Coconut card too</label>
       <span class="deck-note">300 × 225 mm pages, 9 cards each. Print at 100%.</span>
       <button id="metaEdit" class="secondary">Edit list</button>
       <button id="metaPdf" class="primary">Make PDF</button>
@@ -182,6 +184,7 @@
   <script src="vendor/jszip.min.js"></script>
   <script src="app.js"></script>
   <script src="deck.js"></script>
+  <script src="coconut.js"></script>
   <script src="metadecks.js"></script>
   <script src="magic.js"></script>
 </body>

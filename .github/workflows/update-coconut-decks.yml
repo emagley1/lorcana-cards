@@ -1,0 +1,54 @@
+# Keeps data/coconut-decks.json (the Coconut decks tab) in step with the Grok bot.
+#
+# Pulls the latest file from the address in the repository variable COCONUT_DECKS_URL
+# (Settings > Secrets and variables > Actions > Variables), checks it, and commits it if it changed.
+# Runs every morning, and any time from the Actions tab ("Run workflow").
+# Also checks the file whenever someone edits it by hand.
+name: Update Coconut decks
+
+on:
+  schedule:
+    - cron: '15 13 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['data/coconut-decks.json']
+  pull_request:
+    paths: ['data/coconut-decks.json']
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the latest Coconut decks
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          COCONUT_DECKS_URL: ${{ vars.COCONUT_DECKS_URL }}
+        run: |
+          if [ -z "$COCONUT_DECKS_URL" ]; then
+            echo "COCONUT_DECKS_URL is not set, so there is nothing to download."
+            exit 0
+          fi
+          curl -fsSL "$COCONUT_DECKS_URL" -o /tmp/coconut-decks.json
+          node tools/check-coconut-decks.mjs /tmp/coconut-decks.json
+          cp /tmp/coconut-decks.json data/coconut-decks.json
+
+      - name: Check the file
+        run: node tools/check-coconut-decks.mjs
+
+      - name: Commit if it changed
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          if git diff --quiet data/coconut-decks.json; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "coconut-decks bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/coconut-decks.json
+          git commit -m "Update Coconut decks"
+          git push

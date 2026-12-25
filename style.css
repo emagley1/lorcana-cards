@@ -758,3 +758,38 @@ a.mover:hover { background: var(--panel-2); }
   .pair-list .pair-games { font-size: 0; }
   .pair-list .pair-games::before { content: attr(data-short); font-size: 11px; }
 }
+
+/* ---- Coconut decks (coconut.js) ---- */
+.coconut-rules { margin-bottom: 14px; }
+.coconut-rules summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 8px; }
+.coconut-rules summary::-webkit-details-marker { display: none; }
+.coconut-rules summary::after { content: "▾"; color: var(--glow); transition: transform .2s; }
+.coconut-rules:not([open]) summary::after { transform: rotate(-90deg); }
+.coconut-rules summary h3 { margin: 0 !important; }
+.coconut-rules ul { margin: 10px 0 6px; padding-left: 20px; line-height: 1.55; }
+.coconut-rules li { margin-bottom: 4px; }
+.coconut-rules .sub { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+.coconut-rules a, .meta-credit a { color: var(--glow-light); }
+.coconut-leaders { margin-bottom: 6px; }
+.pill-coconut { color: var(--text); }
+.coconut-leader { padding: 12px 14px; border-radius: 14px; background: var(--panel-2); border: 1px solid var(--line); margin-bottom: 8px; }
+.coconut-leader-head { display: flex; align-items: center; gap: 12px; }
+.coconut-mark { font-size: 28px; line-height: 1; }
+.coconut-leader-name { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; color: var(--glow-light); }
+.coconut-leader .coconut-ability { margin: 10px 0 0 !important; font-style: italic; }
+.coconut-leader .sub { color: var(--muted); font-size: 13px; margin: 6px 0 0 !important; }
+@media (max-width: 520px) {
+  .tabs { gap: 6px; }
+  .tab { padding: 9px 6px; font-size: 13px; letter-spacing: .02em; gap: 4px; }
+}
+@media (max-width: 400px) {
+  .tab .btn-icon { display: none; }
+}
+.coconut-leader-head { align-items: flex-start; }
+.coconut-leader-img { width: 92px; flex: none; aspect-ratio: 5 / 7; object-fit: cover; border-radius: 6px; cursor: zoom-in; box-shadow: 0 0 0 1px var(--line), 0 0 16px rgba(60, 170, 255, .2); }
+.coconut-thumb { width: 22px; aspect-ratio: 5 / 7; object-fit: cover; border-radius: 3px; box-shadow: 0 0 0 1px var(--line); }
+.tab { white-space: nowrap; }
+@media (max-width: 520px) {
+  .tab { font-size: 12px; letter-spacing: 0; padding: 9px 4px; }
+}
+.coconut-leader-text { min-width: 0; }

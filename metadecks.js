@@ -2,8 +2,8 @@
 // Standings with weekly risers and fallers), then trending decks and how to play them, from data/meta-decks.json (format in
 // META-DECKS.md), plus decks saved on this device from "Deck to PDF". Each deck shows its stats,
 // strategy and card list, lets you pick which version of every card to print, and makes the PDF.
-// The address bar says what is open: #cards is the card finder, #deck/<name> one deck, anything
-// else the meta list, so the browser's Back button works. Uses helpers from app.js and deck.js.
+// The address bar says what is open: #cards is the card finder, #coconut the Coconut decks tab
+// (coconut.js), #deck/<name> one deck, anything else the meta list, so the browser's Back button works. Uses helpers from app.js and deck.js.
 
 const META_URL = 'data/meta-decks.json';
 const MY_DECKS_KEY = 'lorcana-my-decks';
@@ -87,10 +87,13 @@ function cleanDeck(d) {
       mulligan: str(s.mulligan),
       keyCards: strList(s.keyCards),
       tips: strList(s.tips),
+      politics: str(s.politics),
       matchups: (Array.isArray(s.matchups) ? s.matchups : [])
         .filter((m) => m && str(m.vs))
         .map((m) => ({ vs: str(m.vs), outlook: str(m.outlook).toLowerCase(), note: str(m.note), winRate: num(m.winRate), games: num(m.games) })),
     },
+    // Coconut decks only: the [Coconut] leader card (see coconut.js).
+    coconut: typeof cleanCoconut === 'function' ? cleanCoconut(d.coconut) : null,
     lines: cards,
   };
 }
@@ -177,6 +180,7 @@ function looseText(d) {
 
 function badges(d) {
   const out = [];
+  if (d.coconut) out.push(leaderPill(d.coconut));
   if (d.tier) out.push(el('span', { className: 'badge-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
   if (d.set) out.push(el('span', { className: 'pill pill-set', textContent: /^\d+$/.test(d.set) ? `Set ${d.set}` : d.set }));
   if (d.archetype) out.push(el('span', { className: 'pill', textContent: d.archetype }));
@@ -205,7 +209,7 @@ function slug(d, mine) {
 }
 
 function deckLink(d, mine) {
-  return `#deck/${slug(d, mine)}`;
+  return d.isCoconut ? `#coconut/${slug(d, false)}` : `#deck/${slug(d, mine)}`;
 }
 
 function metaTile(d, mine) {
@@ -215,6 +219,8 @@ function metaTile(d, mine) {
   const keyed = d.strategy.keyCards.map((k) => rows.find((r) => r.chosen && r.key === deckKey(k))).filter(Boolean);
   const cover = [...new Set([...keyed, ...[...rows].filter((r) => r.chosen).sort((a, b) => b.qty - a.qty)])].slice(0, 4)
     .map((r) => el('img', { alt: title(r.chosen), loading: 'lazy', src: cardUrl(r.chosen.thumb) }));
+  const lead = d.isCoconut && coconutCard(d.coconut);
+  if (lead) cover.splice(0, cover.length, el('img', { alt: `Coconut card: ${title(lead)}`, loading: 'lazy', src: cardUrl(lead.thumb) }), ...cover.slice(0, 3));
   const tile = el('a', { className: 'top-deck', href: deckLink(d, mine) },
     el('div', { className: 'top-deck-cover' }, ...cover),
     el('div', { className: 'top-deck-meta' },
@@ -583,24 +589,31 @@ function statTilesEl(d) {
   if (st.winRateOnDraw !== null) tiles.push(statTile('Going second', pct(st.winRateOnDraw)));
   if (st.games !== null) tiles.push(statTile('Games', count(st.games)));
   if (!tiles.length) return null;
-  const src = st.source || meta.overview?.source;
+  const src = st.source || (d.isCoconut ? '' : meta.overview?.source);
   const loose = looseMatch(d);
   if (loose) tiles.forEach((t) => t.classList.add('loose'));
   return el('div', { className: 'stat-block' },
     loose ? el('p', { className: 'stat-loose', textContent: `≈ ${looseText(d)}` }) : '',
     el('div', { className: 'stat-tiles' }, ...tiles),
-    src ? el('p', { className: 'sub stat-source', textContent: `From ${src}${meta.overview?.period ? ', ' + meta.overview.period : ''}.` }) : '');
+    src ? el('p', { className: 'sub stat-source', textContent: `From ${src}${!d.isCoconut && meta.overview?.period ? ', ' + meta.overview.period : ''}.` }) : '');
 }
 
 function strategyEl(d) {
   const s = d.strategy;
   const out = [];
+  const leader = d.isCoconut && coconutLeaderEl(d);
+  if (leader) out.push(leader);
   const tiles = statTilesEl(d);
   if (tiles) out.push(tiles);
   if (d.summary) out.push(el('p', { className: 'meta-summary', textContent: d.summary }));
+  if (d.isCoconut) {
+    const { problems } = coconutCheck(d);
+    if (problems.length) out.push(el('p', { className: 'stat-loose', textContent: `Format check: ${problems.join(' ')}` }));
+  }
   if (s.gamePlan) out.push(section('Game plan', ...paragraphs(s.gamePlan)));
   if (s.mulligan) out.push(section('Opening hand', ...paragraphs(s.mulligan)));
   if (s.keyCards.length) out.push(section('Key cards', el('ul', {}, ...s.keyCards.map((k) => el('li', { textContent: k })))));
+  if (s.politics) out.push(section('At the table', ...paragraphs(s.politics)));
   if (s.tips.length) out.push(section('Tips', el('ul', {}, ...s.tips.map((t) => el('li', { textContent: t })))));
   if (s.matchups.length) {
     out.push(section('Matchups', el('div', { className: 'matchups' }, ...s.matchups.map((m) => {
@@ -639,7 +652,10 @@ function showMetaDeck(d, mine) {
   meta.rows = parseDeck(d.lines.join('\n'));
   $('metaTitle').replaceChildren(inkDots(d.inks), el('span', { textContent: d.name }));
   $('metaBack').hidden = false;
+  $('metaBack').title = d.isCoconut ? 'All Coconut decks' : 'All decks';
+  $('metaBack').querySelector('.meta-back-label').textContent = d.isCoconut ? ' All Coconut decks' : ' All decks';
   $('metaFoot').hidden = false;
+  $('metaCoconutWrap').hidden = !(d.isCoconut && coconutCard(d.coconut));
   const cardsCol = el('div', { className: 'meta-cards' },
     el('div', { className: 'meta-cards-head' },
       el('h3', { textContent: 'Deck list' }),
@@ -669,7 +685,8 @@ function showMetaDeck(d, mine) {
 
 function makeMetaPdf() {
   const name = meta.current ? safeName(meta.current.name.replace(/[\/]/g, '-')) : 'Deck';
-  return makePdf(deckPdfCards(meta.rows), $('metaPdf'), pdfOptions(), name);
+  const lead = meta.current && meta.current.isCoconut && $('metaCoconut').checked && coconutCard(meta.current.coconut);
+  return makePdf([...(lead ? [lead] : []), ...deckPdfCards(meta.rows)], $('metaPdf'), pdfOptions(), name);
 }
 
 // Opens the deck in "Deck to PDF" so the list itself can be changed.
@@ -696,11 +713,14 @@ function saveCurrentDeck() {
 
 // ---- Tabs ----
 
+// name is 'meta', 'coconut' or 'cards'. Meta and Coconut decks share the same panel.
 function showTab(name) {
   const cards = name === 'cards';
+  meta.tab = name;
   $('metaView').hidden = cards;
   $('cardsView').hidden = !cards;
-  $('tabMeta').setAttribute('aria-selected', String(!cards));
+  $('tabMeta').setAttribute('aria-selected', String(name === 'meta'));
+  $('tabCoconut').setAttribute('aria-selected', String(name === 'coconut'));
   $('tabCards').setAttribute('aria-selected', String(cards));
 }
 
@@ -709,6 +729,14 @@ function route() {
   const hash = decodeURIComponent(location.hash.slice(1));
   if (hash === 'cards') {
     showTab('cards');
+    return;
+  }
+  const c = hash.match(/^coconut(?:\/(.+))?$/);
+  if (c) {
+    showTab('coconut');
+    const found = c[1] && coco.decks.find((d) => slug(d, false) === c[1]);
+    if (found) showMetaDeck(found, false);
+    else renderCoconutList();
     return;
   }
   showTab('meta');
@@ -720,11 +748,13 @@ function route() {
 
 // Coming back to the list puts you where you were in it; anything else starts at the top.
 function routeAndScroll() {
+  meta.listScroll = meta.listScroll || {};
   const wasList = !$('metaView').hidden && !meta.current;
-  if (wasList) meta.listScroll = window.scrollY;
+  const wasTab = meta.tab;
+  if (wasList) meta.listScroll[wasTab] = window.scrollY;
   route();
   const isList = !$('metaView').hidden && !meta.current;
-  window.scrollTo(0, isList && !wasList ? meta.listScroll || 0 : 0);
+  window.scrollTo(0, isList && !(wasList && wasTab === meta.tab) ? meta.listScroll[meta.tab] || 0 : 0);
 }
 
 // Switches right away (not on the next hashchange), so a search typed straight after still lands.
@@ -736,15 +766,17 @@ function go(hash) {
 async function initMetaDecks() {
   loadMyDecks();
   $('tabMeta').onclick = () => go('#meta');
+  $('tabCoconut').onclick = () => go('#coconut');
   $('tabCards').onclick = () => go('#cards');
   // Typing a search on the Meta tab jumps to the card finder.
   $('search').addEventListener('input', () => { if ($('cardsView').hidden && $('search').value.trim()) go('#cards'); });
-  $('metaBack').onclick = () => go('#meta');
+  $('metaBack').onclick = () => go(meta.tab === 'coconut' ? '#coconut' : '#meta');
   $('metaPdf').onclick = makeMetaPdf;
   $('metaEdit').onclick = editMetaDeck;
   $('deckSave').onclick = saveCurrentDeck;
   window.addEventListener('hashchange', routeAndScroll);
   route();
+  const coconutLoad = loadCoconutDecks();
   try {
     const res = await fetch(META_URL, { cache: 'no-cache' });
     if (res.ok) {
@@ -760,5 +792,6 @@ async function initMetaDecks() {
     console.error('Could not read', META_URL, err);
   }
   meta.loaded = true;
+  await coconutLoad;
   route();
 }
