@@ -2566,5 +2566,400 @@
         "note": "Pair-level only: no duels.ink archetype reliably matches this deck, so these are Emerald/Steel color-pair stats."
       }
     }
+  ],
+  "communityPicks": [
+    {
+      "name": "Amber/Amethyst Gargoyle Midrange",
+      "title": "Gargoyle Party Set 14 Yurple",
+      "set": 14,
+      "inks": [
+        "Amber",
+        "Amethyst"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "source": "https://duels.ink/decks/01a10d85-55f6-7286-969c-f74e7799437a",
+      "author": "Lord Enzo",
+      "summary": "duels.ink community deck \"Gargoyle Party Set 14 Yurple\" by Lord Enzo: Trending #20 and Most Liked #11 among Core decks, 5 likes, 63 copies. It maps to duels.ink's Amber/Amethyst Midrange (51.59% win rate over 90,424 games, 5.99% play rate), the strongest archetype missing from the tournament Top 20, and shares only 28% of its cards with our #5 Amber/Amethyst Midrange. The list is 61 cards. This list itself is 49.7% over 306 games.",
+      "stats": {
+        "winRate": 51.59,
+        "playRate": 5.99,
+        "games": 90424,
+        "winRateChange": -0.98,
+        "playRateChange": 10.69,
+        "source": "duels.ink"
+      },
+      "strategy": {
+        "gamePlan": "This is the gargoyle version of Amber/Amethyst midrange. Turn 1 is Besties, Assemble! (look at the top 4 and take a character), Luisa Madrigal - Pushing Through or Rafiki - Mystical Fighter, both Challenger bodies. Turn 2 sets up the discount engine: Grandmother Willow - Ancient Advisor and Hamm - Piggy Bank each make the next character you play cost 1 less, and Merlin's Shop and Smithy - Magical Market draws a card and gains 1 lore once per turn when a character moves there.\n\nThe gargoyles care about hand size. Demona - Imperious Spellcaster, Goliath - Transformed Warrior and Demona - Scourge of the Wyvern Clan can't ready while you have 3 or more cards in hand, and the first two spend cards from hand: Imperious Spellcaster discards a card to give a Gargoyle Rush and Evasive, and Goliath discards a card to move up to 2 damage from himself onto an opposing character. Cheshire Cat - Inexplicable moves up to 2 damage when you put a card under him.\n\nIt closes with Isis Vanderchill - Ice Queen of St. Canard (exert an opposing character), Hades - Looking for a Deal, Gaston - Superior Archer (banish a character with 5 strength or more), then Demona - Scourge of the Wyvern Clan exerting every opposing character and Lionheart - Incumbent Mayor as a Bodyguard that gives up to 2 characters +1 lore this turn.",
+        "mulligan": "Keep a 1-drop (Luisa Madrigal - Pushing Through, Rafiki - Mystical Fighter or Besties, Assemble!) and a 2-drop, ideally Grandmother Willow - Ancient Advisor or Hamm - Piggy Bank. Send back Demona - Scourge of the Wyvern Clan and Lionheart - Incumbent Mayor.",
+        "keyCards": [
+          "Demona - Imperious Spellcaster",
+          "Goliath - Transformed Warrior",
+          "Grandmother Willow - Ancient Advisor",
+          "Hamm - Piggy Bank",
+          "Demona - Scourge of the Wyvern Clan",
+          "Hades - Looking for a Deal"
+        ],
+        "tips": [
+          "Curve: 12 one-drops, 14 two-drops, 11 three-drops, 9 four-drops, 7 five-drops, 8 six-drops. 53 of 61 cards are inkable.",
+          "Turn 1: Besties, Assemble!, Luisa or Rafiki. Turn 2: Grandmother Willow, Hamm or Merlin's Shop and Smithy. Turn 3: Cheshire Cat or Demona - Imperious Spellcaster. Turn 4: Isis Vanderchill or Goliath. Turn 5: Hades or Gaston. Turn 6: Demona - Scourge of the Wyvern Clan or Lionheart.",
+          "Spend cards before you commit a gargoyle that can't ready with 3 or more cards in hand, and use the discard effects on Demona - Imperious Spellcaster and Goliath to get there.",
+          "The Horseman Strikes! draws a card and can banish a character with Evasive. Dale - Ready for His Shot makes your characters deal challenge damage with their willpower instead of their strength.",
+          "Community list of 61 cards, which is legal: Core decks need at least 60."
+        ],
+        "matchups": [
+          {
+            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
+            "outlook": "even",
+            "note": "51.88% win rate over 3,670 duels.ink Core BO1 games for Amber/Amethyst Midrange into Amethyst/Ruby Midrange — a slight edge, not a clear win, so treat it as even. Both decks lean on Demona - Scourge of the Wyvern Clan and Hades - Looking for a Deal, so the gargoyle discount turns and hand-size management decide it."
+          },
+          {
+            "vs": "Amber/Sapphire Detectives",
+            "outlook": "even",
+            "note": "Detectives go wide early; Demona - Scourge of the Wyvern Clan exerting the whole board and Lionheart - Incumbent Mayor as a Bodyguard are the stabilizers."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "The Horseman Strikes! answers an Evasive character, and Demona - Imperious Spellcaster can give a Gargoyle Evasive so it can challenge them."
+          }
+        ]
+      },
+      "cards": [
+        "4 Besties, Assemble!",
+        "4 Luisa Madrigal - Pushing Through",
+        "4 Rafiki - Mystical Fighter",
+        "4 Grandmother Willow - Ancient Advisor",
+        "4 Hamm - Piggy Bank",
+        "4 Merlin's Shop and Smithy - Magical Market",
+        "2 Mowgli - Man Cub",
+        "4 Cheshire Cat - Inexplicable",
+        "3 Demona - Imperious Spellcaster",
+        "1 Ohana Means Family",
+        "3 The Horseman Strikes!",
+        "2 Dale - Ready for His Shot",
+        "2 Goliath - Transformed Warrior",
+        "4 Isis Vanderchill - Ice Queen of St. Canard",
+        "1 Mickey Mouse - Expedition Leader",
+        "3 Gaston - Superior Archer",
+        "4 Hades - Looking for a Deal",
+        "4 Demona - Scourge of the Wyvern Clan",
+        "4 Lionheart - Incumbent Mayor"
+      ],
+      "community": {
+        "likes": 5,
+        "copies": 63,
+        "lists": [
+          "Trending #20",
+          "Most Liked #11"
+        ],
+        "deckWinRate": 49.7,
+        "deckGames": 306
+      },
+      "duelsInk": {
+        "archetype": "Amber/Amethyst Midrange",
+        "match": "exact",
+        "games": 90424,
+        "winRate": 51.59,
+        "vsPairBaseline": -0.24,
+        "vsRedPurple": {
+          "winRate": 51.88,
+          "games": 3670
+        },
+        "url": "https://duels.ink/stats/core-bo1",
+        "note": "91.8% card overlap with the Amber/Amethyst Midrange cluster. This list itself is 49.7% over 306 games."
+      }
+    },
+    {
+      "name": "Amber/Amethyst Madrigal",
+      "title": "YP Flinger Dingers set 13",
+      "set": 14,
+      "inks": [
+        "Amber",
+        "Amethyst"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "source": "https://duels.ink/decks/019effb6-e0fe-7364-ad16-fecaa28ef685",
+      "author": "The Goodest Boy",
+      "summary": "duels.ink community deck \"YP Flinger Dingers set 13\" by The Goodest Boy: Most Liked #6 among Core decks, 10 likes, 150 copies. An Amber/Amethyst Madrigal deck that damages its own characters and then moves that damage onto the opponent. This list is 52.3% over 440 games (58.6% on the play, 45.8% on the draw). No duels.ink archetype matches it closely enough (best overlap 35%), so the stats shown are this list's own.",
+      "stats": {
+        "winRate": 52.3,
+        "games": 440,
+        "winRateOnPlay": 58.6,
+        "winRateOnDraw": 45.8,
+        "source": "duels.ink (this deck's own shared stats; no archetype match)"
+      },
+      "strategy": {
+        "gamePlan": "The Madrigal engine wants damage on your own side so you can move it. Pepa Madrigal - Calm Before the Storm deals 1 damage to each of your other characters when played, and once during your turn draws a card whenever you remove 1 or more damage from one of your characters. Julieta Madrigal - Caring Baker removes up to 1 damage when played and whenever she quests. Ohana Means Family removes all damage from one of your characters and draws a card for each damage removed.\n\nThe payoff is moving that damage across the table. Heihei - Created by the Vine moves 1 damage from a chosen character to an opposing character whenever one of your Floodborn characters quests. Cheshire Cat - Inexplicable moves up to 2 damage whenever you put a card under him. Luisa Madrigal - Confident Climber can move damage onto herself and, at 3 or more damage, move all of it to an opposing character. Can't Hold It Back Anymore exerts an opposing character and moves all damage from all other characters onto that character. Isabela Madrigal - Caring Cultivator gains 1 lore for each damage removed from your characters.\n\nAlma Madrigal - Leading the Way exerts an opposing character when played if you have another Madrigal in play, and Alma Madrigal - Keeper of the Flame can exert an opposing character whenever you remove damage from yours. The top end is Gaston - Superior Archer, Ursula - Whisper of Vanessa, Mirabel Madrigal - Family Guardian, Baloo - Friend and Guardian and Demona - Scourge of the Wyvern Clan.",
+        "mulligan": "Keep Luisa Madrigal - Pushing Through or Julieta Madrigal - Caring Baker, Alma Madrigal - Leading the Way, and Pepa Madrigal - Calm Before the Storm. Send back Demona - Scourge of the Wyvern Clan, Baloo - Friend and Guardian and Isabela Madrigal - Caring Cultivator.",
+        "keyCards": [
+          "Pepa Madrigal - Calm Before the Storm",
+          "Luisa Madrigal - Confident Climber",
+          "Isabela Madrigal - Caring Cultivator",
+          "Heihei - Created by the Vine",
+          "Alma Madrigal - Keeper of the Flame",
+          "Can't Hold It Back Anymore"
+        ],
+        "tips": [
+          "Curve: 8 one-drops, 12 two-drops, 10 three-drops, 8 four-drops, 14 five-drops, 8 six-drops.",
+          "Turn 1: Luisa, Julieta or Besties, Assemble!. Turn 2: Alma - Leading the Way or Heihei. Turn 3: Pepa, so her damage is on the board before the removal cards. Turn 4: Agustin, Dale or Cheshire Cat. Turn 5: shift Luisa - Confident Climber or Alma - Keeper of the Flame, or play Gaston. Turn 6: Demona or Isabela.",
+          "Damage your own characters on purpose: Pepa's draw and Isabela's lore both trigger when you remove damage from your characters.",
+          "Dale - Ready for His Shot makes your characters deal challenge damage with their willpower instead of their strength, which suits Luisa - Pushing Through (0 strength, 3 willpower).",
+          "Mowgli - Man Cub makes the opponent discard a non-character card, which can strip removal before Demona lands."
+        ],
+        "matchups": [
+          {
+            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
+            "outlook": "even",
+            "note": "No archetype matchup sample for this list. The deck's own shared stats show 59.1% over 22 games against Amethyst/Ruby decks, too few to call it favored, so treat it as even."
+          },
+          {
+            "vs": "Amber/Emerald Circle",
+            "outlook": "even",
+            "note": "Circle's removal songs punish a board that is already damaged; keep Pepa and the damage-movers until you can use them the same turn."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "Moving damage onto Evasive characters gets around the fact that only Evasive characters can challenge them."
+          }
+        ]
+      },
+      "cards": [
+        "2 Besties, Assemble!",
+        "2 Julieta Madrigal - Caring Baker",
+        "4 Luisa Madrigal - Pushing Through",
+        "4 Alma Madrigal - Leading the Way",
+        "2 Come Out and Fight!",
+        "4 Heihei - Created by the Vine",
+        "2 Mowgli - Man Cub",
+        "3 Cheshire Cat - Inexplicable",
+        "3 Ohana Means Family",
+        "4 Pepa Madrigal - Calm Before the Storm",
+        "3 Agustin Madrigal - Exceptionally Kind",
+        "2 Can't Hold It Back Anymore",
+        "3 Dale - Ready for His Shot",
+        "2 Alma Madrigal - Keeper of the Flame",
+        "4 Gaston - Superior Archer",
+        "3 Luisa Madrigal - Confident Climber",
+        "2 Mirabel Madrigal - Family Guardian",
+        "3 Ursula - Whisper of Vanessa",
+        "2 Baloo - Friend and Guardian",
+        "3 Demona - Scourge of the Wyvern Clan",
+        "3 Isabela Madrigal - Caring Cultivator"
+      ],
+      "community": {
+        "likes": 10,
+        "copies": 150,
+        "lists": [
+          "Most Liked #6"
+        ],
+        "deckWinRate": 52.3,
+        "deckGames": 440
+      },
+      "duelsInk": {
+        "archetype": "Amber/Amethyst Madrigal (this list)",
+        "match": "deck",
+        "games": 440,
+        "winRate": 52.3,
+        "vsPairBaseline": null,
+        "vsRedPurple": null,
+        "url": "https://duels.ink/decks/019effb6-e0fe-7364-ad16-fecaa28ef685",
+        "note": "No duels.ink archetype matches this list (closest is Amber/Amethyst Midrange at 35% overlap), so these are the deck's own shared stats. The deck's own record against Amethyst/Ruby decks is 59.1% over 22 games."
+      }
+    },
+    {
+      "name": "Amethyst/Steel Villains",
+      "title": "Villians",
+      "set": 14,
+      "inks": [
+        "Amethyst",
+        "Steel"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "source": "https://duels.ink/decks/01a0d200-0a37-7917-b767-c8ef29113139",
+      "author": "precision creator",
+      "summary": "duels.ink community deck \"Villians\" by precision creator: Trending #9 and Most Liked #7 among Core decks, 9 likes, 244 copies. An Amethyst/Steel Villains deck built on Maleficent, Diablo and ink drops, closing with Maleficent & Diablo - Evil Incarnate and Madam Mim - Resourceful Trickster. The deck does not share its own stats, and no duels.ink archetype matches it (best overlap 30%), so the online numbers shown are for all Amethyst/Steel decks.",
+      "stats": {
+        "winRate": 50.44,
+        "playRate": 9.14,
+        "games": 276180,
+        "source": "duels.ink (Amethyst/Steel color pair, pair-level; this deck shares no stats and has no archetype match)"
+      },
+      "strategy": {
+        "gamePlan": "Open with Maleficent - Exultant Spellcaster and Marie - Caught in the Act. Marie gets 1 ink drop when she quests if an opposing character took damage that turn. Arthur - Novice Blacksmith may pay 1 ink drop when played to get 1 ink drop, and Merlin - Bauble Expert gets 1 ink drop when played if you have a character named Arthur in play.\n\nThe Villain package protects itself. Diablo - Protecting His Mistress gives your Maleficent characters Resist +1. Diablo - Stone Servant gets +2 strength and +1 lore while you have a Villain in play, and while he is exerted your Villain characters can't be challenged. Dr. Hamsterviel - Evil Observer has Alert, so he can challenge as if he had Evasive. Shere Khan - Khan Industries CEO lets a chosen character challenge ready characters, and gets 1 ink drop once per turn when another of your characters banishes a character in a challenge.\n\nInk drops power the late game. Jousting Match deals 2 damage, or 5 if you removed an ink drop to play it. Higitus Figitus gets 3 ink drops. Maleficent & Diablo - Evil Incarnate can shift for free by putting 5 character cards from your discard on the bottom of your deck, and draws a card whenever it exerts during your turn. Madam Mim - Resourceful Trickster draws 2 if you removed an ink drop to play her, and draws a card once per turn whenever you remove an ink drop. Demona - Scourge of the Wyvern Clan and Maleficent - Imperious Traveler handle the board.",
+        "mulligan": "Keep Maleficent - Exultant Spellcaster or Marie - Caught in the Act, plus Arthur - Novice Blacksmith or a Diablo. Send back Madam Mim - Resourceful Trickster and Maleficent & Diablo - Evil Incarnate.",
+        "keyCards": [
+          "Diablo - Stone Servant",
+          "Maleficent & Diablo - Evil Incarnate",
+          "Madam Mim - Resourceful Trickster",
+          "Higitus Figitus",
+          "Shere Khan - Khan Industries CEO",
+          "Merlin - Bauble Expert"
+        ],
+        "tips": [
+          "Curve: 8 one-drops, 12 two-drops, 12 three-drops, 8 four-drops, 4 five-drops, 8 six-drops, 4 seven-drops, 4 eight-drops.",
+          "Turn 1: Maleficent or Marie. Turn 2: Arthur - Novice Blacksmith or a Diablo. Turn 3: Merlin - Bauble Expert, Dr. Hamsterviel or Jousting Match. Turn 4: Merlin - Profoundly Curious or Shere Khan. Turn 5: Maleficent - Imperious Traveler. Turn 6+: Demona, Higitus Figitus, then the shift and Madam Mim.",
+          "Hold ink drops for Jousting Match (5 damage instead of 2) and for Madam Mim's draw.",
+          "Exert Diablo - Stone Servant when you want your Villains safe from challenges.",
+          "Maleficent - Exultant Spellcaster has no rules text in the card database used here; she is a 1-cost 2/2 with 1 lore."
+        ],
+        "matchups": [
+          {
+            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
+            "outlook": "even",
+            "note": "No matchup sample yet: this deck shares no stats, and no duels.ink archetype matches it. For context only, the Amethyst/Steel color pair wins 47.05% of 16,118 games against Amethyst/Ruby."
+          },
+          {
+            "vs": "Amethyst/Steel Midrange",
+            "outlook": "even",
+            "note": "Both sides play Demona - Scourge of the Wyvern Clan; Diablo - Stone Servant can keep your Villains from being challenged while he is exerted."
+          },
+          {
+            "vs": "Amber/Sapphire Detectives",
+            "outlook": "even",
+            "note": "A wide Detective board is hard to race, so look for Demona's mass exert and Jousting Match with an ink drop removed."
+          }
+        ]
+      },
+      "cards": [
+        "4 Maleficent - Exultant Spellcaster",
+        "4 Marie - Caught in the Act",
+        "4 Arthur - Novice Blacksmith",
+        "4 Diablo - Protecting His Mistress",
+        "4 Diablo - Stone Servant",
+        "4 Dr. Hamsterviel - Evil Observer",
+        "4 Jousting Match",
+        "4 Merlin - Bauble Expert",
+        "4 Merlin - Profoundly Curious",
+        "4 Shere Khan - Khan Industries CEO",
+        "4 Maleficent - Imperious Traveler",
+        "4 Demona - Scourge of the Wyvern Clan",
+        "4 Higitus Figitus",
+        "4 Maleficent & Diablo - Evil Incarnate",
+        "4 Madam Mim - Resourceful Trickster"
+      ],
+      "community": {
+        "likes": 9,
+        "copies": 244,
+        "lists": [
+          "Trending #9",
+          "Most Liked #7"
+        ]
+      },
+      "duelsInk": {
+        "archetype": "Amethyst/Steel",
+        "match": "pair",
+        "games": 276180,
+        "winRate": 50.44,
+        "vsPairBaseline": null,
+        "vsRedPurple": null,
+        "url": "https://duels.ink/stats/core-bo1",
+        "note": "Pair-level only: this deck shares no stats of its own, and no duels.ink archetype matches it (closest is Amethyst/Steel Midrange at 30% overlap), so these are Amethyst/Steel color-pair stats."
+      }
+    },
+    {
+      "name": "Amethyst/Steel Arthur & Merida",
+      "title": "Medieval Mayhem",
+      "set": 14,
+      "inks": [
+        "Amethyst",
+        "Steel"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Midrange",
+      "source": "https://duels.ink/decks/01a17911-0a4d-7c47-b6ce-fda84b2f37e5",
+      "author": "Soitsu",
+      "summary": "duels.ink community deck \"Medieval Mayhem\" by Soitsu: Trending #10 among Core decks, 1 like, 115 copies. An Amethyst/Steel Arthur and Merida deck that uses locations, ink drops and damage actions. This list is 50.3% over 1,383 games (55.5% on the play, 44.3% on the draw). No duels.ink archetype matches it (best overlap 15%), so the stats shown are this list's own.",
+      "stats": {
+        "winRate": 50.3,
+        "games": 1383,
+        "winRateOnPlay": 55.5,
+        "winRateOnDraw": 44.3,
+        "source": "duels.ink (this deck's own shared stats; no archetype match)"
+      },
+      "strategy": {
+        "gamePlan": "This list plays the Hyperia City locations. Merlin's Shop and Smithy - Magical Market draws a card and gains 1 lore once per turn when a character moves there. Hyperia City Express moves a character of yours to a location for free and gives your Hyperia City locations +2 willpower. Khan Industries - Greenway Landmark stops characters from being challenged while they are there. Arthur - Merlin's Assistant may move to a location for free when played and gets 1 ink drop once per turn when he moves to a location.\n\nArthur is the payoff. Arthur - Novice Blacksmith may pay 1 ink drop when played to get 1 ink drop. Arthur - Jousting Knight shifts onto an Arthur for 4, has Challenger +2, and draws a card and gets 1 ink drop when he banishes a character in a challenge on your turn. Sir Pellinore - Tougher Than He Looks also gets an ink drop when he banishes a character in a challenge.\n\nMerida - Formidable Archer returns Three Arrows from your discard and deals 2 extra damage whenever one of your actions damages an opposing character. The removal suite is Fire the Cannons!, Three Arrows, Jousting Match, Windstorm and He Hurled His Thunderbolt. Khan Transport Delivery draws a card and gets an ink drop. Merlin - Profoundly Curious gets an ink drop when played and draws when he quests.",
+        "mulligan": "Keep Marie - Caught in the Act or Luisa Madrigal - Pushing Through, Merlin's Shop and Smithy - Magical Market or Arthur - Novice Blacksmith, and a cheap action. Send back Arthur - Jousting Knight and Khan Industries - Greenway Landmark.",
+        "keyCards": [
+          "Merida - Formidable Archer",
+          "Arthur - Jousting Knight",
+          "Merlin's Shop and Smithy - Magical Market",
+          "Three Arrows",
+          "Arthur - Merlin's Assistant",
+          "Hyperia City Express"
+        ],
+        "tips": [
+          "Curve: 11 one-drops, 15 two-drops, 13 three-drops, 8 four-drops, 9 five-drops, 4 six-drops. 14 cards are uninkable, including Merida - Formidable Archer.",
+          "Turn 1: Marie, Luisa, Hyperia City Express or Fire the Cannons!. Turn 2: the location, Arthur - Novice Blacksmith or Guidebook. Turn 3: Three Arrows, Arthur - Merlin's Assistant or Sir Pellinore. Turn 4: Merlin - Profoundly Curious or Windstorm. Turn 5: Merida - Formidable Archer. Turn 6: shift Arthur - Jousting Knight.",
+          "Move characters to Merlin's Shop and Smithy for the card and the lore, and use Hyperia City Express to do it for free.",
+          "Play damage actions while Merida - Formidable Archer is in play so each one deals 2 extra damage, and get Three Arrows back from the discard with her.",
+          "Sir Kay - Determined to Win gains Challenger +3 while you have an ink drop, so spend ink drops carefully before challenging with him."
+        ],
+        "matchups": [
+          {
+            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
+            "outlook": "even",
+            "note": "No archetype matchup sample for this list. The deck's own shared stats show 52.2% over 92 games against Amethyst/Ruby decks, close to even."
+          },
+          {
+            "vs": "Sapphire/Steel Princesses",
+            "outlook": "unfavored",
+            "note": "The deck's own shared stats show 24.5% over 53 games against Sapphire/Steel decks."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "even",
+            "note": "The deck's own shared stats show 58.4% over 137 games against Emerald/Steel decks. Windstorm deals extra damage to opposing Evasive characters."
+          }
+        ]
+      },
+      "cards": [
+        "2 Fire the Cannons!",
+        "3 Hyperia City Express",
+        "2 Luisa Madrigal - Pushing Through",
+        "4 Marie - Caught in the Act",
+        "3 Arthur - Novice Blacksmith",
+        "4 Junior Woodchuck Guidebook",
+        "2 Khan Transport Delivery",
+        "4 Merlin's Shop and Smithy - Magical Market",
+        "2 Pepita - Watchful Alebrije",
+        "2 Arthur - Merlin's Assistant",
+        "3 Jousting Match",
+        "2 Sir Pellinore - Tougher Than He Looks",
+        "4 Three Arrows",
+        "2 Wildcat - Unconventional Mechanic",
+        "2 He Hurled His Thunderbolt",
+        "1 I Find 'Em, I Flatten 'Em",
+        "2 Merlin - Profoundly Curious",
+        "3 Windstorm",
+        "1 Khan Industries - Greenway Landmark",
+        "4 Merida - Formidable Archer",
+        "2 Sir Kay - Determined to Win",
+        "2 Taran - Magically Armed",
+        "4 Arthur - Jousting Knight"
+      ],
+      "community": {
+        "likes": 1,
+        "copies": 115,
+        "lists": [
+          "Trending #10"
+        ],
+        "deckWinRate": 50.3,
+        "deckGames": 1383
+      },
+      "duelsInk": {
+        "archetype": "Amethyst/Steel Arthur & Merida (this list)",
+        "match": "deck",
+        "games": 1383,
+        "winRate": 50.3,
+        "vsPairBaseline": null,
+        "vsRedPurple": null,
+        "url": "https://duels.ink/decks/01a17911-0a4d-7c47-b6ce-fda84b2f37e5",
+        "note": "No duels.ink archetype matches this list (closest is Amethyst/Steel Midrange at 15% overlap), so these are the deck's own shared stats. The deck's own record against Amethyst/Ruby decks is 52.2% over 92 games."
+      }
+    }
   ]
 }

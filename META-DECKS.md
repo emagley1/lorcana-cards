@@ -271,3 +271,31 @@ Rules:
   about what is rising, falling or over-performing. Leave out any stat duels.ink doesn't show.
 - The output must be valid JSON (double quotes, no comments, no trailing commas).
 ````
+
+
+## Community picks (added 2026-12-24)
+
+Optional top-level array `communityPicks`. These are popular duels.ink community decks that are not in the tournament-ranked `decks` list. The page shows them in their own **Community picks** section under the main Decks grid, with the same tile and deck page as a meta deck, plus a small "Community" tag and the likes and copies count.
+
+They are not part of Meta Deck Standings, do not get rank numbers, and are not "Saved on this device" decks. A deck link opens them the same way as a shared deck, and the PDF button works.
+
+Each entry uses the same shape as a deck in `decks`, plus:
+
+- `title`: the community deck's own title on duels.ink. `name` is the archetype-style name shown on the site.
+- `community`: facts from the duels.ink community lists. Include only the fields that exist.
+
+```json
+"community": {
+  "likes": 10,
+  "copies": 150,
+  "lists": ["Most Liked #6"],
+  "deckWinRate": 52.3,
+  "deckGames": 440
+}
+```
+
+- `lists` names the duels.ink community lists and the deck's rank there, for example "Trending #9".
+- `deckWinRate` and `deckGames` are that list's own shared record, when duels.ink publishes it.
+- `source` is the duels.ink deck URL. `author` is the duels.ink creator.
+- `stats` and `duelsInk` follow the same rules as the Top 20. When no archetype matches, they use the deck's own shared stats, and `stats.source` says so. If the deck shares no stats either, they use the color-pair numbers with `duelsInk.match` set to "pair".
+- `strategy.matchups[0]` is still the Red/Purple (Amethyst/Ruby Midrange) matchup, and the purple/red check badge appears only when that outlook is "favored".

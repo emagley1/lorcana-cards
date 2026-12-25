@@ -758,3 +758,46 @@ a.mover:hover { background: var(--panel-2); }
   .pair-list .pair-games { font-size: 0; }
   .pair-list .pair-games::before { content: attr(data-short); font-size: 11px; }
 }
+
+
+/* ---- Community picks: duels.ink community decks below the main Decks grid ---- */
+.community-caption { margin: -4px 4px 10px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+.pill-community { color: #d9c6f2; box-shadow: inset 0 0 0 1px rgba(139, 79, 191, .55); background: rgba(139, 79, 191, .16); }
+.pill-community-count { color: var(--muted); }
+
+/* ---- Meta Deck Standings: fixed stat columns so WIN / PLAY / META line up on every row ---- */
+.stand-row { grid-template-columns: 22px minmax(0, 1fr) 132px 132px 112px; }
+.stand-stats { display: contents; }
+.stand-stats .mini { width: 100%; align-items: stretch; }
+.mini-vals {
+  display: grid;
+  grid-template-columns: 3.4em 0 3.6em;
+  align-items: center;
+  justify-content: end;
+  column-gap: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.mini-vals > b { text-align: right; font-variant-numeric: tabular-nums; min-width: 0; }
+.mini-bar { display: none; width: 40px; justify-self: end; }
+.mini-bar .bar, .mini-bar .winbar { display: inline-block; width: 40px; margin: 0; }
+.mini-chg { text-align: right; font-variant-numeric: tabular-nums; min-height: 1em; }
+.mini-chg .chg { display: inline-block; margin: 0; min-width: 0; font-size: 10px; }
+
+@media (min-width: 1061px) {
+  .stand-row { grid-template-columns: 22px minmax(0, 1fr) 176px 176px 132px; }
+  .stand-stats { display: contents; justify-content: initial; }
+  .stand-stats .mini { align-items: stretch; }
+  .stand-stats .mini-vals { justify-content: end; }
+  .mini-vals { grid-template-columns: 3.4em 40px 3.6em; column-gap: 6px; }
+  .mini-bar { display: block; }
+  .mini .bar, .mini .winbar { display: inline-block; }
+}
+
+@media (max-width: 520px) {
+  .stand-row { grid-template-columns: 18px minmax(0, 1fr); }
+  .stand-stats { display: grid; grid-column: 2; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
+  .stand-stats .mini { align-items: stretch; }
+  .mini-vals { grid-template-columns: 3.2em minmax(0, 1fr) 3.4em; justify-content: stretch; }
+  .mini-bar { display: block; width: auto; }
+  .mini-bar .bar, .mini-bar .winbar { width: 100%; max-width: 40px; }
+}

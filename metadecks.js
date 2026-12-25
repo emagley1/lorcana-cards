@@ -10,7 +10,7 @@ const MY_DECKS_KEY = 'lorcana-my-decks';
 const INK_COLORS = { amber: '#f4b223', amethyst: '#8b4fbf', emerald: '#2fa65a', ruby: '#d1283c', sapphire: '#1f8ad6', steel: '#9aa6b2' };
 const OUTLOOK = { favored: 'Favored', even: 'Even', unfavored: 'Unfavored' };
 
-const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [], mine: [], current: null, rows: [], loaded: false, sort: null };
+const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [], community: [], mine: [], current: null, rows: [], loaded: false, sort: null };
 
 const str = (v) => (typeof v === 'string' ? v.trim() : typeof v === 'number' ? String(v) : '');
 const strList = (v) => (Array.isArray(v) ? v.map((x) => (x && typeof x === 'object' ? str(x.text ?? x.title) : str(x))).filter(Boolean) : str(v) ? [str(v)] : []);
@@ -92,7 +92,22 @@ function cleanDeck(d) {
         .map((m) => ({ vs: str(m.vs), outlook: str(m.outlook).toLowerCase(), note: str(m.note), winRate: num(m.winRate), games: num(m.games) })),
     },
     lines: cards,
+    title: str(d.title),
+    community: cleanCommunity(d.community),
   };
+}
+
+// duels.ink community-list facts on a Community pick. Missing fields stay null.
+function cleanCommunity(c) {
+  if (!c || typeof c !== 'object') return null;
+  const out = {
+    likes: num(c.likes),
+    copies: num(c.copies),
+    lists: strList(c.lists),
+    deckWinRate: num(c.deckWinRate),
+    deckGames: num(c.deckGames),
+  };
+  return out.likes !== null || out.copies !== null || out.lists.length || out.deckWinRate !== null ? out : null;
 }
 
 function loadMyDecks() {
@@ -196,6 +211,13 @@ function badges(d) {
   if (arrow) out.push(el('span', { className: `pill trend-${d.trend}`, textContent: arrow }));
   const rp = redPurpleFavored(d);
   if (rp) out.push(redPurpleBadge(rp));
+  if (d.community) {
+    out.push(el('span', { className: 'pill pill-community', textContent: 'Community' }));
+    const bits = [];
+    if (d.community.likes !== null) bits.push(count(d.community.likes) + ' like' + (d.community.likes === 1 ? '' : 's'));
+    if (d.community.copies !== null) bits.push(count(d.community.copies) + (d.community.copies === 1 ? ' copy' : ' copies'));
+    if (bits.length) out.push(el('span', { className: 'pill pill-community-count', textContent: bits.join(' \u00b7 '), title: d.community.lists.join(', ') }));
+  }
   return out;
 }
 
@@ -415,11 +437,17 @@ function miniStat(label, value, change, kind, max, title) {
   box.append(el('span', { className: 'mini-label', textContent: label }));
   const vals = el('span', { className: 'mini-vals' });
   box.append(vals);
-  if (value === null || value === undefined) { vals.append(el('b', { className: 'na', textContent: '–' })); return box; }
-  vals.append(el('b', { textContent: pct(value) }));
-  if (kind === 'win') vals.append(winBar(value, title));
-  else vals.append(shareBar(value, max, title));
-  if (change !== null && change !== undefined) vals.append(changeEl(change, ''));
+  // Fixed slots: value, bar, change. A missing piece still keeps its slot so columns line up.
+  if (value === null || value === undefined) vals.append(el('b', { className: 'na', textContent: '\u2013' }));
+  else vals.append(el('b', { textContent: pct(value) }));
+  const barSlot = el('span', { className: 'mini-bar' });
+  if (value !== null && value !== undefined) {
+    barSlot.append(kind === 'win' ? winBar(value, title) : shareBar(value, max, title));
+  }
+  vals.append(barSlot);
+  const chgSlot = el('span', { className: 'mini-chg' });
+  if (change !== null && change !== undefined) chgSlot.append(changeEl(change, ''));
+  vals.append(chgSlot);
   return box;
 }
 
@@ -550,6 +578,11 @@ function renderMetaList() {
     parts.push(el('div', { className: 'top-deck-grid' }, ...meta.shared.map((d) => metaTile(d, false))));
   } else {
     parts.push(el('div', { className: 'deck-empty', textContent: meta.loaded ? 'No meta decks yet. They come from data/meta-decks.json.' : 'Loading meta decks…' }));
+  }
+  if (meta.community.length) {
+    parts.push(el('h3', { textContent: 'Community picks' }));
+    parts.push(el('p', { className: 'community-caption', textContent: 'Popular duels.ink community decks not yet seen in tournament top cuts.' }));
+    parts.push(el('div', { className: 'top-deck-grid community-grid' }, ...meta.community.map((d) => metaTile(d, false))));
   }
   if (meta.mine.length) {
     parts.push(el('h3', { textContent: 'Saved on this device' }));
@@ -713,7 +746,7 @@ function route() {
   }
   showTab('meta');
   const m = hash.match(/^deck\/(.+)$/);
-  const found = m && (meta.shared.find((d) => slug(d, false) === m[1]) || meta.mine.find((d) => slug(d, true) === m[1]));
+  const found = m && (meta.shared.find((d) => slug(d, false) === m[1]) || meta.community.find((d) => slug(d, false) === m[1]) || meta.mine.find((d) => slug(d, true) === m[1]));
   if (found) showMetaDeck(found, meta.mine.includes(found));
   else renderMetaList();
 }
@@ -751,6 +784,7 @@ async function initMetaDecks() {
       const data = await res.json();
       const list = Array.isArray(data) ? data : data.decks;
       meta.shared = (Array.isArray(list) ? list : []).map(cleanDeck).filter(Boolean);
+      meta.community = (Array.isArray(data.communityPicks) ? data.communityPicks : []).map(cleanDeck).filter(Boolean);
       meta.updated = str(data.updated);
       meta.notes = str(data.notes);
       meta.overview = cleanOverview(data.overview);
