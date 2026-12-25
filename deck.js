@@ -22,7 +22,10 @@ function indexCatalog() {
     }
   }
   const setNum = (c) => (/^\d+$/.test(c.fields['Set Code']) ? Number(c.fields['Set Code']) : 0);
-  const order = (a, b) => (RARITY_RANK[b.fields.Rarity] || 0) - (RARITY_RANK[a.fields.Rarity] || 0) || setNum(b) - setNum(a);
+  // Format Coconut leader cards share names with real cards (e.g. Pocahontas - Peacekeeper) but aren't
+  // played in the deck, so they go last: still in the menu, never picked by default.
+  const leaderLast = (c) => (c.fields.Set === 'Format Coconut' ? 1 : 0);
+  const order = (a, b) => leaderLast(a) - leaderLast(b) || (RARITY_RANK[b.fields.Rarity] || 0) - (RARITY_RANK[a.fields.Rarity] || 0) || setNum(b) - setNum(a);
   for (const list of deck.byKey.values()) list.sort(order);
   for (const list of deck.byName.values()) list.sort(order);
 }

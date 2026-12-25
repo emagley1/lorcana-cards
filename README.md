@@ -15,6 +15,10 @@ Static site: open index.html from any web server. No build step.
   meta overview, ink-pair and deck-standings tables (play/win rates, e.g. from duels.ink), then the trending decks in data/meta-decks.json (format, update options and a
   ready-made Grok prompt in META-DECKS.md) plus decks saved on that device with "Save to Meta decks" in the
   deck window. Each deck shows its strategy and card list, a version menu for every card, and "Make PDF".
+- coconut.js: the "Coconut decks" tab (#coconut), between Meta decks and Card finder, for the multiplayer Format Coconut.
+  Reads data/coconut-decks.json (format, rules and a Grok prompt in COCONUT-DECKS.md; check with
+  `node tools/check-coconut-decks.mjs`). Deck pages and Make PDF are shared with Meta decks. The Coconut leader cards
+  are the "Format Coconut" promo set in cards.json; deck.js never picks them as a deck card's default printing.
 - Cart downloads a zip of full-size JPEGs.
 
 Local test: `cd lorcana-web && python3 -m http.server` then open http://localhost:8000.
