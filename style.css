@@ -606,9 +606,9 @@ main { padding: 0 24px 60px; }
 
 .meta-view { padding: 6px 24px 0; }
 .meta-head { display: flex; align-items: center; gap: 4px; padding: 6px 0 4px; min-height: 48px; }
-/* On a deck page the header (Back button + deck name) stays put under the sticky top bar while scrolling. */
+/* On a deck page the header (Back button + deck name) scrolls away with the page instead of staying pinned. */
 .meta-head.deck-open {
-  position: sticky; top: var(--topbar-h, 0px); z-index: 4;
+  position: static;
   gap: 12px; padding: 8px 0; margin: 0 -8px;
   background: linear-gradient(180deg, rgba(8, 10, 18, .97), rgba(10, 13, 22, .94));
   border-bottom: 1px solid var(--line);
@@ -951,6 +951,26 @@ a.mover:hover { background: var(--panel-2); }
   .mini-vals { grid-template-columns: 3.2em minmax(0, 1fr) 3.4em; justify-content: stretch; }
   .mini-bar { display: block; width: auto; }
   .mini-bar .bar, .mini-bar .winbar { width: 100%; max-width: 40px; }
+}
+
+/* ---- Standings: keep value, bar and change in their own slots so nothing overlaps ---- */
+/* A hidden bar (display: none) is not a grid item, which let the change drop into the bar's 0-wide
+   track. Pin each piece to its column so the change always gets its own slot. */
+.standings .mini-vals > b { grid-column: 1; }
+.standings .mini-bar { grid-column: 2; }
+.standings .mini-chg { grid-column: 3; white-space: nowrap; }
+/* Desktop: the META column was narrower (132px) than its value + bar + change slots (157px),
+   so its content spilled left into the PLAY change. Give it the same width as WIN and PLAY. */
+@media (min-width: 1061px) {
+  .stand-row { grid-template-columns: 22px minmax(0, 1fr) 176px 176px 176px; }
+}
+/* Phones: three equal stat columns are too narrow for value + change side by side, so the
+   change drops under the value, left-aligned with it. */
+@media (max-width: 520px) {
+  .standings .mini-vals { grid-template-columns: minmax(0, 1fr); justify-content: stretch; justify-items: start; row-gap: 1px; }
+  .standings .mini-vals > b { grid-column: 1; grid-row: 1; text-align: left; }
+  .standings .mini-bar { display: none; }
+  .standings .mini-chg { grid-column: 1; grid-row: 2; text-align: left; }
 }
 
 /* ---- Coconut Deck Standings: Meta Deck Standings layout, plus the deck's leader on the name line ---- */
