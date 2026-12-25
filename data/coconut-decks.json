@@ -158,7 +158,7 @@
       "ink": "Amethyst",
       "ability": "Whenever you play a character without an ability, you may pay 1 ink to draw a card.",
       "decks": 12,
-      "playRate": 3.0,
+      "playRate": 3,
       "winRate": 26.3,
       "games": 198
     },
@@ -295,6 +295,208 @@
       "playRate": 0.6,
       "winRate": 37.5,
       "games": 40
+    }
+  ],
+  "inkCombos": [
+    {
+      "inks": [
+        "Amethyst",
+        "Emerald",
+        "Steel"
+      ],
+      "playRate": 9.87,
+      "winRate": 27.15,
+      "games": 652
+    },
+    {
+      "inks": [
+        "Amethyst",
+        "Ruby",
+        "Steel"
+      ],
+      "playRate": 8.13,
+      "winRate": 28.86,
+      "games": 537
+    },
+    {
+      "inks": [
+        "Amethyst",
+        "Emerald",
+        "Ruby"
+      ],
+      "playRate": 8.03,
+      "winRate": 32.26,
+      "games": 530
+    },
+    {
+      "inks": [
+        "Emerald",
+        "Ruby",
+        "Sapphire"
+      ],
+      "playRate": 6.94,
+      "winRate": 36.9,
+      "games": 458
+    },
+    {
+      "inks": [
+        "Amber",
+        "Amethyst",
+        "Sapphire"
+      ],
+      "playRate": 6.31,
+      "winRate": 26.62,
+      "games": 417
+    },
+    {
+      "inks": [
+        "Amethyst",
+        "Ruby",
+        "Sapphire"
+      ],
+      "playRate": 6.15,
+      "winRate": 35.71,
+      "games": 406
+    },
+    {
+      "inks": [
+        "Ruby",
+        "Sapphire",
+        "Steel"
+      ],
+      "playRate": 5.39,
+      "winRate": 21.91,
+      "games": 356
+    },
+    {
+      "inks": [
+        "Amber",
+        "Emerald",
+        "Ruby"
+      ],
+      "playRate": 5.25,
+      "winRate": 30.26,
+      "games": 347
+    },
+    {
+      "inks": [
+        "Amber",
+        "Amethyst",
+        "Steel"
+      ],
+      "playRate": 5.15,
+      "winRate": 19.41,
+      "games": 340
+    },
+    {
+      "inks": [
+        "Amber",
+        "Amethyst",
+        "Emerald"
+      ],
+      "playRate": 4.89,
+      "winRate": 33.13,
+      "games": 323
+    },
+    {
+      "inks": [
+        "Amethyst",
+        "Emerald",
+        "Sapphire"
+      ],
+      "playRate": 4.85,
+      "winRate": 33.75,
+      "games": 320
+    },
+    {
+      "inks": [
+        "Amber",
+        "Ruby",
+        "Sapphire"
+      ],
+      "playRate": 4.44,
+      "winRate": 27.99,
+      "games": 293
+    },
+    {
+      "inks": [
+        "Emerald",
+        "Ruby",
+        "Steel"
+      ],
+      "playRate": 4.24,
+      "winRate": 23.21,
+      "games": 280
+    },
+    {
+      "inks": [
+        "Amber",
+        "Ruby",
+        "Steel"
+      ],
+      "playRate": 4.03,
+      "winRate": 21.8,
+      "games": 266
+    },
+    {
+      "inks": [
+        "Amber",
+        "Emerald",
+        "Steel"
+      ],
+      "playRate": 3.5,
+      "winRate": 19.91,
+      "games": 231
+    },
+    {
+      "inks": [
+        "Emerald",
+        "Sapphire",
+        "Steel"
+      ],
+      "playRate": 3.41,
+      "winRate": 21.33,
+      "games": 225
+    },
+    {
+      "inks": [
+        "Amber",
+        "Sapphire",
+        "Steel"
+      ],
+      "playRate": 3.23,
+      "winRate": 17.37,
+      "games": 213
+    },
+    {
+      "inks": [
+        "Amethyst",
+        "Sapphire",
+        "Steel"
+      ],
+      "playRate": 2.47,
+      "winRate": 22.7,
+      "games": 163
+    },
+    {
+      "inks": [
+        "Amber",
+        "Emerald",
+        "Sapphire"
+      ],
+      "playRate": 1.74,
+      "winRate": 15.65,
+      "games": 115
+    },
+    {
+      "inks": [
+        "Amber",
+        "Amethyst",
+        "Ruby"
+      ],
+      "playRate": 1.57,
+      "winRate": 24.04,
+      "games": 104
     }
   ],
   "decks": [
