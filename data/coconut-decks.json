@@ -2,7 +2,7 @@
   "version": 1,
   "format": "Coconut",
   "updated": "2026-12-24",
-  "notes": "Coconut Top 20, one deck per leader. Ranked by the leader's all-time duels.ink win rate, with community traction (Dreamborn likes and ranks, duels.ink copies) breaking close calls. Where a leader had several lists, the one kept is the list in that leader's best-performing ink combination, favoring traction and recent updates. Win rates are for the leader, not the individual list.",
+  "notes": "",
   "sources": [
     {
       "name": "duels.ink Coconut stats",
