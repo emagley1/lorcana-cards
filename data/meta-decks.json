@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-24",
-  "notes": "Set 14 Core Top 20 · last 30 events since the DLC Bangkok reset · Red/Purple matchups.",
+  "notes": "Set 14 Core Top 20 · last 30 Core events, DLC ×3 / CCQ ×2 weighting · Red/Purple matchups.",
   "decks": [
     {
       "name": "Amber/Sapphire Detectives",
@@ -16,7 +16,7 @@
       "trend": "steady",
       "source": "https://dreamborn.ink/decks/4gBonqmvVfiWetkHPS0o",
       "author": "Kurt Spice, DLC London Main Event 1 Winner",
-      "summary": "33 top-cut slots and 7 wins across the last 30 Core events (Dec 5–20). DLC London Main Event 1 Winner (Kurt Spice). Inkdecks Core: 13.2% meta share, 55% win rate, Tier 1, 1.15x conversion and 94 Top 8s. At DLC Tampa (final) it put two lists in the Top 8: Scott's \"Fetty GUUap\" 3rd (13-3-1, 29% Spicy) and Doug Rice's \"DougTectives\" Top 8 (13-3-0, 29% Spicy). A Judy Hopps and Nick Wilde Detective tribal midrange deck. Spicy rating: about 34-40% for this list; the Tampa Top 8 lists (Scott, Doug Rice) are 29%.",
+      "summary": "33 top-cut slots (44 weighted, DLC ×3, CCQ ×2) and 7 wins across the last 30 Core events (Dec 5–20). DLC London Main Event 1 Winner (Kurt Spice). Inkdecks Core: 13.2% meta share, 55% win rate, Tier 1, 1.15x conversion and 94 Top 8s. At DLC Tampa (final) it put two lists in the Top 8: Scott's \"Fetty GUUap\" 3rd (13-3-1, 29% Spicy) and Doug Rice's \"DougTectives\" Top 8 (13-3-0, 29% Spicy). A Judy Hopps and Nick Wilde Detective tribal midrange deck. Spicy rating: about 34-40% for this list; the Tampa Top 8 lists (Scott, Doug Rice) are 29%.",
       "strategy": {
         "gamePlan": "Build a wide board of Detective characters: Higgins - Undercover Officer and Judy Hopps - Helpful Officer early, then Judy Hopps - Day Camp Instructor and Nick Wilde - Providing Backup. The deck rewards having many Detectives in play.\n\nTurn 4 is the payoff turn, with 20 four-drops: Nick Wilde - Toy Drive Officer, Elisa Maza - Hardworking Detective, Judy Hopps - Always Vigilant and Judy Hopps - Uncovering Clues. Gaston - Superior Archer, Fangmeyer - Icy Officer and Judy Hopps - Lead Detective finish.\n\nBesties, Assemble! and The Horseman Strikes! are the only actions, used to swing the board when behind.",
         "mulligan": "Keep 1-cost Detectives (Higgins - Undercover Officer, Judy Hopps - Helpful Officer) and 2-cost follow-ups. Keep at most one action.",
@@ -94,7 +94,7 @@
       "trend": "up",
       "source": "https://inkdecks.com/lorcana-metagame/deck-songs-liga-fest-536563",
       "author": "Songs Liga fest, Top 4 at 2ª Final Circuito Liga Lorcana, Dec 13 2026 (player Thiago Sezotzki per Lorcanahunter standings)",
-      "summary": "23 top-cut slots and 3 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 13.8% meta share, 56% win rate, Tier 1. At DLC Tampa (final), FPG_Casemind's Circle finished Top 8 (12-2-2) and Haymak3r's \"Phillip! In the Discard\" took Top 4 (13-3-1, 49% Spicy). A songs deck that sings cheap removal and card advantage, then closes with Circle of Life and big singers. Spicy rating: 45% for this Liga list; Haymak3r's Tampa Top 4 list is 49%. Note: this tournament list is registered at 61 cards.",
+      "summary": "23 top-cut slots (31 weighted, DLC ×3, CCQ ×2) and 3 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 13.8% meta share, 56% win rate, Tier 1. At DLC Tampa (final), FPG_Casemind's Circle finished Top 8 (12-2-2) and Haymak3r's \"Phillip! In the Discard\" took Top 4 (13-3-1, 49% Spicy). A songs deck that sings cheap removal and card advantage, then closes with Circle of Life and big singers. Spicy rating: 45% for this Liga list; Haymak3r's Tampa Top 4 list is 49%. Note: this tournament list is registered at 61 cards.",
       "strategy": {
         "gamePlan": "Set up singers early: Angel - Siren Singer and Ursula - Vanessa at 2, then Max Goof - Karaoke Star, Tod - Clever Fox and Meilin Lee - Losing Control at 3. They sing Strike a Good Match, Akood et Emuti and Malicious, Mean, and Scary to control the board and keep cards flowing.\n\nThe late game is where Circle pulls ahead. Milo Thatch - Getting His Hands Dirty, Max Goof - Chart Topper and Don Karnage - Debonair Pirate bridge into Circle of Life and Prince Phillip - Vanquisher of Foes, which swing the board and the lore count.\n\nThis list runs 61 cards, including 3 Don Karnage - Khan's Courier.",
         "mulligan": "Keep 2-cost singers (Angel - Siren Singer, Ursula - Vanessa) plus a cheap song. Ship Circle of Life, Prince Phillip - Vanquisher of Foes and Milo Thatch early unless the hand already has singers and songs.",
@@ -170,7 +170,7 @@
       "trend": "up",
       "source": "https://dreamborn.ink/decks/lYMjLQwleIeazQj21P3p",
       "author": "(Set 14) Y/P Rapunzel (Dreamborn Popular #13, Trending #8)",
-      "summary": "17 top-cut slots and 3 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 5.5% meta share, 55% win rate, Tier 2. DLC Tampa winner: Jsho's \"YP DKP Special\" (15-2-1) won Main Event 1; coverage reports the champion piloted Amber/Amethyst (yellow/purple). (RL) doutor's \"Tampa YP\" also finished Top 8 (12-3-1, 41% Spicy). Dreamborn Trending #9. All characters: a fast Amber/Amethyst early game that hands off to Hades, Luisa Madrigal and Demona. Spicy rating: 43% for this list; the Tampa Top 8 list is 41%.",
+      "summary": "17 top-cut slots (24 weighted, DLC ×3, CCQ ×2) and 3 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 5.5% meta share, 55% win rate, Tier 2. DLC Tampa winner: Jsho's \"YP DKP Special\" (15-2-1) won Main Event 1; coverage reports the champion piloted Amber/Amethyst (yellow/purple). (RL) doutor's \"Tampa YP\" also finished Top 8 (12-3-1, 41% Spicy). Dreamborn Trending #9. All characters: a fast Amber/Amethyst early game that hands off to Hades, Luisa Madrigal and Demona. Spicy rating: 43% for this list; the Tampa Top 8 list is 41%.",
       "strategy": {
         "gamePlan": "Twenty 1-drops and twenty 2-drops give this list an aggressive start: Mickey Mouse - Best in Town, Rapunzel - Outgoing Artist, Luisa Madrigal - Pushing Through, Aurora - Holding Court, then Pocahontas, Rex - Protective Dinosaur and Grandmother Willow - Ancient Advisor.\n\nThe top end is where it becomes midrange: Dale - Ready for His Shot, Pocahontas - Peacekeeper, Luisa Madrigal - Confident Climber, Hades - Looking for a Deal and Demona - Scourge of the Wyvern Clan.\n\nIt wins by contesting the board early and closing with bigger characters.",
         "mulligan": "Keep two or three 1-drops and a 2-drop. Send back Demona - Scourge of the Wyvern Clan and extra 5-drops.",
@@ -225,6 +225,81 @@
       ]
     },
     {
+      "name": "Amber/Emerald Elinor Aggro",
+      "inks": [
+        "Amber",
+        "Emerald"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Aggro",
+      "tier": 2,
+      "metaShare": 6.4,
+      "trend": "down",
+      "source": "https://dreamborn.ink/decks/YzzN2ChXdQiaFfeyJE8C",
+      "author": "Aiden, 1st Place The Collector Store $5,000 CCQ, Dec 12 2026",
+      "summary": "16 top-cut slots (Elinor 9 + Amber/Emerald Aggro 7; 23 weighted, DLC ×3, CCQ ×2) and 3 wins across the last 30 Core events (Dec 5–20). Spicy standout: 77% Spicy rating on this list, with Tampa Elinor/aggro lists rated 74-77%. This Amber/Emerald aggro list won The Collector Store $5,000 CCQ. Inkdecks lists Amber/Emerald Aggro (4.1%) and Elinor (2.3%) separately, 6.4% combined, and Justin Nguyen's Elinor list \"GY Aggro\" finished 2nd at DLC Tampa (14-3-1). Dreamborn Popular #8 and Trending #6. It floods the board with cheap characters and races to 20 lore.",
+      "strategy": {
+        "gamePlan": "All 60 cards are characters. Eighteen 1-drops (Mickey Mouse - Best in Town, Thomas - Wide-Eyed Recruit, Aurora - Holding Court, Pluto - Friendly Pooch) and twenty 2-drops let you play multiple characters early and quest with all of them.\n\nTurns 4 and 5 bring Dale - Ready for His Shot, Mickey Mouse - Amber Champion, Elinor - Renowned Diplomat and Pocahontas - Peacekeeper to keep the lore climbing. Lionheart - Incumbent Mayor tops the curve.\n\nThe deck wins by being faster than the opponent can answer.",
+        "mulligan": "Keep hands with at least two 1-drops and a 2-drop. Send back Lionheart - Incumbent Mayor and extra 5-drops.",
+        "keyCards": [
+          "Elinor - Renowned Diplomat",
+          "Dale - Ready for His Shot",
+          "Mickey Mouse - Amber Champion",
+          "Ursula - Deceiver",
+          "Grandmother Willow - Ancient Advisor"
+        ],
+        "tips": [
+          "Spicy rating 77%: a spicy standout, and it won a $5,000 CCQ.",
+          "Quest with almost everything early; this deck wins races, not value wars.",
+          "Against board wipes, keep a threat in hand to rebuild.",
+          "Ink list mirror on Inkdecks: https://inkdecks.com/lorcana-metagame/deck-amber-emerald-535924",
+          "DLC Tampa: 7.8% of the field, Top 16 and Top 32 finishes, 74-77% Spicy. Dreamborn Popular #8, Trending #6."
+        ],
+        "matchups": [
+          {
+            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
+            "outlook": "unfavored",
+            "note": "28% WR across 29 Inkdecks Core matches for Amber/Emerald Elinor (34% for Amber/Emerald Aggro across 53 matches) — Red/Purple's efficient early characters and midrange bodies clog the board and stop the cheap aggro flood before it reaches 20 lore."
+          },
+          {
+            "vs": "Emerald/Ruby Actions (Leviathan)",
+            "outlook": "favored",
+            "note": "Aggro pressures before the Leviathan deck reaches its expensive finishers."
+          },
+          {
+            "vs": "Amber/Emerald Circle",
+            "outlook": "unfavored",
+            "note": "Circle's removal songs and Circle of Life punish a wide board of small characters."
+          },
+          {
+            "vs": "Emerald/Steel Evasive",
+            "outlook": "unfavored",
+            "note": "Steel removal and Evasive attackers make the race harder."
+          }
+        ]
+      },
+      "cards": [
+        "4 Mickey Mouse - Best in Town",
+        "4 Thomas - Wide-Eyed Recruit",
+        "4 Aurora - Holding Court",
+        "2 The Queen - Regal Monarch",
+        "4 Pluto - Friendly Pooch",
+        "4 Pocahontas - Guiding the Tribe",
+        "4 Mike Wazowski - Heroic Climber",
+        "3 David - Protective Snowboarder",
+        "4 Grandmother Willow - Ancient Advisor",
+        "2 Mowgli - Man Cub",
+        "3 Ursula - Deceiver",
+        "3 Nani - Stage Manager",
+        "4 Dale - Ready for His Shot",
+        "2 Mickey Mouse - Expedition Leader",
+        "4 Mickey Mouse - Amber Champion",
+        "4 Elinor - Renowned Diplomat",
+        "3 Pocahontas - Peacekeeper",
+        "2 Lionheart - Incumbent Mayor"
+      ]
+    },
+    {
       "name": "Amethyst/Steel Midrange",
       "inks": [
         "Amethyst",
@@ -237,7 +312,7 @@
       "trend": "up",
       "source": "https://dreamborn.ink/decks/MJwaENwvOezHFlyQWE2k",
       "author": "2026 Yakima CCQ 1st Place, Strength of a Raging Tink",
-      "summary": "17 top-cut slots and 3 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 5.5% meta share, 53% win rate, Tier 2. At DLC Tampa, Lovetrain was 2nd in the provisional standings but did not finish in the final Top 8. This Yakima CCQ-winning list pairs Tinker Bell and Demona threats with Strength of a Raging Fire and Merlin's Shop and Smithy. Spicy rating: 41% for this list; Lovetrain's Tampa list is 32%.",
+      "summary": "17 top-cut slots (21 weighted, DLC ×3, CCQ ×2) and 3 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 5.5% meta share, 53% win rate, Tier 2. At DLC Tampa, Lovetrain was 2nd in the provisional standings but did not finish in the final Top 8. This Yakima CCQ-winning list pairs Tinker Bell and Demona threats with Strength of a Raging Fire and Merlin's Shop and Smithy. Spicy rating: 41% for this list; Lovetrain's Tampa list is 32%.",
       "strategy": {
         "gamePlan": "Start with Tinker Bell - Curious Fairy and Rafiki - Mystical Fighter, then Pepita - Watchful Alebrije, and set up Merlin's Shop and Smithy - Magical Market.\n\nThe middle turns develop Peter Pan's Shadow - Elusive Prankster, Demona - Imperious Spellcaster, Cheshire Cat - Inexplicable, Dumbo - Ninth Wonder of the Universe and Shere Khan - Khan Industries CEO, with Strength of a Raging Fire as removal.\n\nHades - Looking for a Deal, Demona - Scourge of the Wyvern Clan, Goliath - Clan Leader and Tinker Bell - Giant Fairy close out the game.",
         "mulligan": "Keep 1-drops, a 2-drop, and Merlin's Shop and Smithy. Send back multiple 6-drops.",
@@ -313,7 +388,7 @@
       "trend": "down",
       "source": "https://dreamborn.ink/decks/RgSRVDjiH8oxWoH2tURZ",
       "author": "Leviathan Week 10 Meta Update (Dreamborn)",
-      "summary": "17 top-cut slots and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 5.3% meta share, 55% win rate, Tier 2. Dreamborn Popular #10. Emerald/Ruby songs and actions control: only 24 characters, with 19 songs and 10 actions controlling the board until The Leviathan, Olaf and Prince Phillip close. Spicy rating: about 12-17%.",
+      "summary": "17 top-cut slots (20 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 5.3% meta share, 55% win rate, Tier 2. Dreamborn Popular #10. Emerald/Ruby songs and actions control: only 24 characters, with 19 songs and 10 actions controlling the board until The Leviathan, Olaf and Prince Phillip close. Spicy rating: about 12-17%.",
       "strategy": {
         "gamePlan": "Play cheap singers (White Rabbit - Late Again, Max Goof - Karaoke Star, Tod - Clever Fox) and cheap actions like Improvise, Inner Strength and Dangerous Plan. Sing Strike a Good Match, Malicious, Mean, and Scary, Strange Things and To Wither a Flower to keep opposing boards small.\n\nRetro Evolution Device and The Torn Corner support the plan. The finishers are huge: Prince Phillip - Vanquisher of Foes and Olaf - Snowman of Action at 9, The Leviathan - Guardian of Atlantis at 10.\n\nThe deck wins long games by controlling the board and landing finishers the opponent can't handle.",
         "mulligan": "Keep a cheap singer plus cheap actions or songs. Hands without early interaction lose to aggro.",
@@ -389,7 +464,7 @@
       "trend": "down",
       "source": "https://inkdecks.com/lorcana-metagame/deck-sertralina-536560",
       "author": "Danilo Ribeiro (Sertralina), 1st at 2ª Final Circuito Liga Lorcana, Dec 13 2026 (111 players)",
-      "summary": "16 top-cut slots and 2 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 13.6% meta share, 54% win rate, Tier 1. At DLC Tampa (final), RSG Anatidae's Evasive list \"Touch\" finished Top 8 (12-2-2, 26% Spicy). Evasive and tricky characters race for lore while Steel removal and Strength of a Raging Fire clear the way. Spicy rating: 25% (a very mainstream build).",
+      "summary": "16 top-cut slots (19 weighted, DLC ×3, CCQ ×2) and 2 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 13.6% meta share, 54% win rate, Tier 1. At DLC Tampa (final), RSG Anatidae's Evasive list \"Touch\" finished Top 8 (12-2-2, 26% Spicy). Evasive and tricky characters race for lore while Steel removal and Strength of a Raging Fire clear the way. Spicy rating: 25% (a very mainstream build).",
       "strategy": {
         "gamePlan": "Curve out with cheap characters from turn 1 (10 one-drops, 13 two-drops) and lean on Evasive bodies that are hard to challenge. Keep questing while the opponent struggles to find good blocks.\n\nSteel adds removal and reach: Strength of a Raging Fire (4 copies) plus mid-game threats like Elinor - Renowned Diplomat, Angel - Experiment 624 and Gaetan Moliere - Clever Burrower. Broadway - Sturdy and Strong is the top of the curve.\n\nThe deck wins by getting to 20 lore before slower decks stabilize, and by using removal to keep aggro mirrors from racing it.",
         "mulligan": "Keep a hand with two or three 1- and 2-cost characters (Omnidroid - V.8, Tod - All Alone, Ursula - Deceiver, White Rabbit - Late Again). Send back Broadway - Sturdy and Strong and extra 4-drops unless the rest of the curve is smooth.",
@@ -454,81 +529,6 @@
       ]
     },
     {
-      "name": "Amber/Emerald Elinor Aggro",
-      "inks": [
-        "Amber",
-        "Emerald"
-      ],
-      "format": "Core Constructed",
-      "archetype": "Aggro",
-      "tier": 2,
-      "metaShare": 6.4,
-      "trend": "down",
-      "source": "https://dreamborn.ink/decks/YzzN2ChXdQiaFfeyJE8C",
-      "author": "Aiden, 1st Place The Collector Store $5,000 CCQ, Dec 12 2026",
-      "summary": "16 top-cut slots (Elinor 9 + Amber/Emerald Aggro 7) and 3 wins across the last 30 Core events (Dec 5–20). Spicy standout: 77% Spicy rating on this list, with Tampa Elinor/aggro lists rated 74-77%. This Amber/Emerald aggro list won The Collector Store $5,000 CCQ. Inkdecks lists Amber/Emerald Aggro (4.1%) and Elinor (2.3%) separately, 6.4% combined, and Justin Nguyen's Elinor list \"GY Aggro\" finished 2nd at DLC Tampa (14-3-1). Dreamborn Popular #8 and Trending #6. It floods the board with cheap characters and races to 20 lore.",
-      "strategy": {
-        "gamePlan": "All 60 cards are characters. Eighteen 1-drops (Mickey Mouse - Best in Town, Thomas - Wide-Eyed Recruit, Aurora - Holding Court, Pluto - Friendly Pooch) and twenty 2-drops let you play multiple characters early and quest with all of them.\n\nTurns 4 and 5 bring Dale - Ready for His Shot, Mickey Mouse - Amber Champion, Elinor - Renowned Diplomat and Pocahontas - Peacekeeper to keep the lore climbing. Lionheart - Incumbent Mayor tops the curve.\n\nThe deck wins by being faster than the opponent can answer.",
-        "mulligan": "Keep hands with at least two 1-drops and a 2-drop. Send back Lionheart - Incumbent Mayor and extra 5-drops.",
-        "keyCards": [
-          "Elinor - Renowned Diplomat",
-          "Dale - Ready for His Shot",
-          "Mickey Mouse - Amber Champion",
-          "Ursula - Deceiver",
-          "Grandmother Willow - Ancient Advisor"
-        ],
-        "tips": [
-          "Spicy rating 77%: a spicy standout, and it won a $5,000 CCQ.",
-          "Quest with almost everything early; this deck wins races, not value wars.",
-          "Against board wipes, keep a threat in hand to rebuild.",
-          "Ink list mirror on Inkdecks: https://inkdecks.com/lorcana-metagame/deck-amber-emerald-535924",
-          "DLC Tampa: 7.8% of the field, Top 16 and Top 32 finishes, 74-77% Spicy. Dreamborn Popular #8, Trending #6."
-        ],
-        "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "28% WR across 29 Inkdecks Core matches for Amber/Emerald Elinor (34% for Amber/Emerald Aggro across 53 matches) — Red/Purple's efficient early characters and midrange bodies clog the board and stop the cheap aggro flood before it reaches 20 lore."
-          },
-          {
-            "vs": "Emerald/Ruby Actions (Leviathan)",
-            "outlook": "favored",
-            "note": "Aggro pressures before the Leviathan deck reaches its expensive finishers."
-          },
-          {
-            "vs": "Amber/Emerald Circle",
-            "outlook": "unfavored",
-            "note": "Circle's removal songs and Circle of Life punish a wide board of small characters."
-          },
-          {
-            "vs": "Emerald/Steel Evasive",
-            "outlook": "unfavored",
-            "note": "Steel removal and Evasive attackers make the race harder."
-          }
-        ]
-      },
-      "cards": [
-        "4 Mickey Mouse - Best in Town",
-        "4 Thomas - Wide-Eyed Recruit",
-        "4 Aurora - Holding Court",
-        "2 The Queen - Regal Monarch",
-        "4 Pluto - Friendly Pooch",
-        "4 Pocahontas - Guiding the Tribe",
-        "4 Mike Wazowski - Heroic Climber",
-        "3 David - Protective Snowboarder",
-        "4 Grandmother Willow - Ancient Advisor",
-        "2 Mowgli - Man Cub",
-        "3 Ursula - Deceiver",
-        "3 Nani - Stage Manager",
-        "4 Dale - Ready for His Shot",
-        "2 Mickey Mouse - Expedition Leader",
-        "4 Mickey Mouse - Amber Champion",
-        "4 Elinor - Renowned Diplomat",
-        "3 Pocahontas - Peacekeeper",
-        "2 Lionheart - Incumbent Mayor"
-      ]
-    },
-    {
       "name": "Amethyst/Emerald Retro",
       "inks": [
         "Amethyst",
@@ -541,7 +541,7 @@
       "trend": "steady",
       "source": "https://inkdecks.com/lorcana-metagame/deck-gax-sey-536609",
       "author": "Gax Sey on Inkdecks; Lorcanahunter lists the same 60 cards as IHT_Pivox, 1st at Fall League 2026, Dec 12",
-      "summary": "11 top-cut slots and 2 wins across the last 30 Core events (Dec 5–20), including Gabe's DLC Tampa Saturday win (428 players). Inkdecks Core: 5.2% meta share, 56% win rate, Tier 2, 1.35x conversion. Built around Retro Evolution Device, Junior Woodchuck Guidebook and big finishers Milo Thatch and Prince Phillip. Spicy rating: 37% for this list; the Tampa Top 8 list is 26%.",
+      "summary": "11 top-cut slots (14 weighted, DLC ×3, CCQ ×2) and 2 wins across the last 30 Core events (Dec 5–20), including Gabe's DLC Tampa Saturday win (428 players). Inkdecks Core: 5.2% meta share, 56% win rate, Tier 2, 1.35x conversion. Built around Retro Evolution Device, Junior Woodchuck Guidebook and big finishers Milo Thatch and Prince Phillip. Spicy rating: 37% for this list; the Tampa Top 8 list is 26%.",
       "strategy": {
         "gamePlan": "Early turns set up with Luisa Madrigal - Pushing Through, Aladdin - Doing His Part, Junior Woodchuck Guidebook and Retro Evolution Device, while Tod - Clever Fox sings removal songs like Malicious, Mean, and Scary.\n\nThe middle turns use Hades - Looking for a Deal, Aladdin & Genie - Mischievous Pals, Luisa Madrigal - Confident Climber, Above the Crowd and Everyone Knows Juanita to keep up on cards and board.\n\nMilo Thatch - Getting His Hands Dirty and Prince Phillip - Vanquisher of Foes are the finishers that close games.",
         "mulligan": "Keep early characters plus Retro Evolution Device or Junior Woodchuck Guidebook. Send back Prince Phillip - Vanquisher of Foes and Milo Thatch early.",
@@ -617,7 +617,7 @@
       "trend": "up",
       "source": "https://inkdecks.com/lorcana-metagame/deck-amber-emerald-535925",
       "author": "NickD, 2nd Place The Collector Store $5,000 CCQ, Dec 12 2026",
-      "summary": "10 top-cut slots and 1 win across the last 30 Core events (Dec 5–20). Inkdecks Core: 2.1% meta share, 54% win rate, Tier 3, 1.23x conversion. At DLC Tampa, Juancho Morales made Top 32 (70% Spicy) and two more lists made Top 64 (about 57% Spicy). NickD took 2nd at The Collector Store $5,000 CCQ with this songs list. Spicy rating: 58% for this list.",
+      "summary": "10 top-cut slots (13 weighted, DLC ×3, CCQ ×2) and 1 win across the last 30 Core events (Dec 5–20). Inkdecks Core: 2.1% meta share, 54% win rate, Tier 3, 1.23x conversion. At DLC Tampa, Juancho Morales made Top 32 (70% Spicy) and two more lists made Top 64 (about 57% Spicy). NickD took 2nd at The Collector Store $5,000 CCQ with this songs list. Spicy rating: 58% for this list.",
       "strategy": {
         "gamePlan": "Open with 1-cost characters: Miguel Rivera - Street Musician, Bobby Zimuruski - Spray Cheese Kid and Aurora - Holding Court. Then play singers like Angel - Siren Singer and Ursula - Vanessa, followed by Aurora - Delightful Musician, Max Goof - Karaoke Star and Meilin Lee - Losing Control.\n\nSongs do the heavy lifting: Strike a Good Match, Akood et Emuti, Malicious, Mean, and Scary, Mother Knows Best and To Wither a Flower. Chief Powhatan - Protective Leader, Elinor - Renowned Diplomat and Ariel - Ethereal Voice add mid-game pressure, and Max Goof - Chart Topper tops the curve.\n\nIt wins by combining aggro-style lore pressure with efficient songs.",
         "mulligan": "Keep 1-cost characters and a 2-cost singer. Send back Max Goof - Chart Topper.",
@@ -679,76 +679,6 @@
       ]
     },
     {
-      "name": "Amber/Steel Aggro (Lilo & Stitch)",
-      "inks": [
-        "Amber",
-        "Steel"
-      ],
-      "format": "Core Constructed",
-      "archetype": "Aggro",
-      "tier": "Tier R",
-      "metaShare": 4.3,
-      "trend": "up",
-      "source": "https://inkdecks.com/lorcana-metagame/deck-math-is-for-blockers-537032",
-      "author": "MichaelW788, Top 32 DLC Tampa Main Event",
-      "summary": "10 top-cut slots and 2 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 4.3% meta share, 46% win rate, Tier R. MichaelW788 made Top 32 at DLC Tampa (45% Spicy). Dreamborn Popular #4 and Trending #7 (up from Trending #17 on Dec 17). A Lilo & Stitch aggro deck with 12 one-drops and 26 two-drops that shifts into Lilo & Stitch - Fun-Loving Friends. Spicy rating: 45%.",
-      "strategy": {
-        "gamePlan": "Play cheap characters every turn. Lilo - Snow Artist gets +1 lore while you have a Stitch in play, and Pudge - Controls the Weather is free if you have a Lilo in play. Mickey Mouse - Best in Town quests for 2 lore.\n\nThe two-drop suite is deep: Grandmother Willow - Ancient Advisor discounts the next character, Mike Wazowski - Heroic Climber can find characters, Lilo - Bundled Up ignores the first damage each opponent's turn, and Toulouse - Rough and Tumble stops opponents playing actions until your next turn. Dale - Ready for His Shot makes your characters deal damage with willpower, and Mickey Mouse - Expedition Leader shrinks an opposing character's strength by 2 when another of your characters quests while he is exerted.\n\nLilo & Stitch - Fun-Loving Friends shifts onto Lilo or Stitch for 3, has Resist +1 and Support, and quests for 3. Strength of a Raging Fire deals damage equal to your character count.",
-        "mulligan": "Keep Lilo - Snow Artist or Stitch - Protector of Frogs with a couple of 2-drops. Send back Lilo & Stitch - Fun-Loving Friends unless you already have a Lilo or Stitch and a smooth curve.",
-        "keyCards": [
-          "Lilo - Snow Artist",
-          "Pudge - Controls the Weather",
-          "Lilo & Stitch - Fun-Loving Friends",
-          "Dale - Ready for His Shot",
-          "Mickey Mouse - Expedition Leader",
-          "Strength of a Raging Fire"
-        ],
-        "tips": [
-          "Spicy rating 45%. Dreamborn Lilo & Stitch Aggro list: https://dreamborn.ink/decks/mTPWYKYa5ElQdwOGNO6P",
-          "Curve: 12 one-drops, 26 two-drops, 8 three-drops, 10 four-drops.",
-          "Turn 1: Lilo, Stitch or Mickey. Turn 2: Pudge for free next to Lilo, or Grandmother Willow, Mike Wazowski or Lilo - Bundled Up. Turn 3: Nani - Stage Manager, or Strength of a Raging Fire with a wide board. Turn 4: Dale, Mickey - Expedition Leader or Chief Powhatan. Turn 5+: shift Lilo & Stitch - Fun-Loving Friends for 3 and keep questing.",
-          "Get a Stitch into play early so Lilo - Snow Artist quests for 2."
-        ],
-        "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "23% WR across 61 Inkdecks Core matches for Amber/Steel Aggro (20% for Lilo & Stitch specifically in 5 matches) — Red/Purple's midrange bodies absorb the early rush, and Strength of a Raging Fire isn't enough once Hades - Looking for a Deal and Demona - Scourge of the Wyvern Clan land."
-          },
-          {
-            "vs": "Amber/Emerald Elinor Aggro",
-            "outlook": "even",
-            "note": "Both race; Dale and Strength of a Raging Fire decide the trades."
-          },
-          {
-            "vs": "Amber/Emerald Circle",
-            "outlook": "unfavored",
-            "note": "Songs removal and board wipes punish going wide."
-          }
-        ]
-      },
-      "cards": [
-        "4 Lilo - Snow Artist",
-        "4 Mickey Mouse - Best in Town",
-        "4 Stitch - Protector of Frogs",
-        "2 Angel - Siren Singer",
-        "2 David - Protective Snowboarder",
-        "2 Flash - Efficient Clerk",
-        "4 Grandmother Willow - Ancient Advisor",
-        "3 Lilo - Bundled Up",
-        "4 Mike Wazowski - Heroic Climber",
-        "2 Mr. Big - Distribution Magnate",
-        "4 Pudge - Controls the Weather",
-        "3 Toulouse - Rough and Tumble",
-        "4 Nani - Stage Manager",
-        "2 Chief Powhatan - Protective Leader",
-        "4 Dale - Ready for His Shot",
-        "4 Mickey Mouse - Expedition Leader",
-        "4 Lilo & Stitch - Fun-Loving Friends",
-        "4 Strength of a Raging Fire"
-      ]
-    },
-    {
       "name": "Amethyst/Ruby Midrange",
       "inks": [
         "Amethyst",
@@ -761,7 +691,7 @@
       "trend": "steady",
       "source": "https://dreamborn.ink/decks/Pw1XPq0KTiiF63tQ8Nar",
       "author": "(Set 14) Top Tier S the Evolution (Dreamborn Popular #2, Trending #2)",
-      "summary": "10 top-cut slots and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 4.3% meta share, 49% win rate, Tier 3; the most popular Red/Purple variant. Still Dreamborn Popular #2 and Trending #2. Efficient characters and Demona, Hades and Mulan close games. Spicy rating: 35%.",
+      "summary": "10 top-cut slots (13 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 4.3% meta share, 49% win rate, Tier 3; the most popular Red/Purple variant. Still Dreamborn Popular #2 and Trending #2. Efficient characters and Demona, Hades and Mulan close games. Spicy rating: 35%.",
       "strategy": {
         "gamePlan": "Open with 1-drops Rapunzel - Outgoing Artist, Luisa Madrigal - Pushing Through, Mr. Incredible - Bob Parr and Mulan - Injured Soldier, then Pepita - Watchful Alebrije and Jebidiah Farnsworth - Cookie.\n\nTurns 4 and 5 bring Isis Vanderchill - Ice Queen of St. Canard, Dumbo - Ninth Wonder of the Universe, Mulan - Martial Arts Master, Luisa Madrigal - Confident Climber, Hades - Looking for a Deal and Mr. Incredible - Super Strong. Demona - Scourge of the Wyvern Clan and Mulan - Elite Archer top the curve.\n\nPetrify is the only action.",
         "mulligan": "Keep two 1-drops and a 2-drop. Send back 6-drops.",
@@ -821,6 +751,76 @@
       ]
     },
     {
+      "name": "Amber/Steel Aggro (Lilo & Stitch)",
+      "inks": [
+        "Amber",
+        "Steel"
+      ],
+      "format": "Core Constructed",
+      "archetype": "Aggro",
+      "tier": "Tier R",
+      "metaShare": 4.3,
+      "trend": "up",
+      "source": "https://inkdecks.com/lorcana-metagame/deck-math-is-for-blockers-537032",
+      "author": "MichaelW788, Top 32 DLC Tampa Main Event",
+      "summary": "10 top-cut slots (12 weighted, DLC ×3, CCQ ×2) and 2 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 4.3% meta share, 46% win rate, Tier R. MichaelW788 made Top 32 at DLC Tampa (45% Spicy). Dreamborn Popular #4 and Trending #7 (up from Trending #17 on Dec 17). A Lilo & Stitch aggro deck with 12 one-drops and 26 two-drops that shifts into Lilo & Stitch - Fun-Loving Friends. Spicy rating: 45%.",
+      "strategy": {
+        "gamePlan": "Play cheap characters every turn. Lilo - Snow Artist gets +1 lore while you have a Stitch in play, and Pudge - Controls the Weather is free if you have a Lilo in play. Mickey Mouse - Best in Town quests for 2 lore.\n\nThe two-drop suite is deep: Grandmother Willow - Ancient Advisor discounts the next character, Mike Wazowski - Heroic Climber can find characters, Lilo - Bundled Up ignores the first damage each opponent's turn, and Toulouse - Rough and Tumble stops opponents playing actions until your next turn. Dale - Ready for His Shot makes your characters deal damage with willpower, and Mickey Mouse - Expedition Leader shrinks an opposing character's strength by 2 when another of your characters quests while he is exerted.\n\nLilo & Stitch - Fun-Loving Friends shifts onto Lilo or Stitch for 3, has Resist +1 and Support, and quests for 3. Strength of a Raging Fire deals damage equal to your character count.",
+        "mulligan": "Keep Lilo - Snow Artist or Stitch - Protector of Frogs with a couple of 2-drops. Send back Lilo & Stitch - Fun-Loving Friends unless you already have a Lilo or Stitch and a smooth curve.",
+        "keyCards": [
+          "Lilo - Snow Artist",
+          "Pudge - Controls the Weather",
+          "Lilo & Stitch - Fun-Loving Friends",
+          "Dale - Ready for His Shot",
+          "Mickey Mouse - Expedition Leader",
+          "Strength of a Raging Fire"
+        ],
+        "tips": [
+          "Spicy rating 45%. Dreamborn Lilo & Stitch Aggro list: https://dreamborn.ink/decks/mTPWYKYa5ElQdwOGNO6P",
+          "Curve: 12 one-drops, 26 two-drops, 8 three-drops, 10 four-drops.",
+          "Turn 1: Lilo, Stitch or Mickey. Turn 2: Pudge for free next to Lilo, or Grandmother Willow, Mike Wazowski or Lilo - Bundled Up. Turn 3: Nani - Stage Manager, or Strength of a Raging Fire with a wide board. Turn 4: Dale, Mickey - Expedition Leader or Chief Powhatan. Turn 5+: shift Lilo & Stitch - Fun-Loving Friends for 3 and keep questing.",
+          "Get a Stitch into play early so Lilo - Snow Artist quests for 2."
+        ],
+        "matchups": [
+          {
+            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
+            "outlook": "unfavored",
+            "note": "23% WR across 61 Inkdecks Core matches for Amber/Steel Aggro (20% for Lilo & Stitch specifically in 5 matches) — Red/Purple's midrange bodies absorb the early rush, and Strength of a Raging Fire isn't enough once Hades - Looking for a Deal and Demona - Scourge of the Wyvern Clan land."
+          },
+          {
+            "vs": "Amber/Emerald Elinor Aggro",
+            "outlook": "even",
+            "note": "Both race; Dale and Strength of a Raging Fire decide the trades."
+          },
+          {
+            "vs": "Amber/Emerald Circle",
+            "outlook": "unfavored",
+            "note": "Songs removal and board wipes punish going wide."
+          }
+        ]
+      },
+      "cards": [
+        "4 Lilo - Snow Artist",
+        "4 Mickey Mouse - Best in Town",
+        "4 Stitch - Protector of Frogs",
+        "2 Angel - Siren Singer",
+        "2 David - Protective Snowboarder",
+        "2 Flash - Efficient Clerk",
+        "4 Grandmother Willow - Ancient Advisor",
+        "3 Lilo - Bundled Up",
+        "4 Mike Wazowski - Heroic Climber",
+        "2 Mr. Big - Distribution Magnate",
+        "4 Pudge - Controls the Weather",
+        "3 Toulouse - Rough and Tumble",
+        "4 Nani - Stage Manager",
+        "2 Chief Powhatan - Protective Leader",
+        "4 Dale - Ready for His Shot",
+        "4 Mickey Mouse - Expedition Leader",
+        "4 Lilo & Stitch - Fun-Loving Friends",
+        "4 Strength of a Raging Fire"
+      ]
+    },
+    {
       "name": "Emerald/Sapphire Mickey & Minnie",
       "inks": [
         "Emerald",
@@ -833,7 +833,7 @@
       "trend": "steady",
       "source": "https://inkdecks.com/lorcana-metagame/deck-malicious-mouse-and-scary-537456",
       "author": "Inkdecks list \"malicious mouse and scary\" (DLC Tampa Main Event lists)",
-      "summary": "4 top-cut slots and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 2.6% meta share, 41% win rate, Tier R. Rated 53% Spicy at DLC Tampa. A Mickey and Minnie midrange deck whose payoff is Mickey Mouse & Minnie Mouse - Adventuring Duo (5 lore), with songs, Milo Thatch and Prince Phillip - Vanquisher of Foes. Spicy rating: 53%.",
+      "summary": "4 top-cut slots (4 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 2.6% meta share, 41% win rate, Tier R. Rated 53% Spicy at DLC Tampa. A Mickey and Minnie midrange deck whose payoff is Mickey Mouse & Minnie Mouse - Adventuring Duo (5 lore), with songs, Milo Thatch and Prince Phillip - Vanquisher of Foes. Spicy rating: 53%.",
       "strategy": {
         "gamePlan": "Open with Minnie Mouse - Curious Adventurer and Minnie Mouse - Practical Traveler, who gains 1 lore when she quests if you played another character that turn. Mickey Mouse - Bob Cratchit stores cards under himself, and Mickey Mouse - Detective inks the top card of your deck.\n\nMax Goof - Karaoke Star turns a spare song into 2 cards and gets +3 lore once 5 or more songs are in your discard. Songs do the work: Strike a Good Match, Everything Else Is Obsolete for ink, Malicious, Mean, and Scary to damage every opposing character, and To Wither a Flower to finish damaged ones.\n\nMickey Mouse & Minnie Mouse - Adventuring Duo shifts for 0 onto a Mickey and a Minnie and quests for 5; if it would be banished it goes to your inkwell instead. Milo Thatch, Winifred - Exasperated Elephant, Max Goof - Chart Topper (replays songs from the discard) and Prince Phillip - Vanquisher of Foes close.",
         "mulligan": "Keep both 1-drop Minnies and a Mickey, plus Strike a Good Match. Send back Prince Phillip and Minnie Mouse - Urban Visionary.",
@@ -903,7 +903,7 @@
       "trend": "steady",
       "source": "https://inkdecks.com/lorcana-metagame/deck-sapphire-steel-537858",
       "author": "Inkdecks list \"sapphire steel\" (DLC Tampa Main Event lists)",
-      "summary": "3 top-cut slots and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 1.5% meta share, 44% win rate, Tier R. Rated 40% Spicy at DLC Tampa. A Darkwing Duck and Steel removal midrange deck with Merida - Formidable Archer and Three Arrows, Goliath, Tinker Bell - Giant Fairy and Darkwing Duck & Launchpad. Note: this list is registered at 62 cards. Spicy rating: 40%.",
+      "summary": "3 top-cut slots (4 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 1.5% meta share, 44% win rate, Tier R. Rated 40% Spicy at DLC Tampa. A Darkwing Duck and Steel removal midrange deck with Merida - Formidable Archer and Three Arrows, Goliath, Tinker Bell - Giant Fairy and Darkwing Duck & Launchpad. Note: this list is registered at 62 cards. Spicy rating: 40%.",
       "strategy": {
         "gamePlan": "Start with Darkwing Duck - Crime Fighter and Marie - Caught in the Act, then Darkwing Duck - Drake Mallard (Ward, 4 strength), Launchpad - Trusty Sidekick (draws and discards unless Darkwing is in play) and Toulouse - Rough and Tumble (stops opposing actions).\n\nRemoval is the core: The Terror That Flaps in the Night deals 2, or 3 with a Darkwing Duck in play, Three Arrows hits two characters, and Windstorm damages every opposing character and location. Merida - Formidable Archer returns Three Arrows from the discard and adds 2 damage whenever your actions damage an opposing character.\n\nLate threats: Tinker Bell - Giant Fairy damages each opposing character when played, Goliath - Clan Leader controls hand sizes, Darkwing Duck & Launchpad - St. Canard's Finest shifts for 5, has Ward and gains 2 lore when it banishes a character in a challenge, and Cinderella - Unintentional Icon and Minnie Mouse - Urban Visionary add card advantage.",
         "mulligan": "Keep 1-drops and 2-drops plus The Terror That Flaps in the Night. Send back Minnie Mouse - Urban Visionary and extra 7-drops.",
@@ -977,7 +977,7 @@
       "trend": "down",
       "source": "https://inkdecks.com/lorcana-metagame/deck-yerple-remember-537981",
       "author": "Inkdecks list \"yerple remember\" (DLC Tampa Main Event lists)",
-      "summary": "2 top-cut slots and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 2.1% meta share, 53% win rate, Tier 3, 1.08x conversion and 17 Top 8s. An Amber/Amethyst midrange deck built around Merida - Wisp Conjurer drawing cards, with Junior Woodchuck Guidebook, Remember Me and Demona - Scourge of the Wyvern Clan for the late game. No Spicy rating was captured for this list.",
+      "summary": "2 top-cut slots (2 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 2.1% meta share, 53% win rate, Tier 3, 1.08x conversion and 17 Top 8s. An Amber/Amethyst midrange deck built around Merida - Wisp Conjurer drawing cards, with Junior Woodchuck Guidebook, Remember Me and Demona - Scourge of the Wyvern Clan for the late game. No Spicy rating was captured for this list.",
       "strategy": {
         "gamePlan": "Open with Mickey Mouse - Best in Town (a 2-lore quester that gives both players an ink drop when exerted) and Rafiki - Mystical Fighter, then Pepita - Watchful Alebrije and Rex - Protective Dinosaur on turn 2. The engine is Merida - Wisp Conjurer: she may enter play exerted to draw a card, and BECKON draws whenever another of your characters enters play exerted. Remember Me plays characters from your discard exerted, which feeds BECKON.\n\nMerlin's Shop and Smithy - Magical Market draws a card and gains 1 lore once per turn when a character moves there, and Merlin - Profoundly Curious draws when he quests. Cheshire Cat - Inexplicable moves damage onto opposing characters, and The Horseman Strikes! draws and can banish an Evasive character.\n\nThe late game is Demona - Scourge of the Wyvern Clan (exerts all opposing characters), Hades - Looking for a Deal, Gaston - Superior Archer against 5-strength characters, and Raging Storm to reset the board.",
         "mulligan": "Keep Mickey Mouse - Best in Town or Rafiki - Mystical Fighter, a 2-drop (Pepita or Rex), and Merida - Wisp Conjurer or Junior Woodchuck Guidebook. Send back Raging Storm and extra 6-drops.",
@@ -1048,7 +1048,7 @@
       "trend": "steady",
       "source": "https://inkdecks.com/lorcana-metagame/deck-a-t-songs-lives-537670",
       "author": "Inkdecks list \"a t songs lives\" (DLC Tampa Main Event lists)",
-      "summary": "1 top-cut slot and 0 wins across the last 30 Core events (Dec 5–20); 2nd at Desert Valley Showdown CCQ. Inkdecks Core: 0.9% meta share, 43% win rate, Tier R. Rated 67% Spicy at DLC Tampa. A Steelsong deck: singers like Angel - Siren Singer, Gazelle - Pop Diva and Ursula - Vanessa sing 18 songs, with Aurora - Delightful Musician and Ariel - Ethereal Voice rewarding songs. Spicy rating: 67%.",
+      "summary": "1 top-cut slot (2 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20); 2nd at Desert Valley Showdown CCQ. Inkdecks Core: 0.9% meta share, 43% win rate, Tier R. Rated 67% Spicy at DLC Tampa. A Steelsong deck: singers like Angel - Siren Singer, Gazelle - Pop Diva and Ursula - Vanessa sing 18 songs, with Aurora - Delightful Musician and Ariel - Ethereal Voice rewarding songs. Spicy rating: 67%.",
       "strategy": {
         "gamePlan": "Set up singers. Stitch - Protector of Frogs comes down on turn 1, then Angel - Siren Singer (Singer 3), Gazelle - Pop Diva and Ursula - Vanessa (both Singer 4) on turn 2.\n\nSongs drive the deck: Akood et Emuti discounts the next character by 2 and draws, Strength of a Raging Fire scales with your board, He Hurled His Thunderbolt deals 4, Keep the Ancient Ways stops opposing actions and items, This Growing Pressure locks down a character, and World's Greatest Criminal Mind banishes a 5-strength character. Aurora - Delightful Musician returns a song costing 3 or less played that turn and gains 1 lore if you played a song; Ariel - Ethereal Voice draws when you play a song if she has a card under her; Meilin Lee - Losing Control finds songs.\n\nLilo & Stitch - Fun-Loving Friends shifts onto Stitch for 3 and quests for 3, and Stitch - Carefree Snowboarder draws when he quests with a wide board.",
         "mulligan": "Keep Stitch - Protector of Frogs, a 2-cost singer and Akood et Emuti. Send back extra 5-drops.",
@@ -1118,7 +1118,7 @@
       "trend": "up",
       "source": "https://inkdecks.com/lorcana-metagame/deck-mel-538006",
       "author": "Inkdecks list \"mel\" (DLC Tampa Main Event lists)",
-      "summary": "1 top-cut slot and 0 wins across the last 30 Core events (Dec 5–20); Top 4 at 83% Spicy. Spicy standout: 84% Spicy at DLC Tampa. Inkdecks Core: 1.1% meta share, 42% win rate, Tier 3. An all-character Amber/Amethyst swarm with 23 one-drops and 19 two-drops, built around the Pocahontas cards and cost reduction. Spicy rating: 84%.",
+      "summary": "1 top-cut slot (1 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20); Top 4 at 83% Spicy. Spicy standout: 84% Spicy at DLC Tampa. Inkdecks Core: 1.1% meta share, 42% win rate, Tier 3. An all-character Amber/Amethyst swarm with 23 one-drops and 19 two-drops, built around the Pocahontas cards and cost reduction. Spicy rating: 84%.",
       "strategy": {
         "gamePlan": "Flood the board. Twenty-three 1-cost characters include Aurora - Holding Court (makes the next Princess or Queen cheaper after she quests), Rapunzel - Outgoing Artist (draws when she quests if you reveal a matching name), and sturdy bodies like Thomas - Wide-Eyed Recruit and Tinker Bell - Curious Fairy.\n\nPocahontas - Guiding the Tribe plays a 1-cost character for free, and Grandmother Willow - Ancient Advisor makes the next character 1 cheaper once per turn. Pocahontas - Following the Wind gains lore equal to another exerted character's lore when she quests, so pair her with 2-lore characters like Mickey Mouse - Best in Town and Dale - Ready for His Shot. Dale makes your characters deal damage with their willpower in challenges.\n\nNani - Stage Manager finds cheap characters, and Pocahontas - Peacekeeper shifts onto a Pocahontas for 3 and, if shifted and none of your characters challenged, stops all challenges until your next turn, letting the swarm quest freely.",
         "mulligan": "Keep two or three 1-drops plus Pocahontas - Guiding the Tribe or Grandmother Willow. Send back Pocahontas - Peacekeeper if you have no early Pocahontas.",
@@ -1188,7 +1188,7 @@
       "trend": "steady",
       "source": "https://inkdecks.com/lorcana-metagame/deck-first-day-out-537207",
       "author": "Inkdecks list \"first day out\" (DLC Tampa Main Event lists)",
-      "summary": "1 top-cut slot and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 3.5% meta share, 42% win rate, Tier R. Rated 71% Spicy at DLC Tampa. A Princess ramp deck: Aurora - Holding Court, Hamm - Piggy Bank and Belle - Snowfield Strategist accelerate into 7- and 8-cost threats like Cinderella - Unintentional Icon, Hades - Infernal Schemer, Stitch - Carefree Surfer and Minnie Mouse - Urban Visionary. Spicy rating: 71%.",
+      "summary": "1 top-cut slot (1 weighted, DLC ×3, CCQ ×2) and 0 wins across the last 30 Core events (Dec 5–20). Inkdecks Core: 3.5% meta share, 42% win rate, Tier R. Rated 71% Spicy at DLC Tampa. A Princess ramp deck: Aurora - Holding Court, Hamm - Piggy Bank and Belle - Snowfield Strategist accelerate into 7- and 8-cost threats like Cinderella - Unintentional Icon, Hades - Infernal Schemer, Stitch - Carefree Surfer and Minnie Mouse - Urban Visionary. Spicy rating: 71%.",
       "strategy": {
         "gamePlan": "Ramp and filter early. Besties, Assemble! and Develop Your Brain find cards, Aurora - Holding Court discounts the next Princess or Queen after questing, and Hamm - Piggy Bank can exert to make the next character 1 cheaper.\n\nBelle - Snowfield Strategist puts your banished characters into your inkwell, and Cinderella - Dream Come True inks a card and draws at end of turn if you played a Princess. Cinderella - Unintentional Icon shifts onto Cinderella for 5 and puts a card into your inkwell each turn.\n\nThe top end is heavy: Hades - Infernal Schemer puts an opposing character into their inkwell, Stitch - Carefree Surfer draws 2, Scuttle - Birdbrained and Minnie Mouse - Urban Visionary have Ward, and Lionheart - Incumbent Mayor is a Bodyguard. Spooky Sight inks all characters costing 3 or less, and Raging Storm clears the board.",
         "mulligan": "Keep Besties, Assemble!, Develop Your Brain, Aurora or Mickey, and a ramp piece like Hamm. Send back Minnie Mouse - Urban Visionary, Raging Storm and extra 7-drops.",
@@ -1253,7 +1253,7 @@
       "trend": "up",
       "source": "https://inkdecks.com/lorcana-metagame/deck-purple-steel-537102",
       "author": "RHS_Moxjeremy, Top 32 DLC Tampa Main Event",
-      "summary": "0 top-cut slots in the last 30 Core events (Dec 5–20). Inkdecks Core: 1.8% meta share, 49% win rate, Tier 3. RHS_Moxjeremy made Top 32 at DLC Tampa (49% Spicy), and a Shere Khan Amethyst/Steel list is Dreamborn Trending #10. A challenge-focused midrange deck: Challenger characters and Shere Khan - Khan Industries CEO win fights, backed by Strength of a Raging Fire, Demona and Goliath. Spicy rating: 49%.",
+      "summary": "0 top-cut slots (0 weighted, DLC ×3, CCQ ×2) in the last 30 Core events (Dec 5–20). Inkdecks Core: 1.8% meta share, 49% win rate, Tier 3. RHS_Moxjeremy made Top 32 at DLC Tampa (49% Spicy), and a Shere Khan Amethyst/Steel list is Dreamborn Trending #10. A challenge-focused midrange deck: Challenger characters and Shere Khan - Khan Industries CEO win fights, backed by Strength of a Raging Fire, Demona and Goliath. Spicy rating: 49%.",
       "strategy": {
         "gamePlan": "Start with Luisa Madrigal - Pushing Through and Marie - Caught in the Act, then Flash - Efficient Clerk (turns off Rush), Judy Hopps - Snowball Patrol and Pepita - Watchful Alebrije. Challenger +2 on Luisa and Pepita makes early trades favorable.\n\nShere Khan - Khan Industries CEO lets a chosen character challenge ready characters and gives an ink drop when another of your characters banishes one in a challenge. Luisa Madrigal - Confident Climber shifts onto Luisa for 3 and can move damage off your characters onto herself, then onto an opposing character. Cheshire Cat - Inexplicable also moves damage, and Angel - Experiment 624 discards a card to deal 2 damage.\n\nLate, Demona - Scourge of the Wyvern Clan exerts every opposing character and Goliath - Clan Leader trims both hands to 2. Strength of a Raging Fire scales with your character count, and Merlin's Shop and Smithy rewards moving characters there with a card and a lore.",
         "mulligan": "Keep 1-drops (Luisa Madrigal - Pushing Through, Marie - Caught in the Act) and 2-drops (Pepita, Flash). Keep Shere Khan if the early curve is there; send back extra Goliath or Demona.",
@@ -1323,7 +1323,7 @@
       "trend": "up",
       "source": "https://inkdecks.com/lorcana-metagame/deck-miracle-olaf-537084",
       "author": "Mana Kale, Top 128 DLC Tampa Main Event (8-2-2)",
-      "summary": "0 top-cut slots in the last 30 Core events (Dec 5–20). Inkdecks Core: 1.6% meta share, 53% win rate, Tier 3, 1.11x conversion. Mana Kale went 8-2-2 for Top 128 at DLC Tampa (62% Spicy). Only 21 characters: 31 actions and 8 items fill the discard so Olaf - Snowman of Action comes down cheap and drains 2 lore. Spicy rating: 62%.",
+      "summary": "0 top-cut slots (0 weighted, DLC ×3, CCQ ×2) in the last 30 Core events (Dec 5–20). Inkdecks Core: 1.6% meta share, 53% win rate, Tier 3, 1.11x conversion. Mana Kale went 8-2-2 for Top 128 at DLC Tampa (62% Spicy). Only 21 characters: 31 actions and 8 items fill the discard so Olaf - Snowman of Action comes down cheap and drains 2 lore. Spicy rating: 62%.",
       "strategy": {
         "gamePlan": "Fill the discard early. Rivera Family Photo mills 2 cards, Dangerous Plan draws 2 and discards one at random, and Though I Have to Say Goodbye mills 3 while pumping a character by the number of songs in your discard. The Torn Corner draws once you have 10 or more cards in your discard, and Rivera Family Photo can gain 1 lore at that point.\n\nCheap removal keeps the board in check: Firefly Swarm, Red Alert, The Horseman Strikes! against Evasive characters, plus Reckless bodies like Liquidator - Iced Over and Jebidiah Farnsworth - Cookie that must challenge. Hercules - Young Rescuer can discard your hand to return a card from the discard.\n\nThe payoff is Olaf - Snowman of Action: he costs 1 less for each action in your discard and makes each opponent lose 2 lore. Remember Me replays characters from the discard, Or Rewrite History! returns one to hand, and Raging Storm wipes the board.",
         "mulligan": "Keep Rivera Family Photo, Dangerous Plan or Inner Strength, and an early character like Liquidator or Mickey Mouse - Best in Town. Send back Olaf, Raging Storm and Copper - On the Scent.",
@@ -1394,7 +1394,7 @@
       "trend": "up",
       "source": "https://inkdecks.com/lorcana-metagame/deck-reach-for-the-sky-537439",
       "author": "Getyourgameon!, Top 64 DLC Tampa Main Event",
-      "summary": "0 top-cut slots in the last 30 Core events (Dec 5–20); kept as the spicy pick. Standout spicy pick: 92% Spicy at DLC Tampa, where Getyourgameon! made Top 64. Dreamborn #1 Popular and #4 Trending (Merida Karnage combo). A songs-and-ping combo deck built on Merida - Formidable Archer, Paradise Falls - Exotic Destination and Touch the Sky. Spicy rating: 92%.",
+      "summary": "0 top-cut slots (0 weighted, DLC ×3, CCQ ×2) in the last 30 Core events (Dec 5–20); kept as the spicy pick. Standout spicy pick: 92% Spicy at DLC Tampa, where Getyourgameon! made Top 64. Dreamborn #1 Popular and #4 Trending (Merida Karnage combo). A songs-and-ping combo deck built on Merida - Formidable Archer, Paradise Falls - Exotic Destination and Touch the Sky. Spicy rating: 92%.",
       "strategy": {
         "gamePlan": "Develop cheap characters and card flow: White Rabbit - Late Again (Evasive), Tod - Clever Fox (draw 2, discard 1), Max Goof - Karaoke Star (turns a song into 2 cards, +3 lore with 5+ songs in discard) and Strike a Good Match.\n\nParadise Falls - Exotic Destination gets +3 lore while you have a character there, and Touch the Sky moves a character there for free and draws cards equal to the location's lore. That makes Paradise Falls a card engine as well as a lore source.\n\nThe combo piece is Merida - Formidable Archer: she returns Three Arrows from the discard and adds 2 damage whenever your actions damage an opposing character. Pair her with Fire the Cannons!, Three Arrows, Windstorm, Malicious, Mean, and Scary and To Wither a Flower to clear boards. Max Goof - Chart Topper replays songs from the discard, and Buzz Lightyear - Providing Cover can replay or cast cheap actions.",
         "mulligan": "Keep 2-drops (White Rabbit, Tod, Buzz), a card-flow song like Strike a Good Match, and Paradise Falls. Send back Max Goof - Chart Topper and extra Merida.",
