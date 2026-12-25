@@ -538,6 +538,11 @@ th[aria-sort] .sort { color: var(--glow-light); }
 .chg.up { color: #8ee6a8; }
 .chg.down { color: var(--danger); }
 .pill-stat { color: var(--text); }
+.pill-stat.loose { color: var(--muted); box-shadow: none; outline: 1px dashed rgba(169, 182, 204, .55); outline-offset: -1px; }
+.pill-set { color: var(--glow-light); }
+.approx { margin-left: 6px; color: var(--muted); font-weight: 700; cursor: help; }
+.stat-loose { margin: 0 2px 8px !important; padding: 8px 12px; border-radius: 10px; border: 1px dashed var(--line); color: var(--muted); font-size: 13px; line-height: 1.45 !important; }
+.stat-tile.loose { border-style: dashed; }
 
 .stat-block { margin: 10px 0 4px; }
 .stat-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
