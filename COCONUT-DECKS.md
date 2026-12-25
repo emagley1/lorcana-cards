@@ -38,7 +38,7 @@ too many inks) and card names it can't find are warnings, and the deck page show
   "sources": [                            // optional: shown as links under the decks
     { "name": "Dreamborn", "url": "https://dreamborn.ink/decks" }
   ],
-  "leaders": [                            // optional: the "Coconut cards" table, most popular first
+  "leaders": [                            // optional: Coconut card info kept for deck pages; no longer shown as a table
     {
       "name": "Nick Wilde - Wily Fox",    // the Lorcana card the Coconut card is tied to
       "ink": "Emerald",
@@ -47,6 +47,14 @@ too many inks) and card names it can't find are warnings, and the deck page show
       "playRate": 9.5,                    // percent of Coconut decks or games
       "winRate": 27.1,                    // percent of games won (about 25% is average in 4-player games)
       "games": 3400
+    }
+  ],
+  "inkCombos": [                          // optional: the "Ink combos" grid, sorted by play rate on the page
+    {
+      "inks": ["Amethyst", "Emerald", "Steel"],  // 3 inks (2-ink combos too, if duels.ink lists them)
+      "playRate": 9.87,                   // percent of Coconut seats that used this combo
+      "winRate": 27.15,                   // percent of games won (about 27.5% is average in 3–4 player games)
+      "games": 652                        // seats that used this combo
     }
   ],
   "decks": [
@@ -83,6 +91,8 @@ too many inks) and card names it can't find are warnings, and the deck page show
   ]
 }
 ```
+
+The Coconut tab no longer shows the "How Coconut works" rules box or the "Coconut cards" leaders table. In their place it shows a collapsible **Ink combos** grid built like the Meta tab's Ink pairs, from `inkCombos` (all-time duels.ink Coconut stats, `https://duels.ink/api/stats/coconut?window=all`, summed across leaders). The win-rate bar and colors are centered on the ~27.5% average seat win rate, not 50%. `leaders` stays in the file for deck pages but is not displayed as a table.
 
 Only `name` and `cards` are required; leave out anything you don't have. Panels appear only when the file has their data.
 Card names follow the same rules as Meta decks: character name, space-hyphen-space, subtitle; actions, songs and items

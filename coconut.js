@@ -6,9 +6,11 @@
 // this file loads the data and draws the list. Addresses: #coconut is the list, #coconut/<name> one deck.
 
 const COCONUT_URL = 'data/coconut-decks.json';
-const COCONUT_RULES_URL = 'https://disneylorcana.com/en/news/2026/08/format-coconut/';
 
-const coco = { updated: '', notes: '', sources: [], leaders: [], decks: [], loaded: false };
+const coco = { updated: '', notes: '', sources: [], leaders: [], inkCombos: [], decks: [], loaded: false };
+
+// Average seat win rate in 3–4 player Coconut games (one winner per game, so about 27.5%).
+const COCONUT_AVG_WIN = 27.5;
 
 // The leader can be written as a plain name or as { name, ink, ability, extraCopies }.
 function cleanCoconut(c) {
@@ -45,26 +47,14 @@ async function loadCoconutDecks() {
         .map((s) => (s && typeof s === 'object' ? { name: str(s.name) || safeHost(str(s.url)), url: str(s.url) } : { name: str(s), url: '' }))
         .filter((s) => s.name);
       coco.leaders = (Array.isArray(data.leaders) ? data.leaders : []).map(cleanLeader).filter(Boolean);
+      coco.inkCombos = (Array.isArray(data.inkCombos) ? data.inkCombos : [])
+        .map((c) => (c && Array.isArray(c.inks) && c.inks.length ? { inks: strList(c.inks), playRate: num(c.playRate), winRate: num(c.winRate), games: num(c.games) } : null))
+        .filter(Boolean);
     }
   } catch (err) {
     console.error('Could not read', COCONUT_URL, err);
   }
   coco.loaded = true;
-}
-
-// A short, always-visible reminder of how the format differs from Core.
-function coconutRulesEl() {
-  const rules = [
-    'A multiplayer format for 3 or 4 players. The first player to 25 lore wins.',
-    'Each deck is led by a [Coconut] card, picked in the Lorcana companion app. It isn’t shuffled into the deck.',
-    'Up to 3 inks, and one of them must match the Coconut card’s ink.',
-    'At least 60 cards. Only 1 copy of each card, except up to 4 copies of the Lorcana card tied to your Coconut.',
-  ];
-  return el('details', { className: 'meta-panel coconut-rules', open: !coco.decks.length },
-    el('summary', {}, el('h3', { textContent: 'How Coconut works' })),
-    el('ul', {}, ...rules.map((r) => el('li', { textContent: r }))),
-    el('p', { className: 'sub' }, 'Beta rules from Ravensburger, which may change. ',
-      el('a', { href: COCONUT_RULES_URL, target: '_blank', rel: 'noopener', textContent: 'Read the announcement' })));
 }
 
 // The Coconut card's own picture, from the "Format Coconut" promo set in cards.json, or null.
@@ -113,29 +103,45 @@ function coconutCheck(d) {
   return { total, problems: out };
 }
 
-function coconutLeadersEl() {
-  if (!coco.leaders.length) return null;
-  const has = (f) => coco.leaders.some((l) => l[f] !== null);
-  const cols = [['decks', 'Decks', count], ['playRate', 'Play rate', pct], ['winRate', 'Win rate', pct], ['games', 'Games', count]].filter(([f]) => has(f));
-  const deckFor = (l) => coco.decks.find((d) => d.coconut && deckKey(d.coconut.name) === deckKey(l.name));
-  const rows = coco.leaders.map((l) => {
-    const found = deckFor(l);
-    const card = coconutCard(l);
-    const name = el('span', { className: 'pair' },
-      card ? el('img', { className: 'coconut-thumb', alt: '', loading: 'lazy', src: cardUrl(card.thumb) }) : '',
-      l.ink ? inkDots([l.ink]) : '', el('span', { textContent: l.name }));
-    const nameCell = found ? el('a', { href: deckLink(found, false) }, name) : name;
-    const tr = el('tr', {}, el('td', { className: 'name' }, nameCell),
-      ...cols.map(([f, , fmt]) => el('td', { className: l[f] === null ? 'num na' : 'num', textContent: l[f] === null ? '–' : fmt(l[f]) })));
-    if (l.ability) tr.title = l.ability;
-    return tr;
+// Win-rate bar centered on the average seat win rate instead of 50% (±15 points fills it).
+function coconutWinBar(v, label) {
+  const bar = el('span', { className: 'winbar' }, el('i'));
+  const d = Math.max(-15, Math.min(15, v - COCONUT_AVG_WIN));
+  const w = (Math.abs(d) / 15) * 50;
+  bar.firstChild.style.width = `${Math.max(1, w)}%`;
+  bar.firstChild.style.left = d >= 0 ? '50%' : `${50 - w}%`;
+  bar.classList.add(d >= 0 ? 'above' : 'below');
+  bar.title = label;
+  return bar;
+}
+
+// "Ink combos": duels.ink win and play rates per ink combination, laid out like the Meta tab's Ink pairs grid.
+function coconutCombosEl() {
+  const combos = [...coco.inkCombos].sort((a, b) => (b.playRate ?? -1) - (a.playRate ?? -1) || (b.games ?? 0) - (a.games ?? 0));
+  if (!combos.length) return null;
+  const maxPlay = Math.max(...combos.map((c) => c.playRate ?? 0));
+  const top = combos.find((c) => c.playRate !== null) || null;
+  const rows = combos.map((c) => {
+    const name = c.inks.join(' / ');
+    const games = el('span', { className: 'pair-games', textContent: c.games !== null ? `${shortGames(c.games)} games` : '' });
+    if (c.games !== null) { games.title = `${count(c.games)} games`; games.dataset.short = shortGames(c.games); }
+    return el('li', { className: `pair-row${c === top ? ' top' : ''}` },
+      el('span', { className: 'pair-name' }, inkDots(c.inks), el('span', { textContent: name }),
+        c === top ? el('span', { className: 'pair-top', textContent: 'Most played' }) : ''),
+      el('span', { className: 'pair-play', title: c.playRate !== null ? `${name}: ${c.playRate}% of seats` : '' },
+        c.playRate !== null ? shareBar(c.playRate, maxPlay, `${name}: ${c.playRate}% of seats`) : '',
+        el('b', { textContent: c.playRate !== null ? pct(c.playRate) : '–' })),
+      el('span', { className: 'pair-win' },
+        c.winRate !== null ? coconutWinBar(c.winRate, `${name}: wins ${c.winRate}% of games (average ${COCONUT_AVG_WIN}%)`) : '',
+        el('b', { className: c.winRate === null ? '' : c.winRate >= COCONUT_AVG_WIN ? 'above' : 'below', textContent: c.winRate !== null ? pct(c.winRate) : '–' })),
+      games);
   });
-  return el('div', { className: 'meta-panel coconut-leaders' },
-    el('h3', { textContent: 'Coconut cards' }),
-    el('div', { className: 'table-wrap' }, el('table', {},
-      el('thead', {}, el('tr', {}, el('th', { textContent: 'Coconut' }), ...cols.map(([, label]) => el('th', { className: 'num', textContent: label })))),
-      el('tbody', {}, ...rows))),
-    has('winRate') ? el('p', { className: 'sub table-note', textContent: 'In a 4-player game an average deck wins about 25% of the time.' }) : '');
+  const head = el('li', { className: 'pair-row pair-head', 'aria-hidden': 'true' },
+    el('span', { textContent: 'Inks' }), el('span', { className: 'pair-games', textContent: 'Games' }),
+    el('span', { className: 'pair-play', textContent: 'Play' }), el('span', { className: 'pair-win', textContent: 'Win' }));
+  const panel = statsPanel('ink-pairs', 'Ink combos', 'by play rate', el('ol', { className: 'pair-list' }, head, ...rows));
+  panel.classList.add('coconut-combos');
+  return panel;
 }
 
 function renderCoconutList() {
@@ -147,9 +153,11 @@ function renderCoconutList() {
   const parts = [];
   if (coco.updated) parts.push(updatedStamp(coco.updated));
   if (coco.notes) parts.push(el('p', { className: 'meta-intro', textContent: coco.notes }));
-  parts.push(coconutRulesEl());
-  const leaders = coconutLeadersEl();
-  if (leaders) parts.push(leaders);
+  const combos = coconutCombosEl();
+  if (combos) {
+    parts.push(el('p', { className: 'meta-source', textContent: 'duels.ink · Coconut · win rates vs ~27.5% average in 3–4 player games' }));
+    parts.push(el('div', { className: 'meta-panels' }, combos));
+  }
   if (coco.decks.length) {
     parts.push(el('h3', { textContent: 'Decks' }));
     parts.push(el('div', { className: 'top-deck-grid' }, ...coco.decks.map((d) => metaTile(d, false))));
