@@ -191,9 +191,10 @@ current set became legal.
 
 ### Suggestions for the page
 
-- Show a small set badge, like "Set 14", on each deck card from `set`.
-- Show duels.ink games and win rate on each deck card from `duelsInk.games` and `duelsInk.winRate`,
-  and mark `"close"` or `"pair"` matches so nobody reads pair-level numbers as the deck's own.
+- Done: a "Set 14" badge on each deck from `set`.
+- Done: decks whose `duelsInk.match` is `"close"` or `"pair"` show their win/play-rate pills and stat tiles with a
+  dashed outline and "≈", a line on the deck page saying whose numbers they are (plus `duelsInk.note`), and "≈"
+  next to the name in Deck standings. The numbers themselves still come from `stats`.
 - Add a separate duels.ink meta section from the top-level `duelsInk`: the overview numbers, the color-pair
   table, the archetype table with weekly shares, the weekly risers and fallers, and best/worst into Red/Purple.
 - Optionally show the `window` dates and rule near the "Updated" line.

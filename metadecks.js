@@ -76,7 +76,12 @@ function cleanDeck(d) {
     source: str(d.source),
     author: str(d.author),
     summary: str(d.summary),
+    set: str(d.set),
     stats: cleanStats(d.stats),
+    // How well the online stats fit this exact deck: "exact", "close" (a similar archetype) or "pair" (all decks of these inks).
+    statsMatch: d.duelsInk && typeof d.duelsInk === 'object'
+      ? { match: str(d.duelsInk.match).toLowerCase(), archetype: str(d.duelsInk.archetype), note: str(d.duelsInk.note) }
+      : null,
     strategy: {
       gamePlan: str(s.gamePlan),
       mulligan: str(s.mulligan),
@@ -155,15 +160,38 @@ const pct = (v) => `${Number.isInteger(v) ? v : v.toFixed(1)}%`;
 const signed = (v) => `${v > 0 ? '+' : v < 0 ? '−' : '±'}${Math.abs(Math.round(v * 10) / 10)}`;
 const count = (v) => Math.round(v).toLocaleString();
 
+// Stats that belong to a similar deck or the whole ink pair, not this exact list.
+function looseMatch(d) {
+  const m = d.statsMatch;
+  return m && (m.match === 'close' || m.match === 'pair') ? m : null;
+}
+
+function looseText(d) {
+  const m = looseMatch(d);
+  if (!m) return '';
+  const what = m.match === 'pair'
+    ? `all ${m.archetype || d.inks.join('/')} decks`
+    : `the closest archetype, ${m.archetype || 'a similar deck'}`;
+  return `Online stats are for ${what}, not this exact list.${m.note ? ' ' + m.note : ''}`;
+}
+
 function badges(d) {
   const out = [];
   if (d.tier) out.push(el('span', { className: 'badge-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
+  if (d.set) out.push(el('span', { className: 'pill pill-set', textContent: /^\d+$/.test(d.set) ? `Set ${d.set}` : d.set }));
   if (d.archetype) out.push(el('span', { className: 'pill', textContent: d.archetype }));
   if (d.format) out.push(el('span', { className: 'pill', textContent: d.format }));
   if (d.metaShare) out.push(el('span', { className: 'pill', textContent: `${d.metaShare.replace(/%$/, '')}% of meta` }));
   const st = d.stats;
-  if (st && st.winRate !== null) out.push(el('span', { className: 'pill pill-stat', textContent: `${pct(st.winRate)} win rate` }));
-  if (st && st.playRate !== null) out.push(el('span', { className: 'pill pill-stat', textContent: `${pct(st.playRate)} play rate` }));
+  const loose = looseMatch(d);
+  const approx = loose ? '≈ ' : '';
+  const statPill = (text) => {
+    const pill = el('span', { className: `pill pill-stat${loose ? ' loose' : ''}`, textContent: approx + text });
+    if (loose) pill.title = looseText(d);
+    return pill;
+  };
+  if (st && st.winRate !== null) out.push(statPill(`${pct(st.winRate)} win rate`));
+  if (st && st.playRate !== null) out.push(statPill(`${pct(st.playRate)} play rate`));
   const arrow = { up: '▲ Rising', down: '▼ Falling', steady: '● Steady' }[d.trend];
   if (arrow) out.push(el('span', { className: `pill trend-${d.trend}`, textContent: arrow }));
   const rp = redPurpleFavored(d);
@@ -297,7 +325,8 @@ function standingsEl() {
     const st = d.stats || {};
     const cells = {
       rank: el('td', { className: 'rank', textContent: rank }),
-      name: el('td', { className: 'name' }, el('a', { href: deckLink(d, false) }, inkDots(d.inks), el('span', { textContent: d.name }))),
+      name: el('td', { className: 'name' }, el('a', { href: deckLink(d, false) }, inkDots(d.inks), el('span', { textContent: d.name })),
+        looseMatch(d) && (has.play || has.win) ? el('span', { className: 'approx', textContent: '≈', title: looseText(d) }) : ''),
       tier: el('td', { className: 'num col-tier', textContent: d.tier || '–' }),
       share: statCell(num(d.metaShare), 'share', maxShare, `${d.name}: ${d.metaShare}% of the tournament meta`),
       play: (() => {
@@ -318,6 +347,7 @@ function standingsEl() {
   const notes = [];
   if (has.share) notes.push('Meta share is the deck\'s part of recent tournament fields.');
   if (has.play || has.win) notes.push(`Play and win rates come from ${meta.overview?.source || 'online games'}; the bar marks 50%, and ▲▼ show the change in points since the last update.`);
+  if ((has.play || has.win) && rows.some((r) => looseMatch(r.d))) notes.push('≈ means the online numbers are for a similar deck or the whole ink pair, not that exact list.');
   return el('section', { className: 'meta-panel standings' },
     el('h3', { textContent: 'Deck standings' }),
     el('div', { className: 'table-wrap' }, el('table', {}, el('thead', {}, headRow), el('tbody', {}, ...body))),
@@ -387,7 +417,8 @@ function statTile(label, value, extra) {
     extra || '');
 }
 
-function statTilesEl(st) {
+function statTilesEl(d) {
+  const st = d.stats;
   if (!st) return null;
   const tiles = [];
   if (st.winRate !== null) tiles.push(statTile('Win rate', pct(st.winRate), changeEl(st.winRateChange, ' pts')));
@@ -397,7 +428,10 @@ function statTilesEl(st) {
   if (st.games !== null) tiles.push(statTile('Games', count(st.games)));
   if (!tiles.length) return null;
   const src = st.source || meta.overview?.source;
+  const loose = looseMatch(d);
+  if (loose) tiles.forEach((t) => t.classList.add('loose'));
   return el('div', { className: 'stat-block' },
+    loose ? el('p', { className: 'stat-loose', textContent: `≈ ${looseText(d)}` }) : '',
     el('div', { className: 'stat-tiles' }, ...tiles),
     src ? el('p', { className: 'sub stat-source', textContent: `From ${src}${meta.overview?.period ? ', ' + meta.overview.period : ''}.` }) : '');
 }
@@ -405,7 +439,7 @@ function statTilesEl(st) {
 function strategyEl(d) {
   const s = d.strategy;
   const out = [];
-  const tiles = statTilesEl(d.stats);
+  const tiles = statTilesEl(d);
   if (tiles) out.push(tiles);
   if (d.summary) out.push(el('p', { className: 'meta-summary', textContent: d.summary }));
   if (s.gamePlan) out.push(section('Game plan', ...paragraphs(s.gamePlan)));
