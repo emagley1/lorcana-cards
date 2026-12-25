@@ -5,64 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="icon.png">
   <title>Lorcana Card Finder</title>
-  <meta name="theme-color" content="#0e1a1c">
+  <meta name="theme-color" content="#03060c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
-  <!-- Asset version 20261224b: bump the ?v= value on every local CSS and JS include below whenever any CSS or JS file changes, so browsers never mix new files with cached old ones. -->
-  <link rel="stylesheet" href="style.css?v=20261224b">
+  <!-- Asset version 20261225a: bump the ?v= value on every local CSS and JS include below whenever any CSS or JS file changes, so browsers never mix new files with cached old ones. -->
+  <link rel="stylesheet" href="style.css?v=20261225a">
 </head>
 <body>
   <div class="underworld" aria-hidden="true">
     <div class="smoke"></div>
     <div class="smoke smoke-2"></div>
-    <svg class="crystals" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
+    <svg width="0" height="0" style="position:absolute">
       <defs>
-        <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#162625"/><stop offset="1" stop-color="#071012"/>
-        </linearGradient>
-        <linearGradient id="glimmer" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#e6fbff" stop-opacity=".9"/><stop offset=".35" stop-color="#5fd3e0" stop-opacity=".55"/><stop offset="1" stop-color="#c24f9a" stop-opacity=".5"/>
-        </linearGradient>
-        <linearGradient id="glimmerViolet" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#e2d9ff" stop-opacity=".85"/><stop offset=".4" stop-color="#8f7bff" stop-opacity=".5"/><stop offset="1" stop-color="#2a1d6b" stop-opacity=".15"/>
-        </linearGradient>
-        <linearGradient id="glimmerGreen" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#d9fff0" stop-opacity=".85"/><stop offset=".4" stop-color="#49e0a6" stop-opacity=".45"/><stop offset="1" stop-color="#0f4a3a" stop-opacity=".15"/>
-        </linearGradient>
-        <radialGradient id="halo"><stop offset="0" stop-color="#5fd3e0" stop-opacity=".5"/><stop offset="1" stop-color="#5fd3e0" stop-opacity="0"/></radialGradient>
-        <radialGradient id="haloGreen"><stop offset="0" stop-color="#49e0a6" stop-opacity=".4"/><stop offset="1" stop-color="#49e0a6" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gemRimA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8f3ff"/><stop offset=".5" stop-color="#3aa6ff"/><stop offset="1" stop-color="#1b3f8a"/></linearGradient>
+        <linearGradient id="gemRimB" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ff7cf"/><stop offset=".55" stop-color="#2fbf8a"/><stop offset="1" stop-color="#0d4a5a"/></linearGradient>
+        <radialGradient id="gemCore" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffd2f6"/><stop offset=".35" stop-color="#e06ad8"/><stop offset=".75" stop-color="#7a3cc0"/><stop offset="1" stop-color="#2a1d6b"/></radialGradient>
+        <symbol id="gem" viewBox="0 0 100 110">
+          <path d="M50 2 94 26 76 36 50 22z" fill="url(#gemRimA)"/>
+          <path d="M94 26 94 80 76 72 76 36z" fill="url(#gemRimB)"/>
+          <path d="M94 80 50 108 50 88 76 72z" fill="#1b3f8a"/>
+          <path d="M50 108 6 80 24 72 50 88z" fill="url(#gemRimB)" opacity=".85"/>
+          <path d="M6 80 6 26 24 36 24 72z" fill="url(#gemRimA)"/>
+          <path d="M6 26 50 2 50 22 24 36z" fill="#d4f6ff"/>
+          <path d="M50 22 76 36 76 72 50 88 24 72 24 36z" fill="url(#gemCore)"/>
+          <path d="M30 40 44 32 40 52z" fill="#fff" opacity=".45"/>
+          <path d="M50 2 94 26 94 80 50 108 6 80 6 26z" fill="none" stroke="#e6fbff" stroke-opacity=".6" stroke-width="1.5"/>
+        </symbol>
       </defs>
-      <ellipse class="glow" cx="150" cy="230" rx="220" ry="120" fill="url(#halo)"/>
-      <ellipse class="glow glow-2" cx="1290" cy="220" rx="230" ry="130" fill="url(#haloGreen)"/>
-      <ellipse class="glow glow-2" cx="720" cy="290" rx="320" ry="90" fill="url(#halo)"/>
-      <!-- Left glimmer cluster -->
-      <g stroke="#dff8f8" stroke-opacity=".35" stroke-width="1">
-        <path d="M90 300 L110 120 L132 92 L150 125 L160 300z" fill="url(#glimmer)"/>
-        <path d="M150 300 L178 170 L200 150 L214 178 L220 300z" fill="url(#glimmerViolet)"/>
-        <path d="M40 300 L58 200 L74 186 L86 210 L92 300z" fill="url(#glimmer)"/>
-        <path d="M200 300 L236 214 L252 210 L256 236 L250 300z" fill="url(#glimmer)"/>
-        <path d="M132 92 L140 140 L150 125" fill="none" stroke-opacity=".6"/>
-      </g>
-      <!-- Right glimmer cluster -->
-      <g stroke="#d9fff0" stroke-opacity=".35" stroke-width="1">
-        <path d="M1260 300 L1282 110 L1304 80 L1322 116 L1334 300z" fill="url(#glimmerGreen)"/>
-        <path d="M1330 300 L1356 180 L1376 164 L1390 190 L1392 300z" fill="url(#glimmer)"/>
-        <path d="M1200 300 L1226 196 L1244 180 L1254 206 L1262 300z" fill="url(#glimmerViolet)"/>
-        <path d="M1390 300 L1410 226 L1424 220 L1432 244 L1440 300z" fill="url(#glimmerGreen)"/>
-        <path d="M1304 80 L1312 130 L1322 116" fill="none" stroke-opacity=".6"/>
-      </g>
-      <!-- Small shards along the valley -->
-      <g fill="url(#glimmer)" opacity=".7">
-        <path d="M560 300 L572 250 L582 244 L588 262 L590 300z"/>
-        <path d="M880 300 L894 240 L906 232 L912 256 L914 300z" fill="url(#glimmerViolet)"/>
-        <path d="M980 300 L990 266 L998 262 L1002 280 L1004 300z"/>
-        <path d="M420 300 L430 270 L438 266 L442 284 L444 300z" fill="url(#glimmerGreen)"/>
-      </g>
-      <!-- Cavern floor -->
-      <path fill="url(#rock)" d="M0 300V262l60-10 70 14 80-20 90 18 70-12 90 16 110-22 100 20 120-18 110 22 100-14 90 12 80-18 90 16 70-10 60 12 50-8v38z"/>
     </svg>
-    <div class="shards"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <svg class="gem g1"><use href="#gem"/></svg>
+    <svg class="gem g2"><use href="#gem"/></svg>
+    <svg class="gem g3"><use href="#gem"/></svg>
+    <svg class="gem g4"><use href="#gem"/></svg>
+    <svg class="gem g5"><use href="#gem"/></svg>
+    <svg class="gem g6"><use href="#gem"/></svg>
+    <svg class="gem g7"><use href="#gem"/></svg>
     <div class="embers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 
@@ -80,7 +58,12 @@
     <button id="deckButton" class="secondary deck-button"><span class="btn-icon" aria-hidden="true">✦</span> Deck to PDF</button>
     <button id="cartButton" class="cart-button"><span class="btn-icon" aria-hidden="true">❖</span> Cart <span id="cartCount" class="badge">0</span></button>
   </header>
-  <div class="meander" aria-hidden="true"></div>
+  <div class="hero" aria-hidden="true">
+    <div class="hero-art"></div>
+    <img class="hero-logo" src="assets/inkdark-logo.png" alt="">
+    <p class="hero-tag">Villains rise from the shadows</p>
+    <div class="hero-fire"><i style="left:-2%"></i><i style="left:5%"></i><i style="left:12%"></i><i style="left:19%"></i><i style="left:26%"></i><i style="left:33%"></i><i style="left:40%"></i><i style="left:47%"></i><i style="left:54%"></i><i style="left:61%"></i><i style="left:68%"></i><i style="left:75%"></i><i style="left:82%"></i><i style="left:89%"></i><i style="left:96%"></i></div>
+  </div>
 
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button id="tabMeta" class="tab" role="tab" aria-controls="metaView" aria-selected="true"><span class="btn-icon" aria-hidden="true">★</span> Meta decks</button>
@@ -182,12 +165,12 @@
   </div>
 
   <div id="toast" class="toast"></div>
-  <script src="vendor/jspdf.umd.min.js?v=20261224b"></script>
-  <script src="vendor/jszip.min.js?v=20261224b"></script>
-  <script src="app.js?v=20261224b"></script>
-  <script src="deck.js?v=20261224b"></script>
-  <script src="coconut.js?v=20261224b"></script>
-  <script src="metadecks.js?v=20261224b"></script>
-  <script src="magic.js?v=20261224b"></script>
+  <script src="vendor/jspdf.umd.min.js?v=20261225a"></script>
+  <script src="vendor/jszip.min.js?v=20261225a"></script>
+  <script src="app.js?v=20261225a"></script>
+  <script src="deck.js?v=20261225a"></script>
+  <script src="coconut.js?v=20261225a"></script>
+  <script src="metadecks.js?v=20261225a"></script>
+  <script src="magic.js?v=20261225a"></script>
 </body>
 </html>
