@@ -12,6 +12,55 @@ const OUTLOOK = { favored: 'Favored', even: 'Even', unfavored: 'Unfavored' };
 
 const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [], community: [], mine: [], current: null, rows: [], loaded: false, sort: null };
 
+// ---- Keep outside site names off the page ----
+// The deck data comes from research notes that name the sites it was gathered from (duels.ink, Dreamborn,
+// Inkdecks and so on). Eric wants none of those names or links shown, so every string loaded from the data
+// files goes through scrubSites(): URLs go, "on duels.ink"-style phrases go, sentences that only exist to
+// quote a site ranking ("Dreamborn Popular #2") or that have a site as their subject go, and any remaining
+// bare site name is dropped.
+const SITE = String.raw`(?:duels\.ink|dreamborn(?:\.ink)?|databorn(?:\.ink)?|inkdecks(?:\.com)?|lorcana-?hunter(?:\.com)?|mushu ?report|tcgplayer(?:\.com)?|tcg ?contender(?:\.com)?|lorcana\.gg|inkborn(?:\.ink)?)`;
+const SITE_RE = new RegExp(`\\b${SITE}`, 'i');
+const URL_RE = /\s*:?\s*\bhttps?:\/\/\S+/gi;
+
+function scrubSentence(t) {
+  if (!SITE_RE.test(t)) return t;
+  t = t.replace(new RegExp(`\\s*\\([^()]*${SITE}[^()]*\\)`, 'gi'), '');
+  t = t.replace(new RegExp(`\\s+(?:on|from|at|via|in|per) (?:the )?${SITE}\\b(?:'s)?`, 'gi'), '');
+  t = t.replace(new RegExp(`\\b${SITE}'s\\s+`, 'gi'), 'the ');
+  if (!SITE_RE.test(t)) return t;
+  if (/#\d/.test(t)) return '';
+  if (new RegExp(`${SITE}\\s+(?:names|lists|shows|has|had|places|calls|rates|says|ranks|puts|keeps|tracks|reports)\\b`, 'i').test(t)) return '';
+  return t.replace(new RegExp(`\\b${SITE}\\b[\\s:]*`, 'gi'), '');
+}
+
+function scrubSites(text) {
+  if (typeof text !== 'string' || !(SITE_RE.test(text) || /https?:\/\//i.test(text))) return text;
+  let capNext = true;
+  const parts = [];
+  for (const raw of text.split(/(?<=[.!?;])\s+/)) {
+    const cap = capNext;
+    capNext = /[.!?]$/.test(raw);
+    // A sentence that points at a site's page ("Dreamborn Trending #9: https://...") has nothing left to say.
+    if (/https?:\/\//i.test(raw) && SITE_RE.test(raw.replace(URL_RE, ''))) continue;
+    const before = raw.replace(URL_RE, '').trim();
+    let t = scrubSentence(before)
+      .replace(/\s{2,}/g, ' ').replace(/\s+([,.;:!?)])/g, '$1').replace(/\(\s*\)/g, '').replace(/^[\s,;:·-]+/, '').trim();
+    if (!/[A-Za-z0-9]/.test(t)) continue;
+    // Re-capitalize only where a site name was cut from the front (leave names like "xDerDobbyx" alone).
+    if (cap && !before.startsWith(t.slice(0, 12))) t = t.charAt(0).toUpperCase() + t.slice(1);
+    parts.push(t);
+  }
+  return parts.join(' ').replace(/[\s;,:]+$/, '');
+}
+
+// Every string in a loaded data file, scrubbed (objects and arrays are walked; numbers are left alone).
+function scrubData(v) {
+  if (typeof v === 'string') return scrubSites(v);
+  if (Array.isArray(v)) return v.map(scrubData);
+  if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, scrubData(x)]));
+  return v;
+}
+
 const str = (v) => (typeof v === 'string' ? v.trim() : typeof v === 'number' ? String(v) : '');
 const strList = (v) => (Array.isArray(v) ? v.map((x) => (x && typeof x === 'object' ? str(x.text ?? x.title) : str(x))).filter(Boolean) : str(v) ? [str(v)] : []);
 
@@ -281,7 +330,7 @@ function deckForDuelsName(name) {
 
 const shortGames = (v) => (v >= 1e6 ? `${(v / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : v >= 1e4 ? `${Math.round(v / 1e3)}K` : count(v));
 
-// "duels.ink · Core BO1 · Set 14 season · 1,510,461 games · 17,805 players · going first wins 57%"
+// "Core BO1 · Set 14 season · 1,510,461 games · 17,805 players · going first wins 57%"
 function sourceCaption() {
   const o = meta.overview || {};
   const du = meta.duelsInk && typeof meta.duelsInk === 'object' ? meta.duelsInk : {};
@@ -292,14 +341,8 @@ function sourceCaption() {
     num(duo.players) !== null && `${count(num(duo.players))} players`,
     num(duo.avgTurns) !== null && `${num(duo.avgTurns)} turns avg${str(duo.avgGameLength) ? ` (${str(duo.avgGameLength)})` : ''}`,
     num(duo.goingFirstWinRate) !== null && `going first wins ${pct(num(duo.goingFirstWinRate))}`].filter(Boolean);
-  const url = o.sourceUrl || str(du.source);
-  const host = safeHost(url);
-  const name = o.source || host;
-  if (!bits.length && !name) return null;
-  const cap = el('p', { className: 'meta-source' });
-  if (name) cap.append(host ? el('a', { href: url, target: '_blank', rel: 'noopener', textContent: name }) : name);
-  if (bits.length) cap.append(name ? ' · ' : '', bits.join(' · '));
-  return cap;
+  if (!bits.length) return null;
+  return el('p', { className: 'meta-source', textContent: bits.join(' · ') });
 }
 
 // A <details> panel, open by default; remembers being collapsed while you look at a deck.
@@ -530,7 +573,7 @@ function renderMetaList() {
   }
   if (meta.community.length) {
     parts.push(el('h3', { textContent: 'Community picks' }));
-    parts.push(el('p', { className: 'community-caption', textContent: 'Popular duels.ink community decks not yet seen in tournament top cuts.' }));
+    parts.push(el('p', { className: 'community-caption', textContent: 'Popular community decks not yet seen in tournament top cuts.' }));
     parts.push(el('div', { className: 'top-deck-grid community-grid' }, ...meta.community.map((d) => metaTile(d, false))));
   }
   if (meta.mine.length) {
@@ -565,13 +608,13 @@ function statTilesEl(d) {
   if (st.winRateOnDraw !== null) tiles.push(statTile('Going second', pct(st.winRateOnDraw)));
   if (st.games !== null) tiles.push(statTile('Games', count(st.games)));
   if (!tiles.length) return null;
-  const src = st.source || (d.isCoconut ? '' : meta.overview?.source);
+  const period = d.isCoconut ? '' : meta.overview?.period;
   const loose = looseMatch(d);
   if (loose) tiles.forEach((t) => t.classList.add('loose'));
   return el('div', { className: 'stat-block' },
     loose ? el('p', { className: 'stat-loose', textContent: `≈ ${looseText(d)}` }) : '',
     el('div', { className: 'stat-tiles' }, ...tiles),
-    src ? el('p', { className: 'sub stat-source', textContent: `From ${src}${!d.isCoconut && meta.overview?.period ? ', ' + meta.overview.period : ''}.` }) : '');
+    period ? el('p', { className: 'sub stat-source', textContent: `Online stats, ${period}.` }) : '');
 }
 
 function strategyEl(d) {
@@ -605,13 +648,7 @@ function strategyEl(d) {
         m.games !== null ? el('div', { className: 'sub', textContent: `${count(m.games)} games` }) : '');
     }))));
   }
-  const host = safeHost(d.source);
-  const credit = [d.author && `List by ${d.author}`].filter(Boolean);
-  if (host || credit.length) {
-    const p = el('p', { className: 'meta-credit' }, credit.join(''));
-    if (host) p.append(credit.length ? ' · ' : '', el('a', { href: d.source, target: '_blank', rel: 'noopener', textContent: `View on ${host}` }));
-    out.push(p);
-  }
+  if (d.author) out.push(el('p', { className: 'meta-credit', textContent: `List by ${d.author}` }));
   if (!out.length) out.push(el('p', { className: 'sub', textContent: 'No strategy notes for this deck.' }));
   return out;
 }
@@ -799,7 +836,7 @@ async function initMetaDecks() {
   try {
     const res = await fetch(META_URL, { cache: 'no-cache' });
     if (res.ok) {
-      const data = await res.json();
+      const data = scrubData(await res.json());
       const list = Array.isArray(data) ? data : data.decks;
       meta.shared = (Array.isArray(list) ? list : []).map(cleanDeck).filter(Boolean);
       meta.community = (Array.isArray(data.communityPicks) ? data.communityPicks : []).map(cleanDeck).filter(Boolean);
