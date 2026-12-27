@@ -733,11 +733,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "even",
-            "note": "50% WR across 171 Inkdecks Core matches — a wide Detective board can race Red/Purple, but Demona - Scourge of the Wyvern Clan and Hades - Looking for a Deal punish overcommitting, so the matchup sits dead even."
-          },
-          {
             "vs": "Emerald/Steel Evasive",
             "outlook": "even",
             "note": "Evasive attackers dodge some Detective bodies, so pressure lore and use removal actions wisely."
@@ -832,11 +827,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "69% WR across 172 Inkdecks Core matches — Circle's cheap removal songs (Strike a Good Match, Malicious, Mean, and Scary, To Wither a Flower) blunt Red/Purple's Demona and Mulan pressure, and Circle of Life plus Prince Phillip - Vanquisher of Foes take over the late game."
-          },
-          {
             "vs": "Emerald/Steel Evasive",
             "outlook": "even",
             "note": "Songs answer Evasive characters that are hard to challenge, but Evasive pressures lore early."
@@ -928,11 +918,6 @@
           "DLC Tampa final: RSG Anatidae Top 8 (12-2-2, 26% Spicy)."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "37% WR across 178 Inkdecks Core matches — Evasive attackers dodge challenges, but Red/Purple's sturdy midrange bodies plus Demona - Scourge of the Wyvern Clan and Hades - Looking for a Deal stabilize the board and win the lore race more often than not."
-          },
           {
             "vs": "Amber/Sapphire Detectives",
             "outlook": "even",
@@ -1027,11 +1012,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "79% WR across 58 Inkdecks Core matches — Retro Evolution Device and Junior Woodchuck Guidebook build card advantage, and Milo Thatch - Getting His Hands Dirty and Prince Phillip - Vanquisher of Foes outscale Red/Purple's midrange."
-          },
-          {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "even",
             "note": "Removal songs help, but a fast start can still punish a slow setup."
@@ -1123,11 +1103,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "54% WR across 85 Inkdecks Core matches — a slightly favored midrange mirror: Amber/Amethyst's fast early characters hand off to its own Hades - Looking for a Deal and Demona - Scourge of the Wyvern Clan to edge the long game."
-          },
-          {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "even",
             "note": "Both start fast; board presence in the first three turns decides it."
@@ -1212,11 +1187,6 @@
           "DLC Tampa: 7.8% of the field, Top 16 and Top 32 finishes, 74-77% Spicy. Dreamborn Popular #8, Trending #6."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "28% WR across 29 Inkdecks Core matches for Amber/Emerald Elinor (34% for Amber/Emerald Aggro across 53 matches) — Red/Purple's efficient early characters and midrange bodies clog the board and stop the cheap aggro flood before it reaches 20 lore."
-          },
           {
             "vs": "Emerald/Ruby Actions (Leviathan)",
             "outlook": "favored",
@@ -1308,11 +1278,6 @@
           "DLC Tampa: 9.3% of the field on Day 2; Lovetrain was provisional 2nd but missed the final Top 8."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "69% WR across 70 Inkdecks Core matches — Strength of a Raging Fire plus shared threats like Demona - Scourge of the Wyvern Clan, Hades - Looking for a Deal, Dumbo - Ninth Wonder of the Universe and Merlin's Shop and Smithy - Magical Market let Amethyst/Steel win the board fight."
-          },
           {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "favored",
@@ -1407,11 +1372,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "80% WR across 88 Inkdecks Core matches — one of Red/Purple's worst matchups: board-control songs and actions stall Demona and Mulan until The Leviathan - Guardian of Atlantis, Olaf - Snowman of Action and Prince Phillip - Vanquisher of Foes close."
-          },
-          {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "unfavored",
             "note": "Fast aggro can win before the big finishers arrive."
@@ -1503,11 +1463,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "23% WR across 61 Inkdecks Core matches for Amber/Steel Aggro (20% for Lilo & Stitch specifically in 5 matches) — Red/Purple's midrange bodies absorb the early rush, and Strength of a Raging Fire isn't enough once Hades - Looking for a Deal and Demona - Scourge of the Wyvern Clan land."
-          },
-          {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "even",
             "note": "Both race; Dale and Strength of a Raging Fire decide the trades."
@@ -1592,11 +1547,6 @@
           "Dreamborn Popular #2 and Trending #2, unchanged since Dec 17."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple Mirror)",
-            "outlook": "even",
-            "note": "Mirror (50%) — the player who first sticks Merlin's Shop and Smithy - Magical Market or the Dumbo - Ninth Wonder of the Universe draw engine, then chains Demona - Scourge of the Wyvern Clan and Hades - Looking for a Deal swings, usually pulls ahead."
-          },
           {
             "vs": "Amber/Amethyst Midrange",
             "outlook": "even",
@@ -1686,11 +1636,6 @@
           "DLC Tampa: Top 32 Juancho Morales (70% Spicy); two Top 64 lists at about 57% Spicy."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "45% WR across 31 Inkdecks Core matches — removal songs pick off early characters, but Red/Purple rebuilds with Dumbo - Ninth Wonder of the Universe and Hades - Looking for a Deal, and this list has no Circle of Life to reset a developed board."
-          },
           {
             "vs": "Amber/Sapphire Detectives",
             "outlook": "even",
@@ -1782,11 +1727,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "37% WR across 16 Inkdecks Core matches — singers need time to set up, and Red/Purple pressures the board before the song package and Strength of a Raging Fire take over."
-          },
-          {
             "vs": "Amber/Emerald Circle",
             "outlook": "even",
             "note": "Both are song decks; Aurora's song recursion helps keep pace."
@@ -1872,11 +1812,6 @@
           "Play damage actions while Merida is in play to get her extra 2 damage."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "67% WR across 15 Inkdecks Core matches — a modest sample, but Steel removal, Three Arrows, Merida - Formidable Archer and Goliath - Clan Leader answer Red/Purple's midrange threats."
-          },
           {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "favored",
@@ -1968,11 +1903,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "62% WR across 24 Inkdecks Core matches — Malicious, Mean, and Scary plus Milo Thatch - Getting His Hands Dirty and Prince Phillip - Vanquisher of Foes control the board, and Mickey Mouse & Minnie Mouse - Adventuring Duo closes for big lore."
-          },
-          {
             "vs": "Emerald/Steel Evasive",
             "outlook": "even",
             "note": "Malicious, Mean, and Scary plus To Wither a Flower can clear small Evasive boards."
@@ -2058,11 +1988,6 @@
           "Plan Peacekeeper turns so none of your characters challenged that turn."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "17% WR across 12 Inkdecks Core matches — a small sample, but the one- and two-drop Pocahontas swarm runs straight into Red/Purple's efficient early characters and Demona - Scourge of the Wyvern Clan."
-          },
           {
             "vs": "Amber/Emerald Circle",
             "outlook": "unfavored",
@@ -2150,11 +2075,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "44% WR across 50 Inkdecks Core matches — ramping into Hades - Infernal Schemer and Minnie Mouse - Urban Visionary is a touch too slow against Red/Purple's Demona and Mulan board pressure."
-          },
-          {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "unfavored",
             "note": "Aggro pressures lore before the 7-drops arrive."
@@ -2235,11 +2155,6 @@
           "Watch your hand size: both Demona cards can't ready while you have 3 or more cards in hand."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "70% WR across 27 Inkdecks Core matches — card draw from Merida - Wisp Conjurer, Raging Storm and its own Demona - Scourge of the Wyvern Clan and Merlin's Shop and Smithy - Magical Market line up well against Red/Purple."
-          },
           {
             "vs": "Amber/Sapphire Detectives",
             "outlook": "even",
@@ -2328,11 +2243,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "unfavored",
-            "note": "39% WR across 28 Inkdecks Core matches — a challenge-based plan struggles when Red/Purple's Mulan - Martial Arts Master and Demona - Scourge of the Wyvern Clan win the same fights and keep the board."
-          },
-          {
             "vs": "Amethyst/Steel Midrange",
             "outlook": "even",
             "note": "A mirror of Steel removal and Gargoyle finishers; whoever wins the challenge trades pulls ahead."
@@ -2419,11 +2329,6 @@
           "Count actions in your discard before planning an Olaf turn; his discount depends on them."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "favored",
-            "note": "70% WR across 23 Inkdecks Core matches — a pile of removal actions keeps Demona and Mulan in check until a discounted Olaf - Snowman of Action drains lore."
-          },
           {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "favored",
@@ -2514,11 +2419,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "even",
-            "note": "100% WR in 1 logged Inkdecks Core match (1-0) — far too small a sample to call it favored, so treat it as even. In practice the deck needs Merida - Formidable Archer, Paradise Falls - Exotic Destination and Touch the Sky online before Red/Purple's Demona - Scourge of the Wyvern Clan and Mulan - Martial Arts Master board pressure takes over."
-          },
-          {
             "vs": "Amber/Emerald Elinor Aggro",
             "outlook": "favored",
             "note": "Board-wide damage songs plus Merida's bonus damage punish small characters."
@@ -2608,11 +2508,6 @@
           "Community list of 61 cards, which is legal: Core decks need at least 60."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "even",
-            "note": "51.88% win rate over 3,670 duels.ink Core BO1 games for Amber/Amethyst Midrange into Amethyst/Ruby Midrange — a slight edge, not a clear win, so treat it as even. Both decks lean on Demona - Scourge of the Wyvern Clan and Hades - Looking for a Deal, so the gargoyle discount turns and hand-size management decide it."
-          },
           {
             "vs": "Amber/Sapphire Detectives",
             "outlook": "even",
@@ -2710,11 +2605,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "even",
-            "note": "No archetype matchup sample for this list. The deck's own shared stats show 59.1% over 22 games against Amethyst/Ruby decks, too few to call it favored, so treat it as even."
-          },
-          {
             "vs": "Amber/Emerald Circle",
             "outlook": "even",
             "note": "Circle's removal songs punish a board that is already damaged; keep Pepa and the damage-movers until you can use them the same turn."
@@ -2808,11 +2698,6 @@
         ],
         "matchups": [
           {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "even",
-            "note": "No matchup sample yet: this deck shares no stats, and no duels.ink archetype matches it. For context only, the Amethyst/Steel color pair wins 47.05% of 16,118 games against Amethyst/Ruby."
-          },
-          {
             "vs": "Amethyst/Steel Midrange",
             "outlook": "even",
             "note": "Both sides play Demona - Scourge of the Wyvern Clan; Diablo - Stone Servant can keep your Villains from being challenged while he is exerted."
@@ -2899,11 +2784,6 @@
           "Sir Kay - Determined to Win gains Challenger +3 while you have an ink drop, so spend ink drops carefully before challenging with him."
         ],
         "matchups": [
-          {
-            "vs": "Amethyst/Ruby Midrange (Red/Purple)",
-            "outlook": "even",
-            "note": "No archetype matchup sample for this list. The deck's own shared stats show 52.2% over 92 games against Amethyst/Ruby decks, close to even."
-          },
           {
             "vs": "Sapphire/Steel Princesses",
             "outlook": "unfavored",
