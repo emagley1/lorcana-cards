@@ -336,6 +336,32 @@ function deckForDuelsName(name) {
   return byArchetype.length === 1 ? byArchetype[0] : null;
 }
 
+// The best meta deck in one line under Meta Deck Standings: its online win rate, and the best and worst
+// decks into it. Numbers come from duelsInk.topDeck (see META-DECKS.md); the deck shown is always the
+// #1 deck in the standings, so the line only appears when topDeck describes that deck.
+function topDeckLine() {
+  const td = meta.duelsInk?.topDeck;
+  const top = meta.shared[0];
+  if (!td || typeof td !== 'object' || !top) return null;
+  const named = deckForDuelsName(td.deck) || deckForDuelsName(td.name);
+  if (named && named !== top) return null;
+  const best = Array.isArray(td.bestInto) ? td.bestInto[0] : null;
+  const worst = Array.isArray(td.worstInto) ? td.worstInto[0] : null;
+  const wr = num(td.winRate);
+  if (wr === null && !best && !worst) return null;
+  const line = el('p', { className: 'top-line', title: str(td.note) });
+  line.append(inkDots(top.inks), el('a', { href: deckLink(top, false) }, el('b', { textContent: top.name })));
+  if (wr !== null) line.append(` wins ${pct(wr)}${num(td.games) !== null ? ` of ${count(num(td.games))} games` : ''}`);
+  const into = (x, word) => {
+    if (!x || !str(x.name) || num(x.winRate) === null) return;
+    const d = deckForDuelsName(x.name);
+    line.append(` · ${word} into it: `, d ? el('a', { href: deckLink(d, false), textContent: str(x.name) }) : str(x.name), ` ${pct(num(x.winRate))}`);
+  };
+  into(best, 'best');
+  into(worst, 'worst');
+  return line;
+}
+
 const shortGames = (v) => (v >= 1e6 ? `${(v / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : v >= 1e4 ? `${Math.round(v / 1e3)}K` : count(v));
 
 // "Core BO1 · Set 14 season · 1,510,461 games · 17,805 players · going first wins 57%"
@@ -523,6 +549,7 @@ function standingsEl() {
     moversEl(),
     sortBar,
     el('ol', { className: 'stand-list' }, ...list),
+    topDeckLine(),
     el('p', { className: 'sub table-note', textContent: notes.join(' ') }));
 }
 
