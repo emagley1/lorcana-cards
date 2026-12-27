@@ -800,10 +800,6 @@ a.mover:hover { background: var(--panel-2); }
 .mini .bar, .mini .winbar { display: none; }
 .mini .chg { margin: 0; min-width: 0; font-size: 10px; display: inline-block; }
 .stand-stats.loose .mini b { color: var(--muted); }
-.rp-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; margin: 8px 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(76, 195, 255, .14); color: var(--muted); font-size: 12px; }
-.rp-line b { color: var(--text); }
-.rp-line a { color: var(--glow-light); }
-.rp-dot { width: 10px; height: 10px; border-radius: 50%; margin-right: 3px; background: linear-gradient(135deg, #8b4fbf 0%, #d1283c 100%); box-shadow: 0 0 0 1px rgba(255, 255, 255, .3); }
 
 @media (min-width: 1061px) {
   .stand-stats { grid-template-columns: repeat(3, auto); gap: 2px 14px; }
