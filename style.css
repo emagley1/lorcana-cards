@@ -801,6 +801,12 @@ a.mover:hover { background: var(--panel-2); }
 .mini .chg { margin: 0; min-width: 0; font-size: 10px; display: inline-block; }
 .stand-stats.loose .mini b { color: var(--muted); }
 
+/* The #1 deck's online win rate and its best and worst matchups, under the standings list. */
+.top-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; margin: 8px 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(76, 195, 255, .14); color: var(--muted); font-size: 12px; }
+.top-line b { color: var(--text); }
+.top-line a { color: var(--glow-light); }
+.top-line .inks { margin-right: 3px; }
+
 @media (min-width: 1061px) {
   .stand-stats { grid-template-columns: repeat(3, auto); gap: 2px 14px; }
   .mini .bar, .mini .winbar { display: inline-block; width: 40px; margin: 0; }
