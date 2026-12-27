@@ -142,38 +142,6 @@ function safeHost(url) {
   } catch { return ''; }
 }
 
-// A Red/Purple (Amethyst/Ruby) matchup entry, but not the mirror.
-function isRedPurpleMatchup(m) {
-  const vs = m.vs.toLowerCase();
-  if (/\bmirror\b/.test(vs)) return false;
-  const redPurple = /red\s*\/\s*purple|purple\s*\/\s*red/.test(vs);
-  const amethyst = /\b(amethyst|purple)\b/.test(vs);
-  const ruby = /\b(ruby|red)\b/.test(vs);
-  return redPurple || (amethyst && ruby);
-}
-
-// The deck's favored Red/Purple matchup, or null. Drives the small purple/red check badge on the card.
-function redPurpleFavored(d) {
-  return d.strategy.matchups.find((m) => m.outlook === 'favored' && isRedPurpleMatchup(m)) || null;
-}
-
-const SVG_NS = 'http://www.w3.org/2000/svg';
-
-function redPurpleBadge(m) {
-  const label = `Strong vs. Red/Purple (Amethyst/Ruby)${m.note ? ': ' + m.note : ''}`;
-  const svg = document.createElementNS(SVG_NS, 'svg');
-  svg.setAttribute('viewBox', '0 0 16 16');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.setAttribute('focusable', 'false');
-  const path = document.createElementNS(SVG_NS, 'path');
-  path.setAttribute('d', 'M3.6 8.4 6.6 11.3 12.4 5');
-  svg.append(path);
-  const badge = el('span', { className: 'rp-strong', title: label }, svg);
-  badge.setAttribute('role', 'img');
-  badge.setAttribute('aria-label', label);
-  return badge;
-}
-
 const pct = (v) => `${Number.isInteger(v) ? v : v.toFixed(1)}%`;
 const signed = (v) => `${v > 0 ? '+' : v < 0 ? '−' : '±'}${Math.abs(Math.round(v * 10) / 10)}`;
 const count = (v) => Math.round(v).toLocaleString();
@@ -213,8 +181,6 @@ function badges(d) {
   if (st && st.playRate !== null) out.push(statPill(`${pct(st.playRate)} play rate`));
   const arrow = { up: '▲ Rising', down: '▼ Falling', steady: '● Steady' }[d.trend];
   if (arrow) out.push(el('span', { className: `pill trend-${d.trend}`, textContent: arrow }));
-  const rp = redPurpleFavored(d);
-  if (rp) out.push(redPurpleBadge(rp));
   if (d.community) {
     out.push(el('span', { className: 'pill pill-community', textContent: 'Community' }));
     const bits = [];
@@ -496,7 +462,6 @@ function standingsEl() {
     const st = d.stats || {};
     const loose = looseMatch(d);
     const rec = tourneyRecord(d);
-    const rp = redPurpleFavored(d);
     const facts = [];
     if (d.set) facts.push(el('span', { className: 'pill pill-set', textContent: /^\d+$/.test(d.set) ? `Set ${d.set}` : d.set }));
     if (d.tier) facts.push(el('span', { className: 'stand-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
@@ -508,7 +473,6 @@ function standingsEl() {
     if (st.games != null) facts.push(el('span', { className: 'stand-games', textContent: `${shortGames(st.games)} games`, title: `${count(st.games)} online games` }));
     const name = el('span', { className: 'stand-name' }, inkDots(d.inks), el('span', { className: 'stand-title', textContent: d.name }));
     if (loose && (has.play || has.win)) name.append(el('span', { className: 'approx', textContent: '≈', title: looseText(d) }));
-    if (rp) name.append(redPurpleBadge(rp));
     const stats = el('span', { className: 'stand-stats' });
     if (has.win) stats.append(miniStat('Win', st.winRate ?? null, st.winRateChange ?? null, 'win', 0, `${d.name}: wins ${st.winRate}% of online games`));
     if (has.play) stats.append(miniStat('Play', st.playRate ?? null, st.playRateChange ?? null, 'play', maxPlay, `${d.name}: played in ${st.playRate}% of online games`));

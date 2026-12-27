@@ -529,15 +529,6 @@ main { padding: 0 24px 60px; }
 .badge-tier { background: var(--crystal-grad); color: #04121f; font-weight: 700; box-shadow: none; }
 .trend-up { color: #8ee6a8; }
 .trend-down { color: var(--danger); }
-/* Tiny purple-to-red check badge: this deck is favored into Red/Purple (Amethyst/Ruby). */
-.rp-strong {
-  display: inline-flex; align-items: center; justify-content: center; flex: none; align-self: center;
-  width: 20px; height: 20px; border-radius: 50%;
-  background: linear-gradient(135deg, #8b4fbf 0%, #a83a8e 50%, #d1283c 100%);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, .3), 0 1px 4px rgba(0, 0, 0, .35);
-}
-.rp-strong svg { width: 13px; height: 13px; display: block; }
-.rp-strong path { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 
 .meta-detail { display: flex; gap: 24px; align-items: flex-start; }
 .meta-strategy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
@@ -800,8 +791,6 @@ a.mover:hover { background: var(--panel-2); }
 .stand-name { display: flex; align-items: center; gap: 6px; min-width: 0; font-weight: 700; font-size: 14px; }
 .stand-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .stand-name .approx { margin-left: 0; }
-.stand-name .rp-strong { width: 17px; height: 17px; }
-.stand-name .rp-strong svg { width: 11px; height: 11px; }
 .stand-facts { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
 .stand-facts .pill-set { font-size: 10px; padding: 0 7px; }
 .stand-tier { color: var(--glow-light); }
