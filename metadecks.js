@@ -14,7 +14,7 @@ const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [
 
 // ---- Keep outside site names off the page ----
 // The deck data comes from research notes that name the sites it was gathered from (duels.ink, Dreamborn,
-// Inkdecks and so on). Eric wants none of those names or links shown, so every string loaded from the data
+// Inkdecks and so on). Eric wants no site names in the text (only the "View on <site>" deck links), so every string loaded from the data
 // files goes through scrubSites(): URLs go, "on duels.ink"-style phrases go, sentences that only exist to
 // quote a site ranking ("Dreamborn Popular #2") or that have a site as their subject go, and any remaining
 // bare site name is dropped.
@@ -54,8 +54,10 @@ function scrubSites(text) {
 }
 
 // Every string in a loaded data file, scrubbed (objects and arrays are walked; numbers are left alone).
+// A field that is only a link (a deck's "source") is kept as is: it becomes the deck page's "View on <site>" link,
+// the one place the page names an outside site.
 function scrubData(v) {
-  if (typeof v === 'string') return scrubSites(v);
+  if (typeof v === 'string') return /^https?:\/\/\S+$/i.test(v.trim()) ? v : scrubSites(v);
   if (Array.isArray(v)) return v.map(scrubData);
   if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, scrubData(x)]));
   return v;
@@ -648,7 +650,13 @@ function strategyEl(d) {
         m.games !== null ? el('div', { className: 'sub', textContent: `${count(m.games)} games` }) : '');
     }))));
   }
-  if (d.author) out.push(el('p', { className: 'meta-credit', textContent: `List by ${d.author}` }));
+  const host = safeHost(d.source);
+  const credit = [d.author && `List by ${d.author}`].filter(Boolean);
+  if (host || credit.length) {
+    const p = el('p', { className: 'meta-credit' }, credit.join(''));
+    if (host) p.append(credit.length ? ' · ' : '', el('a', { href: d.source, target: '_blank', rel: 'noopener', textContent: `View on ${host}` }));
+    out.push(p);
+  }
   if (!out.length) out.push(el('p', { className: 'sub', textContent: 'No strategy notes for this deck.' }));
   return out;
 }
