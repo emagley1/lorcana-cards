@@ -464,7 +464,7 @@ function standingsEl() {
   });
 
   const notes = [];
-  if (has.win || has.play) notes.push(`Win and play rates: ${meta.overview?.source || 'duels.ink'}; ▲▼ = change since last update.`);
+  if (has.win || has.play) notes.push('▲▼ = change since last update.');
   if (has.share) notes.push('Meta = tournament meta share.');
   if (anyRecord) notes.push('Wtd = weighted top-cut slots.');
   if (anyLoose) notes.push('≈ = online stats for a similar deck or ink pair.');
