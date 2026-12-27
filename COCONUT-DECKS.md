@@ -154,6 +154,10 @@ Reply with ONLY a JSON object, no other text and no code fences, in exactly this
 }
 
 Rules:
+- Don't name or link the sites you gathered data from (duels.ink, Dreamborn, Inkdecks,
+  Lorcanahunter and so on) in any text the page shows: summaries, strategy, notes, author,
+  trends. Write "online stats" or "community decks" instead, and leave out site rankings like
+  "Popular #2". The site also strips these at load, but clean text reads better.
 - "cards" lists every card in the deck, one string each: the count, a space, then the exact printed
   card name. Characters and locations are "Name - Subtitle"; actions, songs and items are just the
   name. Include the Coconut's own character (up to 4 copies). Every other card is 1 copy, unless the

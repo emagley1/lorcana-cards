@@ -40,7 +40,7 @@ async function loadCoconutDecks() {
   try {
     const res = await fetch(COCONUT_URL, { cache: 'no-cache' });
     if (res.ok) {
-      const data = await res.json();
+      const data = scrubData(await res.json());
       const list = Array.isArray(data) ? data : data.decks;
       coco.decks = (Array.isArray(list) ? list : []).map(cleanCoconutDeck).filter(Boolean);
       coco.updated = str(data.updated);
@@ -213,7 +213,7 @@ function coconutStandingsEl() {
     const c = d.coconut;
     const facts = [];
     if (d.tier) facts.push(el('span', { className: 'stand-tier', textContent: /^\d+$/.test(d.tier) ? `Tier ${d.tier}` : d.tier }));
-    if (st.games != null) facts.push(el('span', { className: 'stand-games', textContent: `${shortGames(st.games)} games`, title: `${count(st.games)} duels.ink games with this leader` }));
+    if (st.games != null) facts.push(el('span', { className: 'stand-games', textContent: `${shortGames(st.games)} games`, title: `${count(st.games)} online games with this leader` }));
     const name = el('span', { className: 'stand-name' }, inkDots(d.inks), el('span', { className: 'stand-title', textContent: d.name }));
     if (c) {
       name.append(el('span', { className: 'stand-leader', title: `Leader: ${c.name}` },
@@ -234,7 +234,7 @@ function coconutStandingsEl() {
   const panel = statsPanel('coconut-standings', 'Coconut Deck Standings', `${rows.length} decks`,
     sortBar,
     el('ol', { className: 'stand-list' }, ...list),
-    el('p', { className: 'sub table-note', textContent: 'Win and play rates: duels.ink, by leader, all-time; ▲▼ = last 30 days vs all-time. Meta = share of Coconut decks built. Average seat win rate in 3–4 player games ≈ 27.5%.' }));
+    el('p', { className: 'sub table-note', textContent: 'Win and play rates by leader, all-time; ▲▼ = last 30 days vs all-time. Meta = share of Coconut decks built. Average seat win rate in 3–4 player games ≈ 27.5%.' }));
   // "standings" reuses the Meta Deck Standings layout and fixed stat columns.
   panel.classList.add('standings', 'coconut-standings');
   return panel;
@@ -252,7 +252,7 @@ function renderCoconutList() {
   const combos = coconutCombosEl();
   const standings = coconutStandingsEl();
   if (combos || standings) {
-    parts.push(el('p', { className: 'meta-source', textContent: 'duels.ink · Coconut · win rates vs ~27.5% average in 3–4 player games' }));
+    parts.push(el('p', { className: 'meta-source', textContent: 'Coconut · win rates vs ~27.5% average in 3–4 player games' }));
     parts.push(el('div', { className: 'meta-panels' }, ...[combos, standings].filter(Boolean)));
   }
   if (coco.decks.length) {
@@ -260,14 +260,6 @@ function renderCoconutList() {
     parts.push(el('div', { className: 'top-deck-grid' }, ...coco.decks.map((d) => metaTile(d, false))));
   } else {
     parts.push(el('div', { className: 'deck-empty', textContent: coco.loaded ? 'No Coconut decks yet. They come from data/coconut-decks.json.' : 'Loading Coconut decks…' }));
-  }
-  if (coco.sources.length) {
-    const p = el('p', { className: 'meta-credit' }, 'Sources: ');
-    coco.sources.forEach((s, i) => {
-      if (i) p.append(', ');
-      p.append(s.url ? el('a', { href: s.url, target: '_blank', rel: 'noopener', textContent: s.name }) : s.name);
-    });
-    parts.push(p);
   }
   $('metaBody').replaceChildren(...parts);
 }
