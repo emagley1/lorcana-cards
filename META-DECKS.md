@@ -115,7 +115,6 @@ Online stats from duels.ink for the archetype this deck maps to (Core BO1, Set 1
   "games": 250493,
   "winRate": 51.81,
   "vsPairBaseline": 0.01,
-  "vsRedPurple": { "winRate": 57.86, "games": 10084 },
   "url": "https://duels.ink/stats/core-bo1"
 }
 ```
@@ -127,9 +126,6 @@ Online stats from duels.ink for the archetype this deck maps to (Core BO1, Set 1
     Amethyst/Steel Shere Khan, which shares the one Amethyst/Steel Midrange archetype.
   - `"pair"`: no archetype fits, so `games` and `winRate` are the whole color pair's numbers.
 - `vsPairBaseline`: the archetype's win rate minus its color pair's baseline win rate, in points. `null` for pair matches.
-- `vsRedPurple`: this deck's win rate into Amethyst/Ruby Midrange on duels.ink, with the games behind it.
-  For the Amethyst/Ruby deck itself it is the mirror. `null` if duels.ink has no figure.
-  This is separate from `strategy.matchups[0]`, which stays the Inkdecks Red/Purple matchup that drives the check badge.
 
 ### `duelsInk` (top level)
 
@@ -154,11 +150,14 @@ The whole online meta from duels.ink.
     "risers": [ { "name": "Amber/Amethyst Midrange", "shareChange": 10.69, "winRate": 51.16 } ],
     "fallers": [ { "name": "Amethyst/Ruby Midrange", "shareChange": -2.37, "winRate": 50.83 } ]
   },
-  "redPurple": {
-    "pairWinRate": 49.69,
-    "pairGames": 176500,
-    "bestInto": [ { "name": "Amber/Ruby Candle Control", "winRate": 75.17, "games": 2727 } ],
-    "worstInto": [ { "name": "Amber/Steel Rockstar Aggro", "winRate": 35.23, "games": 4675 } ]
+  "topDeck": {
+    "deck": "Amber/Sapphire Detectives",
+    "name": "Amber/Sapphire Detectives",
+    "winRate": 52.61,
+    "games": 281390,
+    "minGames": 1000,
+    "bestInto": [ { "name": "Emerald/Steel Midrange", "winRate": 0, "games": 0 } ],
+    "worstInto": [ { "name": "Amber/Ruby Candle Control", "winRate": 0, "games": 0 } ]
   }
 }
 ```
@@ -167,9 +166,14 @@ The whole online meta from duels.ink.
 - `shareThisWeek`, `shareLastWeek` and `shareChange` compare the weekly tables: the week starting `trends.week`
   against the week before. Shares are a percent of that week's games; `shareChange` is in percentage points.
 - `trends.partial` is `true` when the latest week isn't finished yet. Say so on the page when it is.
-- `redPurple.bestInto` and `worstInto` are archetypes' win rates into Amethyst/Ruby Midrange.
+- `topDeck` is about the **#1 deck in `decks`** (the first entry, the best meta deck) and must be refreshed whenever
+  that deck changes. `deck` is its exact `name` in `decks`; `name` is the duels.ink archetype it maps to; `winRate`
+  and `games` are that archetype's season numbers. `bestInto` and `worstInto` list other archetypes' win rates
+  *into* it (best for them first / worst for them first), archetypes with at least `minGames` games in the
+  matchup, mirror excluded, up to 5 each. The page shows the first of each under Meta Deck Standings, and hides
+  the line if `deck` isn't the #1 deck. (This replaces the old `redPurple` block, which the page no longer reads.)
 - This is separate from the older top-level `overview` above. The page reads `overview` for the source caption and Ink pairs, and `duelsInk` for the caption's
-  player/turn/going-first numbers, the weekly risers and fallers, and the Red/Purple line in Meta Deck Standings.
+  player/turn/going-first numbers, the weekly risers and fallers, and the best-deck line under Meta Deck Standings (`topDeck`).
 
 ### `window` (top level)
 
@@ -197,7 +201,7 @@ current set became legal.
   dashed outline and "≈", a line on the deck page saying whose numbers they are (plus `duelsInk.note`), and "≈"
   next to the name in Meta Deck Standings. The numbers themselves still come from `stats`.
 - Add a separate duels.ink meta section from the top-level `duelsInk`: the overview numbers, the color-pair
-  table, the archetype table with weekly shares, the weekly risers and fallers, and best/worst into Red/Purple.
+  table, the archetype table with weekly shares, the weekly risers and fallers, and best/worst into the #1 deck.
 - Optionally show the `window` dates and rule near the "Updated" line.
 
 ## Prompt for the Grok bot
@@ -269,6 +273,9 @@ Rules:
   numbers (54.3, not "54.3%"); "winRateChange" and "playRateChange" are the change in percentage
   points since the previous period (negative when falling). "trends" are short, plain sentences
   about what is rising, falling or over-performing. Leave out any stat duels.ink doesn't show.
+- Fill "duelsInk.topDeck" (see the duelsInk section of META-DECKS.md) for the FIRST deck in "decks":
+  its archetype's win rate and games, and the archetypes with the best and worst win rates into it.
+  Don't add Red/Purple-specific comparisons.
 - Apart from each deck's "source" link, don't name or link the sites you gathered data from (duels.ink, Dreamborn, Inkdecks,
   Lorcanahunter and so on) in any text the page shows: summaries, strategy, notes, author,
   trends. Write "online stats" or "community decks" instead, and leave out site rankings like
@@ -302,4 +309,4 @@ Each entry uses the same shape as a deck in `decks`, plus:
 - `deckWinRate` and `deckGames` are that list's own shared record, when duels.ink publishes it.
 - `source` is the duels.ink deck URL. `author` is the duels.ink creator.
 - `stats` and `duelsInk` follow the same rules as the Top 20. When no archetype matches, they use the deck's own shared stats, and `stats.source` says so. If the deck shares no stats either, they use the color-pair numbers with `duelsInk.match` set to "pair".
-- `strategy.matchups[0]` is still the Red/Purple (Amethyst/Ruby Midrange) matchup, and the purple/red check badge appears only when that outlook is "favored".
+- Don't include a Red/Purple (Amethyst/Ruby) matchup or comparison: the page drops them.

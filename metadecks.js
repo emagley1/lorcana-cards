@@ -20,6 +20,11 @@ const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [
 // bare site name is dropped.
 const SITE = String.raw`(?:duels\.ink|dreamborn(?:\.ink)?|databorn(?:\.ink)?|inkdecks(?:\.com)?|lorcana-?hunter(?:\.com)?|mushu ?report|tcgplayer(?:\.com)?|tcg ?contender(?:\.com)?|lorcana\.gg|inkborn(?:\.ink)?)`;
 const SITE_RE = new RegExp(`\\b${SITE}`, 'i');
+// Eric also wants no Red/Purple (Amethyst/Ruby) comparisons on the page: sentences like "The deck's own record
+// against Amethyst/Ruby decks is 59.1%" are dropped, and so are Red/Purple entries in a deck's matchups.
+const RP = String.raw`(?:amethyst\s*/\s*ruby|ruby\s*/\s*amethyst|red\s*/\s*purple|purple\s*/\s*red)`;
+const RP_RE = new RegExp(RP, 'i');
+const RP_COMPARE_RE = new RegExp(`\\b(?:against|vs\\.?|versus|into|matchup)\\b[^.;]*${RP}`, 'i');
 const URL_RE = /\s*:?\s*\bhttps?:\/\/\S+/gi;
 
 function scrubSentence(t) {
@@ -34,7 +39,7 @@ function scrubSentence(t) {
 }
 
 function scrubSites(text) {
-  if (typeof text !== 'string' || !(SITE_RE.test(text) || /https?:\/\//i.test(text))) return text;
+  if (typeof text !== 'string' || !(SITE_RE.test(text) || RP_COMPARE_RE.test(text) || /https?:\/\//i.test(text))) return text;
   let capNext = true;
   const parts = [];
   for (const raw of text.split(/(?<=[.!?;])\s+/)) {
@@ -42,6 +47,7 @@ function scrubSites(text) {
     capNext = /[.!?]$/.test(raw);
     // A sentence that points at a site's page ("Dreamborn Trending #9: https://...") has nothing left to say.
     if (/https?:\/\//i.test(raw) && SITE_RE.test(raw.replace(URL_RE, ''))) continue;
+    if (RP_COMPARE_RE.test(raw)) continue;
     const before = raw.replace(URL_RE, '').trim();
     let t = scrubSentence(before)
       .replace(/\s{2,}/g, ' ').replace(/\s+([,.;:!?)])/g, '$1').replace(/\(\s*\)/g, '').replace(/^[\s,;:·-]+/, '').trim();
@@ -140,7 +146,7 @@ function cleanDeck(d) {
       tips: strList(s.tips),
       politics: str(s.politics),
       matchups: (Array.isArray(s.matchups) ? s.matchups : [])
-        .filter((m) => m && str(m.vs))
+        .filter((m) => m && str(m.vs) && !RP_RE.test(str(m.vs)))
         .map((m) => ({ vs: str(m.vs), outlook: str(m.outlook).toLowerCase(), note: str(m.note), winRate: num(m.winRate), games: num(m.games) })),
     },
     // Coconut decks only: the [Coconut] leader card (see coconut.js).
@@ -330,6 +336,32 @@ function deckForDuelsName(name) {
   return byArchetype.length === 1 ? byArchetype[0] : null;
 }
 
+// The best meta deck in one line under Meta Deck Standings: its online win rate, and the best and worst
+// decks into it. Numbers come from duelsInk.topDeck (see META-DECKS.md); the deck shown is always the
+// #1 deck in the standings, so the line only appears when topDeck describes that deck.
+function topDeckLine() {
+  const td = meta.duelsInk?.topDeck;
+  const top = meta.shared[0];
+  if (!td || typeof td !== 'object' || !top) return null;
+  const named = deckForDuelsName(td.deck) || deckForDuelsName(td.name);
+  if (named && named !== top) return null;
+  const best = Array.isArray(td.bestInto) ? td.bestInto[0] : null;
+  const worst = Array.isArray(td.worstInto) ? td.worstInto[0] : null;
+  const wr = num(td.winRate);
+  if (wr === null && !best && !worst) return null;
+  const line = el('p', { className: 'top-line', title: str(td.note) });
+  line.append(inkDots(top.inks), el('a', { href: deckLink(top, false) }, el('b', { textContent: top.name })));
+  if (wr !== null) line.append(` wins ${pct(wr)}${num(td.games) !== null ? ` of ${count(num(td.games))} games` : ''}`);
+  const into = (x, word) => {
+    if (!x || !str(x.name) || num(x.winRate) === null) return;
+    const d = deckForDuelsName(x.name);
+    line.append(` · ${word} into it: `, d ? el('a', { href: deckLink(d, false), textContent: str(x.name) }) : str(x.name), ` ${pct(num(x.winRate))}`);
+  };
+  into(best, 'best');
+  into(worst, 'worst');
+  return line;
+}
+
 const shortGames = (v) => (v >= 1e6 ? `${(v / 1e6).toFixed(2).replace(/\.?0+$/, '')}M` : v >= 1e4 ? `${Math.round(v / 1e3)}K` : count(v));
 
 // "Core BO1 · Set 14 season · 1,510,461 games · 17,805 players · going first wins 57%"
@@ -517,6 +549,7 @@ function standingsEl() {
     moversEl(),
     sortBar,
     el('ol', { className: 'stand-list' }, ...list),
+    topDeckLine(),
     el('p', { className: 'sub table-note', textContent: notes.join(' ') }));
 }
 
