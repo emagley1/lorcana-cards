@@ -343,27 +343,6 @@ function moversEl() {
     ...chips);
 }
 
-// Red/Purple (Amethyst/Ruby) in one line: its own win rate, and the best and worst decks into it.
-function redPurpleLine() {
-  const rp = meta.duelsInk?.redPurple;
-  if (!rp || typeof rp !== 'object') return null;
-  const best = Array.isArray(rp.bestInto) ? rp.bestInto[0] : null;
-  const worst = Array.isArray(rp.worstInto) ? rp.worstInto[0] : null;
-  const pairWr = num(rp.pairWinRate);
-  if (pairWr === null && !best && !worst) return null;
-  const line = el('p', { className: 'rp-line', title: str(rp.note) });
-  line.append(el('span', { className: 'rp-dot', 'aria-hidden': 'true' }), el('b', { textContent: 'Red/Purple' }));
-  if (pairWr !== null) line.append(` wins ${pct(pairWr)}${num(rp.pairGames) !== null ? ` of ${count(num(rp.pairGames))} games` : ''}`);
-  const into = (x, word) => {
-    if (!x || !str(x.name) || num(x.winRate) === null) return;
-    const d = deckForDuelsName(x.name);
-    line.append(` · ${word} into it: `, d ? el('a', { href: deckLink(d, false), textContent: str(x.name) }) : str(x.name), ` ${pct(num(x.winRate))}`);
-  };
-  into(best, 'best');
-  into(worst, 'worst');
-  return line;
-}
-
 function inkPairsEl() {
   const pairs = [...(meta.overview?.inkPairs || [])].sort((a, b) => (b.playRate ?? -1) - (a.playRate ?? -1) || (b.games ?? 0) - (a.games ?? 0));
   if (!pairs.length) return null;
@@ -493,7 +472,6 @@ function standingsEl() {
     moversEl(),
     sortBar,
     el('ol', { className: 'stand-list' }, ...list),
-    redPurpleLine(),
     el('p', { className: 'sub table-note', textContent: notes.join(' ') }));
 }
 
