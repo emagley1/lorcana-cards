@@ -973,3 +973,60 @@ a.mover:hover { background: var(--panel-2); }
 .stand-leader .ink { width: 9px; height: 9px; }
 .stand-leader-label { flex: none; font-size: 9.5px; letter-spacing: .07em; text-transform: uppercase; padding: 0 5px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line); line-height: 15px; }
 .stand-leader-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---- About: a small collapsible footer shared by every tab and deck page ---- */
+.site-about {
+  margin: 8px 24px 0; padding: 16px 0 calc(24px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--line); text-align: center;
+}
+.about-details { max-width: 900px; margin: 0 auto; }
+.about-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 96px; min-height: 44px; padding: 8px 20px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--panel); color: var(--muted);
+  font-family: var(--heading); font-size: 13px; font-weight: 700; letter-spacing: .06em;
+  cursor: pointer; list-style: none; user-select: none; -webkit-user-select: none;
+  touch-action: manipulation; transition: background .2s, color .2s, border-color .2s;
+}
+.about-toggle::-webkit-details-marker { display: none; }
+.about-toggle::marker { content: ""; }
+.about-toggle:hover, .about-details[open] > .about-toggle {
+  color: var(--glow-light); background: var(--panel-2-hover); border-color: var(--gilt-line);
+}
+.about-toggle:focus-visible, .about-panel a:focus-visible {
+  outline: 2px solid var(--glow); outline-offset: 3px;
+}
+.about-chevron { flex: none; transition: transform .2s; }
+.about-details[open] .about-chevron { transform: rotate(180deg); }
+.about-panel {
+  margin-top: 12px; padding: 20px 22px; text-align: left;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .25); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  overflow-wrap: anywhere;
+}
+.about-panel h2 {
+  margin: 0 0 12px; color: var(--glow); font-family: var(--heading);
+  font-size: 13px; letter-spacing: .1em; text-transform: uppercase;
+}
+.about-sources { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; margin: 0; }
+.about-sources dt { color: var(--text); font-weight: 700; font-size: 14px; margin-bottom: 3px; }
+.about-sources dd, .about-updates p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.about-panel a { color: var(--glow); text-decoration: underline; text-underline-offset: 2px; }
+.about-panel a:hover { color: var(--glow-light); }
+.about-updates { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.about-updates h2 { margin-bottom: 6px; }
+.about-updates strong { color: var(--text); }
+@media (max-width: 800px) {
+  .site-about { margin-left: 16px; margin-right: 16px; }
+}
+@media (max-width: 640px) {
+  .about-sources { grid-template-columns: 1fr; gap: 14px; }
+  .about-panel { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-toggle, .about-chevron { transition: none; }
+}
+@media print {
+  .site-about { display: none; }
+}
