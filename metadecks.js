@@ -20,6 +20,11 @@ const meta = { updated: '', notes: '', overview: null, duelsInk: null, shared: [
 // bare site name is dropped.
 const SITE = String.raw`(?:duels\.ink|dreamborn(?:\.ink)?|databorn(?:\.ink)?|inkdecks(?:\.com)?|lorcana-?hunter(?:\.com)?|mushu ?report|tcgplayer(?:\.com)?|tcg ?contender(?:\.com)?|lorcana\.gg|inkborn(?:\.ink)?)`;
 const SITE_RE = new RegExp(`\\b${SITE}`, 'i');
+// Eric also wants no Red/Purple (Amethyst/Ruby) comparisons on the page: sentences like "The deck's own record
+// against Amethyst/Ruby decks is 59.1%" are dropped, and so are Red/Purple entries in a deck's matchups.
+const RP = String.raw`(?:amethyst\s*/\s*ruby|ruby\s*/\s*amethyst|red\s*/\s*purple|purple\s*/\s*red)`;
+const RP_RE = new RegExp(RP, 'i');
+const RP_COMPARE_RE = new RegExp(`\\b(?:against|vs\\.?|versus|into|matchup)\\b[^.;]*${RP}`, 'i');
 const URL_RE = /\s*:?\s*\bhttps?:\/\/\S+/gi;
 
 function scrubSentence(t) {
@@ -34,7 +39,7 @@ function scrubSentence(t) {
 }
 
 function scrubSites(text) {
-  if (typeof text !== 'string' || !(SITE_RE.test(text) || /https?:\/\//i.test(text))) return text;
+  if (typeof text !== 'string' || !(SITE_RE.test(text) || RP_COMPARE_RE.test(text) || /https?:\/\//i.test(text))) return text;
   let capNext = true;
   const parts = [];
   for (const raw of text.split(/(?<=[.!?;])\s+/)) {
@@ -42,6 +47,7 @@ function scrubSites(text) {
     capNext = /[.!?]$/.test(raw);
     // A sentence that points at a site's page ("Dreamborn Trending #9: https://...") has nothing left to say.
     if (/https?:\/\//i.test(raw) && SITE_RE.test(raw.replace(URL_RE, ''))) continue;
+    if (RP_COMPARE_RE.test(raw)) continue;
     const before = raw.replace(URL_RE, '').trim();
     let t = scrubSentence(before)
       .replace(/\s{2,}/g, ' ').replace(/\s+([,.;:!?)])/g, '$1').replace(/\(\s*\)/g, '').replace(/^[\s,;:·-]+/, '').trim();
@@ -140,7 +146,7 @@ function cleanDeck(d) {
       tips: strList(s.tips),
       politics: str(s.politics),
       matchups: (Array.isArray(s.matchups) ? s.matchups : [])
-        .filter((m) => m && str(m.vs))
+        .filter((m) => m && str(m.vs) && !RP_RE.test(str(m.vs)))
         .map((m) => ({ vs: str(m.vs), outlook: str(m.outlook).toLowerCase(), note: str(m.note), winRate: num(m.winRate), games: num(m.games) })),
     },
     // Coconut decks only: the [Coconut] leader card (see coconut.js).
