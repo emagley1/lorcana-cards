@@ -154,7 +154,7 @@ Reply with ONLY a JSON object, no other text and no code fences, in exactly this
 }
 
 Rules:
-- Don't name or link the sites you gathered data from (duels.ink, Dreamborn, Inkdecks,
+- Apart from each deck's "source" link, don't name or link the sites you gathered data from (duels.ink, Dreamborn, Inkdecks,
   Lorcanahunter and so on) in any text the page shows: summaries, strategy, notes, author,
   trends. Write "online stats" or "community decks" instead, and leave out site rankings like
   "Popular #2". The site also strips these at load, but clean text reads better.

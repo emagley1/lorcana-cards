@@ -269,7 +269,7 @@ Rules:
   numbers (54.3, not "54.3%"); "winRateChange" and "playRateChange" are the change in percentage
   points since the previous period (negative when falling). "trends" are short, plain sentences
   about what is rising, falling or over-performing. Leave out any stat duels.ink doesn't show.
-- Don't name or link the sites you gathered data from (duels.ink, Dreamborn, Inkdecks,
+- Apart from each deck's "source" link, don't name or link the sites you gathered data from (duels.ink, Dreamborn, Inkdecks,
   Lorcanahunter and so on) in any text the page shows: summaries, strategy, notes, author,
   trends. Write "online stats" or "community decks" instead, and leave out site rankings like
   "Popular #2". The site also strips these at load, but clean text reads better.
