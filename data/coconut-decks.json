@@ -1,7 +1,7 @@
 {
   "version": 1,
   "format": "Coconut",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "notes": "",
   "leaders": [
     {
@@ -10,26 +10,26 @@
       "ability": "Whenever you play a Super character, they gain Rush this turn and you may exert chosen opposing character with less strength than them.",
       "decks": 16,
       "playRate": 6.7,
-      "winRate": 31.5,
-      "games": 464
+      "winRate": 31.8,
+      "games": 469
     },
     {
       "name": "Aladdin & Genie - Mischievous Pals",
       "ink": "Amethyst",
       "ability": "During your turn, whenever you draw a card, if it's the third card you drew this turn, gain 1 lore. If you have a character named Aladdin and a character named Genie in play, gain 2 lore instead.",
       "decks": 8,
-      "playRate": 6.3,
+      "playRate": 6.2,
       "winRate": 47.6,
-      "games": 431
+      "games": 433
     },
     {
       "name": "Nick Wilde - Wily Fox",
       "ink": "Sapphire",
       "ability": "You can have up to 4 copies of an item card named Pawpsicle in your deck. Once during your turn, you may banish 4 of your items. If you do, gain 4 lore.",
       "decks": 20,
-      "playRate": 5.9,
-      "winRate": 36,
-      "games": 408
+      "playRate": 6,
+      "winRate": 35.5,
+      "games": 420
     },
     {
       "name": "Ariel - Spectacular Singer",
@@ -37,17 +37,17 @@
       "ability": "Whenever a Princess character of yours sings a song, gain lore equal to her lore.",
       "decks": 14,
       "playRate": 5.3,
-      "winRate": 15.2,
-      "games": 362
+      "winRate": 15.3,
+      "games": 367
     },
     {
       "name": "Stitch - Rock Star",
       "ink": "Amber",
       "ability": "Once during your turn, you may play a character with cost 2 or less for free. If that character was named Lilo or Stitch, chosen character gets +1 lore this turn.",
       "decks": 16,
-      "playRate": 4.7,
-      "winRate": 22.8,
-      "games": 320
+      "playRate": 4.6,
+      "winRate": 22.6,
+      "games": 323
     },
     {
       "name": "Tinker Bell - Giant Fairy",
@@ -56,14 +56,14 @@
       "decks": 13,
       "playRate": 4.6,
       "winRate": 18.1,
-      "games": 315
+      "games": 320
     },
     {
       "name": "Moana - Curious Explorer",
       "ink": "Sapphire",
       "ability": "During your turn, if you have a Moana, Heihei, or Pua character in play, you may ink an additional card.",
       "decks": 9,
-      "playRate": 4.5,
+      "playRate": 4.4,
       "winRate": 36.5,
       "games": 307
     },
@@ -73,8 +73,8 @@
       "ability": "You pay 1 ink less to use Boost abilities and to play characters or locations with Boost.",
       "decks": 19,
       "playRate": 4.1,
-      "winRate": 23.8,
-      "games": 281
+      "winRate": 24.1,
+      "games": 286
     },
     {
       "name": "Ursula - Deceiver of All",
@@ -91,15 +91,15 @@
       "ability": "Whenever one of your characters is banished, you may put that card from your discard under one of your items named The Black Cauldron faceup.",
       "decks": 5,
       "playRate": 3.9,
-      "winRate": 23.7,
-      "games": 266
+      "winRate": 23.8,
+      "games": 269
     },
     {
       "name": "Woody & Buzz Lightyear - Best Buddies",
       "ink": "Amber",
       "ability": "Once during your turn, you may pay 1 ink less for the next Toy character you play this turn. If you do and you have a character named Woody and a character named Buzz Lightyear in play, draw a card.",
       "decks": 9,
-      "playRate": 3.8,
+      "playRate": 3.7,
       "winRate": 34.5,
       "games": 261
     },
@@ -109,8 +109,8 @@
       "ability": "During your turn, whenever an opposing character is banished in a challenge, gain 1 lore. If they were a Villain character, gain 3 lore instead.",
       "decks": 9,
       "playRate": 3.6,
-      "winRate": 22.5,
-      "games": 249
+      "winRate": 23.2,
+      "games": 254
     },
     {
       "name": "The Vine - Towering Stalk",
@@ -118,8 +118,17 @@
       "ability": "Once during your turn, for each Floodborn character you have in play, you may pay 1 ink less for the next Floodborn character you play this turn.",
       "decks": 11,
       "playRate": 3.6,
-      "winRate": 27.1,
-      "games": 247
+      "winRate": 27.4,
+      "games": 248
+    },
+    {
+      "name": "Winnie the Pooh - Hunny Wizard",
+      "ink": "Amethyst",
+      "ability": "Whenever you play a character without an ability, you may pay 1 ink to draw a card.",
+      "decks": 12,
+      "playRate": 3.3,
+      "winRate": 26.7,
+      "games": 232
     },
     {
       "name": "Mufasa - Ruler of Pride Rock",
@@ -131,38 +140,29 @@
       "games": 228
     },
     {
-      "name": "Winnie the Pooh - Hunny Wizard",
-      "ink": "Amethyst",
-      "ability": "Whenever you play a character without an ability, you may pay 1 ink to draw a card.",
-      "decks": 12,
-      "playRate": 3.2,
-      "winRate": 27.1,
-      "games": 218
-    },
-    {
       "name": "Sisu - Emboldened Warrior",
       "ink": "Ruby",
       "ability": "All characters with more strength than each opposing character can quest the turn they're played.",
       "decks": 9,
-      "playRate": 3.1,
-      "winRate": 44.8,
-      "games": 210
+      "playRate": 3,
+      "winRate": 44.5,
+      "games": 211
     },
     {
       "name": "Belle & Beast - Certain as the Sun",
       "ink": "Ruby",
       "ability": "Whenever one of your characters with cost 5 or more readies, draw a card.",
       "decks": 5,
-      "playRate": 2.7,
-      "winRate": 23.9,
-      "games": 188
+      "playRate": 2.8,
+      "winRate": 24,
+      "games": 192
     },
     {
       "name": "John Silver - Greedy Treasure Seeker",
       "ink": "Steel",
       "ability": "Once during your turn, whenever a character quests while at a location, you may discard your hand. If you do, draw cards equal to that character's lore.",
       "decks": 12,
-      "playRate": 2.6,
+      "playRate": 2.5,
       "winRate": 20.9,
       "games": 177
     },
@@ -172,8 +172,8 @@
       "ability": "At the start of your first turn, you may play an item card named Robin's Bow from your collection for free. Whenever you play a character named Robin Hood, deal 1 damage to chosen opposing character or location.",
       "decks": 12,
       "playRate": 2.5,
-      "winRate": 23.4,
-      "games": 175
+      "winRate": 23.7,
+      "games": 177
     },
     {
       "name": "Mickey Mouse - Brave Little Tailor",
@@ -181,17 +181,8 @@
       "ability": "Mickey Mouse character cards in your hand, deck, and discard gain Shift 2 ink.",
       "decks": 12,
       "playRate": 2.5,
-      "winRate": 27.3,
-      "games": 172
-    },
-    {
-      "name": "Maui - Half-Shark",
-      "ink": "Ruby",
-      "ability": "During your turn, you pay 1 ink less for the first action with cost 4 or more you play.",
-      "decks": 4,
-      "playRate": 2.4,
-      "winRate": 21.3,
-      "games": 164
+      "winRate": 27.7,
+      "games": 173
     },
     {
       "name": "Snow White - Merry as the Morning",
@@ -199,8 +190,17 @@
       "ability": "Once per game during your turn, you may reveal your hand. If you have a Snow White and 7 or more Seven Dwarfs character cards with different names among the cards in your hand, in your discard, and in play, this [Coconut] gains \"Your characters get +2 lore.\"",
       "decks": 14,
       "playRate": 2.4,
-      "winRate": 20.9,
-      "games": 163
+      "winRate": 20.2,
+      "games": 168
+    },
+    {
+      "name": "Maui - Half-Shark",
+      "ink": "Ruby",
+      "ability": "During your turn, you pay 1 ink less for the first action with cost 4 or more you play.",
+      "decks": 4,
+      "playRate": 2.4,
+      "winRate": 21.7,
+      "games": 166
     },
     {
       "name": "The Madrigal Family - Every Generation",
@@ -217,17 +217,17 @@
       "ability": "You may use the exert abilities of your characters the turn they're played.",
       "decks": 8,
       "playRate": 2.3,
-      "winRate": 30.1,
-      "games": 156
+      "winRate": 30.4,
+      "games": 158
     },
     {
       "name": "Merida - Wisp Conjurer",
       "ink": "Amethyst",
       "ability": "Once during your turn, you may have the next character you play this turn enter play exerted. Whenever a character of yours enters play exerted, you may pay 1 ink to gain 1 lore.",
-      "decks": 5,
+      "decks": 6,
       "playRate": 2,
-      "winRate": 32.6,
-      "games": 138
+      "winRate": 32.4,
+      "games": 139
     },
     {
       "name": "Peter Pan & Tinker Bell - Fast Friends",
@@ -252,8 +252,8 @@
       "ink": "Emerald",
       "ability": "Whenever you play an action, if it's the second action you played this turn, chosen opposing character gains Reckless and can't challenge your characters or locations until the start of your next turn.",
       "playRate": 1.6,
-      "winRate": 30.8,
-      "games": 107
+      "winRate": 30.3,
+      "games": 109
     },
     {
       "name": "Judy Hopps - Uncovering Clues",
@@ -270,8 +270,8 @@
       "ability": "If a player would put a facedown card from under a character or location into their discard, they may put it into their hand instead.",
       "decks": 2,
       "playRate": 0.9,
-      "winRate": 39.3,
-      "games": 61
+      "winRate": 37.5,
+      "games": 64
     },
     {
       "name": "Pocahontas - Peacekeeper",
@@ -279,8 +279,8 @@
       "ability": "At the end of your turn, if none of your characters challenged this turn and 1 or more quested this turn, chosen opposing character gains Adventurous until the start of your next turn and you gain 1 lore. (They can't challenge and must quest each turn if able.)",
       "decks": 7,
       "playRate": 0.7,
-      "winRate": 27.1,
-      "games": 48
+      "winRate": 26.5,
+      "games": 49
     }
   ],
   "inkCombos": [
@@ -290,9 +290,9 @@
         "Emerald",
         "Steel"
       ],
-      "playRate": 9.74,
-      "winRate": 27.01,
-      "games": 670
+      "playRate": 9.75,
+      "winRate": 27.1,
+      "games": 679
     },
     {
       "inks": [
@@ -300,9 +300,9 @@
         "Ruby",
         "Steel"
       ],
-      "playRate": 8.17,
-      "winRate": 28.83,
-      "games": 562
+      "playRate": 8.14,
+      "winRate": 29.1,
+      "games": 567
     },
     {
       "inks": [
@@ -310,9 +310,9 @@
         "Emerald",
         "Ruby"
       ],
-      "playRate": 7.89,
-      "winRate": 32.41,
-      "games": 543
+      "playRate": 7.81,
+      "winRate": 32.35,
+      "games": 544
     },
     {
       "inks": [
@@ -320,9 +320,9 @@
         "Ruby",
         "Sapphire"
       ],
-      "playRate": 6.98,
-      "winRate": 35.83,
-      "games": 480
+      "playRate": 7.04,
+      "winRate": 35.51,
+      "games": 490
     },
     {
       "inks": [
@@ -330,9 +330,9 @@
         "Ruby",
         "Sapphire"
       ],
-      "playRate": 6.21,
-      "winRate": 37.24,
-      "games": 427
+      "playRate": 6.23,
+      "winRate": 36.64,
+      "games": 434
     },
     {
       "inks": [
@@ -340,7 +340,7 @@
         "Amethyst",
         "Sapphire"
       ],
-      "playRate": 6.21,
+      "playRate": 6.13,
       "winRate": 26.7,
       "games": 427
     },
@@ -350,9 +350,9 @@
         "Sapphire",
         "Steel"
       ],
-      "playRate": 5.45,
-      "winRate": 20.8,
-      "games": 375
+      "playRate": 5.46,
+      "winRate": 21.32,
+      "games": 380
     },
     {
       "inks": [
@@ -360,9 +360,9 @@
         "Emerald",
         "Ruby"
       ],
-      "playRate": 5.15,
-      "winRate": 30.23,
-      "games": 354
+      "playRate": 5.11,
+      "winRate": 30.34,
+      "games": 356
     },
     {
       "inks": [
@@ -370,9 +370,9 @@
         "Amethyst",
         "Steel"
       ],
-      "playRate": 5.06,
-      "winRate": 19.54,
-      "games": 348
+      "playRate": 5.1,
+      "winRate": 19.15,
+      "games": 355
     },
     {
       "inks": [
@@ -380,9 +380,9 @@
         "Emerald",
         "Sapphire"
       ],
-      "playRate": 4.97,
-      "winRate": 33.33,
-      "games": 342
+      "playRate": 5.0,
+      "winRate": 33.62,
+      "games": 348
     },
     {
       "inks": [
@@ -390,9 +390,9 @@
         "Amethyst",
         "Emerald"
       ],
-      "playRate": 4.87,
-      "winRate": 33.13,
-      "games": 335
+      "playRate": 4.88,
+      "winRate": 32.65,
+      "games": 340
     },
     {
       "inks": [
@@ -400,7 +400,7 @@
         "Ruby",
         "Sapphire"
       ],
-      "playRate": 4.84,
+      "playRate": 4.78,
       "winRate": 28.83,
       "games": 333
     },
@@ -410,9 +410,9 @@
         "Ruby",
         "Steel"
       ],
-      "playRate": 4.23,
-      "winRate": 23.02,
-      "games": 291
+      "playRate": 4.22,
+      "winRate": 22.79,
+      "games": 294
     },
     {
       "inks": [
@@ -420,19 +420,9 @@
         "Ruby",
         "Steel"
       ],
-      "playRate": 3.98,
-      "winRate": 21.17,
-      "games": 274
-    },
-    {
-      "inks": [
-        "Amber",
-        "Emerald",
-        "Steel"
-      ],
-      "playRate": 3.47,
-      "winRate": 19.67,
-      "games": 239
+      "playRate": 4.01,
+      "winRate": 21.51,
+      "games": 279
     },
     {
       "inks": [
@@ -440,9 +430,19 @@
         "Sapphire",
         "Steel"
       ],
-      "playRate": 3.42,
-      "winRate": 21.7,
-      "games": 235
+      "playRate": 3.45,
+      "winRate": 22.08,
+      "games": 240
+    },
+    {
+      "inks": [
+        "Amber",
+        "Emerald",
+        "Steel"
+      ],
+      "playRate": 3.45,
+      "winRate": 19.58,
+      "games": 240
     },
     {
       "inks": [
@@ -450,7 +450,7 @@
         "Sapphire",
         "Steel"
       ],
-      "playRate": 3.13,
+      "playRate": 3.09,
       "winRate": 17.21,
       "games": 215
     },
@@ -460,7 +460,7 @@
         "Sapphire",
         "Steel"
       ],
-      "playRate": 2.4,
+      "playRate": 2.37,
       "winRate": 22.42,
       "games": 165
     },
@@ -471,8 +471,8 @@
         "Sapphire"
       ],
       "playRate": 1.72,
-      "winRate": 16.1,
-      "games": 118
+      "winRate": 15.83,
+      "games": 120
     },
     {
       "inks": [
@@ -480,9 +480,9 @@
         "Amethyst",
         "Ruby"
       ],
-      "playRate": 1.69,
-      "winRate": 25.86,
-      "games": 116
+      "playRate": 1.71,
+      "winRate": 26.05,
+      "games": 119
     }
   ],
   "decks": [
@@ -507,11 +507,11 @@
       "summary": "A draw-engine deck built on the best-winning Coconut leader in online stats (47.6% all-time). It chains cheap draw songs and cantrips so the leader pays lore on the third card drawn each turn, then closes with Jafar - Striking Illusionist and big finishers.",
       "stats": {
         "winRate": 47.6,
-        "playRate": 6.3,
+        "playRate": 6.2,
         "metaShare": 2.6,
-        "games": 431,
+        "games": 433,
         "winRateChange": 2.4,
-        "playRateChange": -5.1,
+        "playRateChange": -4.8,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -613,11 +613,11 @@
       "author": "purpledtentacle",
       "summary": "A strength-matters midrange deck. Sisu - Emboldened Warrior grows with the cards in opponents' hands, Support characters and strength pumps push your board past everyone else's, and the leader lets those bigger characters quest the turn they arrive.",
       "stats": {
-        "winRate": 44.8,
-        "playRate": 3.1,
+        "winRate": 44.5,
+        "playRate": 3,
         "metaShare": 3,
-        "games": 210,
-        "winRateChange": 5.2,
+        "games": 211,
+        "winRateChange": 9.3,
         "playRateChange": -2,
         "source": "duels.ink (leader)"
       },
@@ -721,11 +721,11 @@
       "summary": "A location deck with extra inking. With a Moana, Heihei or Pua in play the leader lets you ink an extra card each turn, and Moana - Curious Explorer can ink from the discard, fueling a board of lore locations.",
       "stats": {
         "winRate": 36.5,
-        "playRate": 4.5,
+        "playRate": 4.4,
         "metaShare": 3,
         "games": 307,
-        "winRateChange": 8.3,
-        "playRateChange": 0,
+        "winRateChange": 3.9,
+        "playRateChange": -0.4,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -829,12 +829,12 @@
       "author": "xXJel1yfishXx",
       "summary": "An item combo deck. It floods the board with cheap items, including 4 Pawpsicles, draws off playing them, and cashes in 4 items at a time for 4 lore with the Nick Wilde leader.",
       "stats": {
-        "winRate": 36,
-        "playRate": 5.9,
+        "winRate": 35.5,
+        "playRate": 6,
         "metaShare": 6.6,
-        "games": 408,
-        "winRateChange": -3.1,
-        "playRateChange": 0.5,
+        "games": 420,
+        "winRateChange": -4.3,
+        "playRateChange": 1.1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -937,11 +937,11 @@
       "summary": "A popular community Pixar Toy midrange list. The leader discounts Toy characters and draws when Woody and Buzz are both in play, and the 4 copies of Woody & Buzz Lightyear - Best Buddies refill your hand and play cheap cards for free.",
       "stats": {
         "winRate": 34.5,
-        "playRate": 3.8,
+        "playRate": 3.7,
         "metaShare": 3,
         "games": 261,
-        "winRateChange": 6.3,
-        "playRateChange": 0,
+        "winRateChange": 8.7,
+        "playRateChange": -0.4,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1041,14 +1041,14 @@
       "trend": "up",
       "source": "https://duels.ink/decks/01a28abb-89dc-7eb8-ba7f-bc85e3e2374f",
       "author": "poison mince pie",
-      "summary": "A Boost ramp deck whose leader accounts for 0.9% of seats all-time and 6.3% in the last 7 days. It stacks facedown cards under Boost characters, ramps ink, and the leader lets cards that would leave from under a character go to hand instead of the discard.",
+      "summary": "A Boost ramp deck whose leader accounts for 0.9% of seats all-time and 5.8% in the last 7 days. It stacks facedown cards under Boost characters, ramps ink, and the leader lets cards that would leave from under a character go to hand instead of the discard.",
       "stats": {
-        "winRate": 39.3,
+        "winRate": 37.5,
         "playRate": 0.9,
         "metaShare": 0.7,
-        "games": 61,
+        "games": 64,
         "winRateChange": 0,
-        "playRateChange": 3.9,
+        "playRateChange": 4,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1067,7 +1067,7 @@
           "Put cards under Boost characters early so their payoffs turn on.",
           "Use the leader to recover facedown cards that would otherwise be discarded.",
           "Ramp toward Mufasa - Ruler of Pride Rock for repeated inkwell untaps.",
-          "Small sample: Scrooge has only 61 all-time games in the online stats, so treat its 39.3% win rate with caution."
+          "Small sample: Scrooge has only 64 all-time games in the online stats, so treat its 37.5% win rate with caution."
         ]
       },
       "cards": [
@@ -1152,11 +1152,11 @@
       "author": "SnakeChips",
       "summary": "The most-played leader in online stats, built as a Super-character challenge deck. Every Super you play gains Rush and can exert a weaker opposing character, so the deck pressures the table through challenges.",
       "stats": {
-        "winRate": 31.5,
+        "winRate": 31.8,
         "playRate": 6.7,
         "metaShare": 5.3,
-        "games": 464,
-        "winRateChange": 1.4,
+        "games": 469,
+        "winRateChange": 4.3,
         "playRateChange": -1.2,
         "source": "duels.ink (leader)"
       },
@@ -1259,12 +1259,12 @@
       "author": "AcexSpades",
       "summary": "An Evasive value deck. The Dumbo leader lets your characters use their exert abilities the turn they are played, and Dumbo - Ninth Wonder of the Universe gives your other Evasive characters an exert ability that draws a card and gains 1 lore.",
       "stats": {
-        "winRate": 30.1,
+        "winRate": 30.4,
         "playRate": 2.3,
         "metaShare": 2.6,
-        "games": 156,
-        "winRateChange": 19.9,
-        "playRateChange": -1.2,
+        "games": 158,
+        "winRateChange": 19.6,
+        "playRateChange": -1.1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1365,12 +1365,12 @@
       "author": "Rachel Carter Quests",
       "summary": "A Mickey Mouse and Bodyguard midrange deck. The leader gives Mickey Mouse cards Shift 2, and 4 copies of Mickey Mouse - Brave Little Tailor quest for 4 lore behind a wall of Bodyguards.",
       "stats": {
-        "winRate": 27.3,
+        "winRate": 27.7,
         "playRate": 2.5,
-        "metaShare": 4,
-        "games": 172,
-        "winRateChange": -8.3,
-        "playRateChange": -0.9,
+        "metaShare": 3.9,
+        "games": 173,
+        "winRateChange": -5,
+        "playRateChange": -0.8,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1452,6 +1452,113 @@
       ]
     },
     {
+      "name": "Vine Floodborns",
+      "coconut": {
+        "name": "The Vine - Towering Stalk",
+        "ink": "Steel",
+        "ability": "Once during your turn, for each Floodborn character you have in play, you may pay 1 ink less for the next Floodborn character you play this turn.",
+        "extraCopies": []
+      },
+      "inks": [
+        "Amethyst",
+        "Emerald",
+        "Steel"
+      ],
+      "archetype": "Midrange",
+      "tier": 2,
+      "trend": "steady",
+      "source": "https://dreamborn.ink/decks/79kalniM0EsFqb2IsA48",
+      "author": "xDerDobbyx",
+      "summary": "A Floodborn shift deck. The leader discounts your next Floodborn for each Floodborn you already have in play, and the list chains Shift Floodborns into big bodies like The Vine - Towering Stalk itself.",
+      "stats": {
+        "winRate": 27.4,
+        "playRate": 3.6,
+        "metaShare": 3.6,
+        "games": 248,
+        "winRateChange": 0.1,
+        "playRateChange": 0.3,
+        "source": "duels.ink (leader)"
+      },
+      "strategy": {
+        "gamePlan": "The leader: once during your turn, for each Floodborn character you have in play, you may pay 1 less for the next Floodborn character you play this turn. Early Floodborns such as Pete - Created by the Vine, Heihei - Created by the Vine and Blue Fairy - Rewarding Good Deeds set up the discount.\n\nFloodborn payoffs reward playing more of them: Hera - Created by the Vine gains 1 lore, Mulan - Created by the Vine can banish an item, Chief Bogo - Respected Officer deals 1 damage to each opposing character, and Blue Fairy draws a card. Aladdin - Created by the Vine filters your hand when Floodborns quest.\n\nThe Morphs let Shift characters land on them. The top end includes The Vine - Towering Stalk (4 copies, Shift 7), which gives your other exerted Floodborns Bodyguard, plus Milo Thatch - King of Atlantis, who returns all opposing characters to hand when banished. Board damage from Windstorm, Grab Your Sword and Malicious, Mean, and Scary sets up Pack Tactics and To Wither a Flower.",
+        "mulligan": "Keep cheap Floodborns and a Morph, plus Friends on the Other Side. Send back The Vine - Towering Stalk and other 7+ cost cards.",
+        "politics": "A growing Floodborn board draws attention. Bodyguard from The Vine protects your questers. Use board-wide damage when several opponents have small characters, not just one.",
+        "keyCards": [
+          "The Vine - Towering Stalk",
+          "Hera - Created by the Vine",
+          "Chief Bogo - Respected Officer",
+          "Blue Fairy - Rewarding Good Deeds",
+          "Milo Thatch - King of Atlantis",
+          "Morph - Space Goo"
+        ],
+        "tips": [
+          "Build a few Floodborns before playing the expensive ones to maximize the discount.",
+          "Use the leader's discount once per turn on your biggest Floodborn.",
+          "Shift onto Morphs when you lack the named base character.",
+          "Follow board-wide damage with Pack Tactics for lore."
+        ]
+      },
+      "cards": [
+        "1 Pete - Created by the Vine",
+        "1 Heihei - Created by the Vine",
+        "1 Hera - Created by the Vine",
+        "1 Luisa Madrigal - Confident Climber",
+        "1 Webby Vanderquack - Junior Prospector",
+        "1 Donald Duck - Perfect Gentleman",
+        "1 Clarabelle - Light on Her Hooves",
+        "1 Mother Gothel - Unwavering Schemer",
+        "1 Diablo - Devoted Herald",
+        "1 Prince Phillip - Vanquisher of Foes",
+        "1 Aladdin - Created by the Vine",
+        "1 Mulan - Created by the Vine",
+        "4 The Vine - Towering Stalk",
+        "1 Tinker Bell - Giant Fairy",
+        "1 Robin Hood - Champion of Sherwood",
+        "1 Scar - Created by the Vine",
+        "1 Simba - Son of Mufasa",
+        "1 Beast - Tragic Hero",
+        "1 Cinderella - Stouthearted",
+        "1 Pete - Space Pirate",
+        "1 Source of the Vine",
+        "1 Junior Woodchuck Guidebook",
+        "1 Snow Fort",
+        "1 Retro Evolution Device",
+        "1 Signed Contract",
+        "1 Ring of Stones - Taken by the Vine",
+        "1 Colors of the Wind",
+        "1 Friends on the Other Side",
+        "1 To Wither a Flower",
+        "1 Malicious, Mean, and Scary",
+        "1 Bibbidi Bobbidi Boo",
+        "1 A Whole New World",
+        "1 Grab Your Sword",
+        "1 Pack Tactics",
+        "1 Windstorm",
+        "1 Morph - Little Imitator",
+        "1 Morph - Space Goo",
+        "1 Blue Fairy - Rewarding Good Deeds",
+        "1 Chief Bogo - Respected Officer",
+        "1 Protective Aura",
+        "1 Fred - Giant-Sized",
+        "1 Pete - Games Referee",
+        "1 Merida - Gifted Archer",
+        "1 Mrs. Incredible - Created by the Vine",
+        "1 John Silver - Stern Captain",
+        "1 Belle - Accomplished Mystic",
+        "1 Maleficent & Diablo - Evil Incarnate",
+        "1 Diablo - Obedient Raven",
+        "1 Milo Thatch - King of Atlantis",
+        "1 Arthur - King Victorious",
+        "1 Aladdin - Brave Rescuer",
+        "1 Simba - Future King",
+        "1 Alma Madrigal - Keeper of the Flame",
+        "1 Tinker Bell - Tiny Tactician",
+        "1 Jafar - Striking Illusionist",
+        "1 Jafar - Dreadnought",
+        "1 Kuzco - Impulsive Llama"
+      ]
+    },
+    {
       "name": "Coconut Mall",
       "coconut": {
         "name": "Mufasa - Ruler of Pride Rock",
@@ -1475,8 +1582,8 @@
         "playRate": 3.3,
         "metaShare": 5.3,
         "games": 228,
-        "winRateChange": 9,
-        "playRateChange": 1.2,
+        "winRateChange": 9.6,
+        "playRateChange": 1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1564,113 +1671,6 @@
       ]
     },
     {
-      "name": "Vine Floodborns",
-      "coconut": {
-        "name": "The Vine - Towering Stalk",
-        "ink": "Steel",
-        "ability": "Once during your turn, for each Floodborn character you have in play, you may pay 1 ink less for the next Floodborn character you play this turn.",
-        "extraCopies": []
-      },
-      "inks": [
-        "Amethyst",
-        "Emerald",
-        "Steel"
-      ],
-      "archetype": "Midrange",
-      "tier": 2,
-      "trend": "steady",
-      "source": "https://dreamborn.ink/decks/79kalniM0EsFqb2IsA48",
-      "author": "xDerDobbyx",
-      "summary": "A Floodborn shift deck. The leader discounts your next Floodborn for each Floodborn you already have in play, and the list chains Shift Floodborns into big bodies like The Vine - Towering Stalk itself.",
-      "stats": {
-        "winRate": 27.1,
-        "playRate": 3.6,
-        "metaShare": 3.6,
-        "games": 247,
-        "winRateChange": -1.1,
-        "playRateChange": 0.3,
-        "source": "duels.ink (leader)"
-      },
-      "strategy": {
-        "gamePlan": "The leader: once during your turn, for each Floodborn character you have in play, you may pay 1 less for the next Floodborn character you play this turn. Early Floodborns such as Pete - Created by the Vine, Heihei - Created by the Vine and Blue Fairy - Rewarding Good Deeds set up the discount.\n\nFloodborn payoffs reward playing more of them: Hera - Created by the Vine gains 1 lore, Mulan - Created by the Vine can banish an item, Chief Bogo - Respected Officer deals 1 damage to each opposing character, and Blue Fairy draws a card. Aladdin - Created by the Vine filters your hand when Floodborns quest.\n\nThe Morphs let Shift characters land on them. The top end includes The Vine - Towering Stalk (4 copies, Shift 7), which gives your other exerted Floodborns Bodyguard, plus Milo Thatch - King of Atlantis, who returns all opposing characters to hand when banished. Board damage from Windstorm, Grab Your Sword and Malicious, Mean, and Scary sets up Pack Tactics and To Wither a Flower.",
-        "mulligan": "Keep cheap Floodborns and a Morph, plus Friends on the Other Side. Send back The Vine - Towering Stalk and other 7+ cost cards.",
-        "politics": "A growing Floodborn board draws attention. Bodyguard from The Vine protects your questers. Use board-wide damage when several opponents have small characters, not just one.",
-        "keyCards": [
-          "The Vine - Towering Stalk",
-          "Hera - Created by the Vine",
-          "Chief Bogo - Respected Officer",
-          "Blue Fairy - Rewarding Good Deeds",
-          "Milo Thatch - King of Atlantis",
-          "Morph - Space Goo"
-        ],
-        "tips": [
-          "Build a few Floodborns before playing the expensive ones to maximize the discount.",
-          "Use the leader's discount once per turn on your biggest Floodborn.",
-          "Shift onto Morphs when you lack the named base character.",
-          "Follow board-wide damage with Pack Tactics for lore."
-        ]
-      },
-      "cards": [
-        "1 Pete - Created by the Vine",
-        "1 Heihei - Created by the Vine",
-        "1 Hera - Created by the Vine",
-        "1 Luisa Madrigal - Confident Climber",
-        "1 Webby Vanderquack - Junior Prospector",
-        "1 Donald Duck - Perfect Gentleman",
-        "1 Clarabelle - Light on Her Hooves",
-        "1 Mother Gothel - Unwavering Schemer",
-        "1 Diablo - Devoted Herald",
-        "1 Prince Phillip - Vanquisher of Foes",
-        "1 Aladdin - Created by the Vine",
-        "1 Mulan - Created by the Vine",
-        "4 The Vine - Towering Stalk",
-        "1 Tinker Bell - Giant Fairy",
-        "1 Robin Hood - Champion of Sherwood",
-        "1 Scar - Created by the Vine",
-        "1 Simba - Son of Mufasa",
-        "1 Beast - Tragic Hero",
-        "1 Cinderella - Stouthearted",
-        "1 Pete - Space Pirate",
-        "1 Source of the Vine",
-        "1 Junior Woodchuck Guidebook",
-        "1 Snow Fort",
-        "1 Retro Evolution Device",
-        "1 Signed Contract",
-        "1 Ring of Stones - Taken by the Vine",
-        "1 Colors of the Wind",
-        "1 Friends on the Other Side",
-        "1 To Wither a Flower",
-        "1 Malicious, Mean, and Scary",
-        "1 Bibbidi Bobbidi Boo",
-        "1 A Whole New World",
-        "1 Grab Your Sword",
-        "1 Pack Tactics",
-        "1 Windstorm",
-        "1 Morph - Little Imitator",
-        "1 Morph - Space Goo",
-        "1 Blue Fairy - Rewarding Good Deeds",
-        "1 Chief Bogo - Respected Officer",
-        "1 Protective Aura",
-        "1 Fred - Giant-Sized",
-        "1 Pete - Games Referee",
-        "1 Merida - Gifted Archer",
-        "1 Mrs. Incredible - Created by the Vine",
-        "1 John Silver - Stern Captain",
-        "1 Belle - Accomplished Mystic",
-        "1 Maleficent & Diablo - Evil Incarnate",
-        "1 Diablo - Obedient Raven",
-        "1 Milo Thatch - King of Atlantis",
-        "1 Arthur - King Victorious",
-        "1 Aladdin - Brave Rescuer",
-        "1 Simba - Future King",
-        "1 Alma Madrigal - Keeper of the Flame",
-        "1 Tinker Bell - Tiny Tactician",
-        "1 Jafar - Striking Illusionist",
-        "1 Jafar - Dreadnought",
-        "1 Kuzco - Impulsive Llama"
-      ]
-    },
-    {
       "name": "Madrigal Family Healing",
       "coconut": {
         "name": "The Madrigal Family - Every Generation",
@@ -1695,7 +1695,7 @@
         "metaShare": 1,
         "games": 160,
         "winRateChange": -7.2,
-        "playRateChange": 0,
+        "playRateChange": -0.1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -1788,6 +1788,112 @@
       ]
     },
     {
+      "name": "Donald Coconut",
+      "coconut": {
+        "name": "Donald Duck - Fred Honeywell",
+        "ink": "Emerald",
+        "ability": "You pay 1 ink less to use Boost abilities and to play characters or locations with Boost.",
+        "extraCopies": []
+      },
+      "inks": [
+        "Amethyst",
+        "Emerald",
+        "Sapphire"
+      ],
+      "archetype": "Midrange",
+      "tier": 3,
+      "trend": "up",
+      "source": "https://dreamborn.ink/decks/N2nxwQpoJ7ALIfKBl9ob",
+      "author": "Daygoby4723",
+      "summary": "A Boost midrange deck. The Donald leader discounts Boost abilities and Boost characters, and Donald Duck - Fred Honeywell adds an extra card under a character whenever you Boost.",
+      "stats": {
+        "winRate": 24.1,
+        "playRate": 4.1,
+        "metaShare": 6.3,
+        "games": 286,
+        "winRateChange": 11.6,
+        "playRateChange": 1.2,
+        "source": "duels.ink (leader)"
+      },
+      "strategy": {
+        "gamePlan": "The leader: you pay 1 less to use Boost abilities and to play characters or locations with Boost. Donald Duck - Fred Honeywell (4 copies) puts the top card of your deck under a character whenever you use its Boost ability.\n\nThe list is full of Boost characters that reward cards under them: Tamatoa - Seeker of Shine, Kanga - Peaceful Gatherer, Genie - Magical Researcher, Morty Fieldmouse - Tiny Tim, Kristoff - Mining the Ruins and Flynn Rider - Spectral Scoundrel. Pete - Ghost of Christmas Future looks at cards equal to the cards under him when he quests.\n\nAmethyst adds lore and draw through Merlin - Goat, The White Rose - Jewel of the Garden, Gathering Knowledge and Wisdom and Magnificent, Marvelous. Sapphire adds ramp with Sail the Azurite Sea and Tipo - Growing Son, and Lucky Dime turns a big lore character into more lore.",
+        "mulligan": "Keep Donald Duck - Fred Honeywell, cheap Boost characters and ramp (Sail the Azurite Sea, Tipo - Growing Son). Send back Lucky Dime and 7-cost cards.",
+        "politics": "Boost decks build gradually and do not threaten the table early. Lore gains from Merlin and similar cards are steady rather than explosive. Keep an eye on whoever is closest to 25 lore.",
+        "keyCards": [
+          "Donald Duck - Fred Honeywell",
+          "Tamatoa - Seeker of Shine",
+          "Morty Fieldmouse - Tiny Tim",
+          "Pete - Ghost of Christmas Future",
+          "Lucky Dime"
+        ],
+        "tips": [
+          "Use the leader discount on Boost abilities every turn.",
+          "Stack cards under characters that grow with them.",
+          "Donald Duck - Fred Honeywell adds extra cards under boosted characters.",
+          "Ramp early so you can Boost and play threats in the same turn."
+        ]
+      },
+      "cards": [
+        "1 Alice - Well-Read Whisper",
+        "1 Genie - Magical Researcher",
+        "1 Merlin - Completing His Research",
+        "1 Ursula - Whisper of Vanessa",
+        "1 Cheshire Cat - Inexplicable",
+        "1 Goofy - Ghost of Jacob Marley",
+        "1 Flynn Rider - Spectral Scoundrel",
+        "1 Megara - Secret Keeper",
+        "1 Little John - Impermanent Outlaw",
+        "1 Kanga - Peaceful Gatherer",
+        "1 Jiminy Cricket - Ghost of Christmas Past",
+        "1 Pete - Ghost of Christmas Future",
+        "1 Tamatoa - Seeker of Shine",
+        "1 Jasmine - Soothing Princess",
+        "1 Scar - Eerily Prepared",
+        "1 Kristoff - Mining the Ruins",
+        "1 Duckworth - Ghost Butler",
+        "1 Minnie Mouse - Mrs. Cratchit",
+        "4 Donald Duck - Fred Honeywell",
+        "1 Emily Quackfaster - Level-Headed Librarian",
+        "1 Blessed Bagpipes",
+        "1 Roo - Little Helper",
+        "1 Source of the Vine",
+        "1 Bambi - Little Prince",
+        "1 This Is My Family",
+        "1 The White Rose - Jewel of the Garden",
+        "1 Merlin - Goat",
+        "1 Randall Boggs - Scary Smart",
+        "1 Magnificent, Marvelous",
+        "1 Hades - Lord of the Dead",
+        "1 Gathering Knowledge and Wisdom",
+        "1 Arthur - Wizard's Apprentice",
+        "1 Scout Ahead",
+        "1 Madam Mim - Snake",
+        "1 Madam Mim - Purple Dragon",
+        "1 Madam Mim - Rival of Merlin",
+        "1 Madam Mim - Fox",
+        "1 Merlin - Rabbit",
+        "1 Merlin - Crab",
+        "1 Merlin - Profoundly Curious",
+        "1 Diablo - Obedient Raven",
+        "1 Rapunzel - Escaping the Tower",
+        "1 Cursed Merfolk - Ursula's Handiwork",
+        "1 Fred - Mascot by Day",
+        "1 Duchess - Cosmopolitan Cat",
+        "1 Develop Your Brain",
+        "1 Water Has Memory",
+        "1 Pawpsicle",
+        "1 Sail the Azurite Sea",
+        "1 Tipo - Growing Son",
+        "1 Emerald Chromicon",
+        "1 Lucky Dime",
+        "1 Morty Fieldmouse - Tiny Tim",
+        "1 Mickey Mouse - Bob Cratchit",
+        "1 The Horned King - Wicked Ruler",
+        "1 The Horned King - Heartless Devil",
+        "1 Iago - Stompin' Mad"
+      ]
+    },
+    {
       "name": "Belle & Beast",
       "coconut": {
         "name": "Belle & Beast - Certain as the Sun",
@@ -1807,11 +1913,11 @@
       "author": "Comment99",
       "summary": "A big-character midrange deck. The Belle & Beast leader draws a card whenever one of your characters costing 5 or more readies, and the list plays many expensive characters plus ways to ready them.",
       "stats": {
-        "winRate": 23.9,
-        "playRate": 2.7,
-        "metaShare": 1.7,
-        "games": 188,
-        "winRateChange": -2.6,
+        "winRate": 24,
+        "playRate": 2.8,
+        "metaShare": 1.6,
+        "games": 192,
+        "winRateChange": -2.5,
         "playRateChange": 2.1,
         "source": "duels.ink (leader)"
       },
@@ -1894,112 +2000,6 @@
       ]
     },
     {
-      "name": "Donald Coconut",
-      "coconut": {
-        "name": "Donald Duck - Fred Honeywell",
-        "ink": "Emerald",
-        "ability": "You pay 1 ink less to use Boost abilities and to play characters or locations with Boost.",
-        "extraCopies": []
-      },
-      "inks": [
-        "Amethyst",
-        "Emerald",
-        "Sapphire"
-      ],
-      "archetype": "Midrange",
-      "tier": 3,
-      "trend": "up",
-      "source": "https://dreamborn.ink/decks/N2nxwQpoJ7ALIfKBl9ob",
-      "author": "Daygoby4723",
-      "summary": "A Boost midrange deck. The Donald leader discounts Boost abilities and Boost characters, and Donald Duck - Fred Honeywell adds an extra card under a character whenever you Boost.",
-      "stats": {
-        "winRate": 23.8,
-        "playRate": 4.1,
-        "metaShare": 6.3,
-        "games": 281,
-        "winRateChange": 11.6,
-        "playRateChange": 1,
-        "source": "duels.ink (leader)"
-      },
-      "strategy": {
-        "gamePlan": "The leader: you pay 1 less to use Boost abilities and to play characters or locations with Boost. Donald Duck - Fred Honeywell (4 copies) puts the top card of your deck under a character whenever you use its Boost ability.\n\nThe list is full of Boost characters that reward cards under them: Tamatoa - Seeker of Shine, Kanga - Peaceful Gatherer, Genie - Magical Researcher, Morty Fieldmouse - Tiny Tim, Kristoff - Mining the Ruins and Flynn Rider - Spectral Scoundrel. Pete - Ghost of Christmas Future looks at cards equal to the cards under him when he quests.\n\nAmethyst adds lore and draw through Merlin - Goat, The White Rose - Jewel of the Garden, Gathering Knowledge and Wisdom and Magnificent, Marvelous. Sapphire adds ramp with Sail the Azurite Sea and Tipo - Growing Son, and Lucky Dime turns a big lore character into more lore.",
-        "mulligan": "Keep Donald Duck - Fred Honeywell, cheap Boost characters and ramp (Sail the Azurite Sea, Tipo - Growing Son). Send back Lucky Dime and 7-cost cards.",
-        "politics": "Boost decks build gradually and do not threaten the table early. Lore gains from Merlin and similar cards are steady rather than explosive. Keep an eye on whoever is closest to 25 lore.",
-        "keyCards": [
-          "Donald Duck - Fred Honeywell",
-          "Tamatoa - Seeker of Shine",
-          "Morty Fieldmouse - Tiny Tim",
-          "Pete - Ghost of Christmas Future",
-          "Lucky Dime"
-        ],
-        "tips": [
-          "Use the leader discount on Boost abilities every turn.",
-          "Stack cards under characters that grow with them.",
-          "Donald Duck - Fred Honeywell adds extra cards under boosted characters.",
-          "Ramp early so you can Boost and play threats in the same turn."
-        ]
-      },
-      "cards": [
-        "1 Alice - Well-Read Whisper",
-        "1 Genie - Magical Researcher",
-        "1 Merlin - Completing His Research",
-        "1 Ursula - Whisper of Vanessa",
-        "1 Cheshire Cat - Inexplicable",
-        "1 Goofy - Ghost of Jacob Marley",
-        "1 Flynn Rider - Spectral Scoundrel",
-        "1 Megara - Secret Keeper",
-        "1 Little John - Impermanent Outlaw",
-        "1 Kanga - Peaceful Gatherer",
-        "1 Jiminy Cricket - Ghost of Christmas Past",
-        "1 Pete - Ghost of Christmas Future",
-        "1 Tamatoa - Seeker of Shine",
-        "1 Jasmine - Soothing Princess",
-        "1 Scar - Eerily Prepared",
-        "1 Kristoff - Mining the Ruins",
-        "1 Duckworth - Ghost Butler",
-        "1 Minnie Mouse - Mrs. Cratchit",
-        "4 Donald Duck - Fred Honeywell",
-        "1 Emily Quackfaster - Level-Headed Librarian",
-        "1 Blessed Bagpipes",
-        "1 Roo - Little Helper",
-        "1 Source of the Vine",
-        "1 Bambi - Little Prince",
-        "1 This Is My Family",
-        "1 The White Rose - Jewel of the Garden",
-        "1 Merlin - Goat",
-        "1 Randall Boggs - Scary Smart",
-        "1 Magnificent, Marvelous",
-        "1 Hades - Lord of the Dead",
-        "1 Gathering Knowledge and Wisdom",
-        "1 Arthur - Wizard's Apprentice",
-        "1 Scout Ahead",
-        "1 Madam Mim - Snake",
-        "1 Madam Mim - Purple Dragon",
-        "1 Madam Mim - Rival of Merlin",
-        "1 Madam Mim - Fox",
-        "1 Merlin - Rabbit",
-        "1 Merlin - Crab",
-        "1 Merlin - Profoundly Curious",
-        "1 Diablo - Obedient Raven",
-        "1 Rapunzel - Escaping the Tower",
-        "1 Cursed Merfolk - Ursula's Handiwork",
-        "1 Fred - Mascot by Day",
-        "1 Duchess - Cosmopolitan Cat",
-        "1 Develop Your Brain",
-        "1 Water Has Memory",
-        "1 Pawpsicle",
-        "1 Sail the Azurite Sea",
-        "1 Tipo - Growing Son",
-        "1 Emerald Chromicon",
-        "1 Lucky Dime",
-        "1 Morty Fieldmouse - Tiny Tim",
-        "1 Mickey Mouse - Bob Cratchit",
-        "1 The Horned King - Wicked Ruler",
-        "1 The Horned King - Heartless Devil",
-        "1 Iago - Stompin' Mad"
-      ]
-    },
-    {
       "name": "Cauldron Ramp",
       "coconut": {
         "name": "The Black Cauldron",
@@ -2019,12 +2019,12 @@
       "author": "LorcanaWizard",
       "summary": "A popular Coconut community deck. The leader tucks your banished characters under a Black Cauldron, and the Cauldron can later replay them, backed by Sapphire ramp and Amethyst control.",
       "stats": {
-        "winRate": 23.7,
+        "winRate": 23.8,
         "playRate": 3.9,
-        "metaShare": 1.7,
-        "games": 266,
-        "winRateChange": -4.9,
-        "playRateChange": -0.2,
+        "metaShare": 1.6,
+        "games": 269,
+        "winRateChange": -3.8,
+        "playRateChange": -0.1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2131,12 +2131,12 @@
       "author": "Zivaness",
       "summary": "A Robin Hood damage deck, 70 cards. The leader starts you with Robin's Bow and pings an opposing character whenever you play a Robin Hood, and Robin Hood - Sneaky Sleuth gains lore for each opposing damaged character.",
       "stats": {
-        "winRate": 23.4,
+        "winRate": 23.7,
         "playRate": 2.5,
-        "metaShare": 4,
-        "games": 175,
-        "winRateChange": 2.7,
-        "playRateChange": -0.7,
+        "metaShare": 3.9,
+        "games": 177,
+        "winRateChange": 6.7,
+        "playRateChange": -0.8,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2228,6 +2228,113 @@
       ]
     },
     {
+      "name": "Darkwing Duck Detectives",
+      "coconut": {
+        "name": "Darkwing Duck & Launchpad - St. Canard's Finest",
+        "ink": "Sapphire",
+        "ability": "During your turn, whenever an opposing character is banished in a challenge, gain 1 lore. If they were a Villain character, gain 3 lore instead.",
+        "extraCopies": []
+      },
+      "inks": [
+        "Amber",
+        "Sapphire",
+        "Steel"
+      ],
+      "archetype": "Midrange",
+      "tier": 3,
+      "trend": "steady",
+      "source": "https://dreamborn.ink/decks/I3uYTGkGv7mfLZNUw5L5",
+      "author": "SnakeChips",
+      "summary": "A Detective challenge deck. The leader gains lore whenever an opposing character is banished in a challenge on your turn, and 3 lore if it was a Villain; The Thunderquack makes every opposing character a Villain.",
+      "stats": {
+        "winRate": 23.2,
+        "playRate": 3.6,
+        "metaShare": 3,
+        "games": 254,
+        "winRateChange": 0.4,
+        "playRateChange": 0.6,
+        "source": "duels.ink (leader)"
+      },
+      "strategy": {
+        "gamePlan": "The leader: during your turn, whenever an opposing character is banished in a challenge, gain 1 lore, or 3 lore if they were a Villain. The Thunderquack gives all opposing characters the Villain classification, so every challenge kill can be worth 3 lore.\n\nThe deck is almost all Detectives with Challenger, Resist and Support. Darkwing Duck & Launchpad - St. Canard's Finest (4 copies, Ward) gains 2 lore when it banishes a character in a challenge on your turn, and Robin Hood - Champion of Sherwood does the same. Nick Wilde - Persistent Investigator draws when your Detectives banish in challenges.\n\nJudy Hopps - Lead Detective gives Detectives Alert and Resist +2, and Chief Bogo - Calling the Shots gives your other characters the Detective classification. Challenge boosters like Donald Duck - Ghost Hunter and Imperial Bow help win fights, and The Sword of Hercules and Thebes - The Big Olive add lore for challenge banishes.",
+        "mulligan": "Keep cheap Detectives (Basil - Practiced Detective, Darkwing Duck - Crime Fighter, Nick Wilde - Sly Fox Sleuth) and The Thunderquack. Send back Chernabog and Raging Storm.",
+        "politics": "Challenging opponents makes you the aggressor, so aim challenges at the lore leader. Offer to remove a threat for a player who is behind to keep the table from ganging up on you. Ward on the leader character protects it.",
+        "keyCards": [
+          "Darkwing Duck & Launchpad - St. Canard's Finest",
+          "The Thunderquack",
+          "Robin Hood - Champion of Sherwood",
+          "Judy Hopps - Lead Detective",
+          "Nick Wilde - Persistent Investigator",
+          "The Sword of Hercules"
+        ],
+        "tips": [
+          "Get The Thunderquack into play before challenging so kills are worth 3 lore.",
+          "Challenge on your turn, since the leader only triggers during your turn.",
+          "Use Challenger boosts to win fights against bigger characters.",
+          "Protect Darkwing Duck & Launchpad so it can keep earning lore."
+        ]
+      },
+      "cards": [
+        "1 Darkwing Duck - Crime Fighter",
+        "1 Nick Wilde - Sly Fox Sleuth",
+        "1 Judy Hopps - Snowball Patrol",
+        "1 Darkwing Duck - Drake Mallard",
+        "1 Basil - Practiced Detective",
+        "1 Daisy Duck - Ghost Finder",
+        "1 Minnie Mouse - Ghost Hunter",
+        "1 Basil - Of Baker Street",
+        "1 Darkwing Duck - Shadowy Superhero",
+        "1 Judy Hopps - On the Case",
+        "1 Francine - Eyeing the Evidence",
+        "1 Basil - Tenacious Mouse",
+        "1 Darkwing Duck - Dashing Gadgeteer",
+        "1 Judy Hopps - Uncovering Clues",
+        "1 Donald Duck - Ghost Hunter",
+        "1 Basil - Perceptive Investigator",
+        "1 McHorn - Ice-Cold Officer",
+        "1 Darkwing Duck - Darkwarrior",
+        "1 Genie - Investigative Mind",
+        "1 Nick Wilde - Persistent Investigator",
+        "1 Donald Duck - Focused Flatfoot",
+        "1 Judy Hopps - Lead Detective",
+        "1 Daisy Duck - Paranormal Investigator",
+        "1 Clawhauser - Donut Detective",
+        "1 Basil - Great Mouse Detective",
+        "4 Darkwing Duck & Launchpad - St. Canard's Finest",
+        "1 Darkwing Duck - Cool Under Pressure",
+        "1 Detective's Badge",
+        "1 Chief Bogo - Calling the Shots",
+        "1 The Sword of Hercules",
+        "1 The Thunderquack",
+        "1 Pawpsicle",
+        "1 Doc - Bold Knight",
+        "1 Robin Hood - Desert Wanderer",
+        "1 Robin Hood - Beloved Outlaw",
+        "1 Robin Hood - Champion of Sherwood",
+        "1 Thebes - The Big Olive",
+        "1 Imperial Bow",
+        "1 Aurora - Dreaming Guardian",
+        "1 Inkrunner",
+        "1 Judy Hopps - Helpful Officer",
+        "1 Higgins - Undercover Officer",
+        "1 Nick Wilde - Providing Backup",
+        "1 Clawhauser - Safety Officer",
+        "1 Nick Wilde - Toy Drive Officer",
+        "1 Elisa Maza - Hardworking Detective",
+        "1 Judy Hopps - Always Vigilant",
+        "1 Goofy - Ghost Hunter",
+        "1 Fangmeyer - Icy Officer",
+        "1 Nick Wilde - Inquisitive Harbormaster",
+        "1 The Black Cauldron",
+        "1 Raging Storm",
+        "1 Judy Hopps - Day Camp Instructor",
+        "1 Mickey Mouse - Best in Town",
+        "1 Chernabog - Evildoer",
+        "1 Rapunzel - Gifted with Healing",
+        "1 Ohana Means Family"
+      ]
+    },
+    {
       "name": "Stitch Coconut",
       "coconut": {
         "name": "Stitch - Rock Star",
@@ -2247,12 +2354,12 @@
       "author": "luc_7792",
       "summary": "A wide cheap-character deck, 70 cards. The Stitch leader plays a character costing 2 or less for free once each turn, and 4 copies of Stitch - Rock Star turn those cheap characters into card draw.",
       "stats": {
-        "winRate": 22.8,
-        "playRate": 4.7,
+        "winRate": 22.6,
+        "playRate": 4.6,
         "metaShare": 5.3,
-        "games": 320,
-        "winRateChange": -6.4,
-        "playRateChange": 0.1,
+        "games": 323,
+        "winRateChange": -8.8,
+        "playRateChange": -0.2,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2344,113 +2451,6 @@
       ]
     },
     {
-      "name": "Darkwing Duck Detectives",
-      "coconut": {
-        "name": "Darkwing Duck & Launchpad - St. Canard's Finest",
-        "ink": "Sapphire",
-        "ability": "During your turn, whenever an opposing character is banished in a challenge, gain 1 lore. If they were a Villain character, gain 3 lore instead.",
-        "extraCopies": []
-      },
-      "inks": [
-        "Amber",
-        "Sapphire",
-        "Steel"
-      ],
-      "archetype": "Midrange",
-      "tier": 3,
-      "trend": "steady",
-      "source": "https://dreamborn.ink/decks/I3uYTGkGv7mfLZNUw5L5",
-      "author": "SnakeChips",
-      "summary": "A Detective challenge deck. The leader gains lore whenever an opposing character is banished in a challenge on your turn, and 3 lore if it was a Villain; The Thunderquack makes every opposing character a Villain.",
-      "stats": {
-        "winRate": 22.5,
-        "playRate": 3.6,
-        "metaShare": 3,
-        "games": 249,
-        "winRateChange": -2.9,
-        "playRateChange": 0.4,
-        "source": "duels.ink (leader)"
-      },
-      "strategy": {
-        "gamePlan": "The leader: during your turn, whenever an opposing character is banished in a challenge, gain 1 lore, or 3 lore if they were a Villain. The Thunderquack gives all opposing characters the Villain classification, so every challenge kill can be worth 3 lore.\n\nThe deck is almost all Detectives with Challenger, Resist and Support. Darkwing Duck & Launchpad - St. Canard's Finest (4 copies, Ward) gains 2 lore when it banishes a character in a challenge on your turn, and Robin Hood - Champion of Sherwood does the same. Nick Wilde - Persistent Investigator draws when your Detectives banish in challenges.\n\nJudy Hopps - Lead Detective gives Detectives Alert and Resist +2, and Chief Bogo - Calling the Shots gives your other characters the Detective classification. Challenge boosters like Donald Duck - Ghost Hunter and Imperial Bow help win fights, and The Sword of Hercules and Thebes - The Big Olive add lore for challenge banishes.",
-        "mulligan": "Keep cheap Detectives (Basil - Practiced Detective, Darkwing Duck - Crime Fighter, Nick Wilde - Sly Fox Sleuth) and The Thunderquack. Send back Chernabog and Raging Storm.",
-        "politics": "Challenging opponents makes you the aggressor, so aim challenges at the lore leader. Offer to remove a threat for a player who is behind to keep the table from ganging up on you. Ward on the leader character protects it.",
-        "keyCards": [
-          "Darkwing Duck & Launchpad - St. Canard's Finest",
-          "The Thunderquack",
-          "Robin Hood - Champion of Sherwood",
-          "Judy Hopps - Lead Detective",
-          "Nick Wilde - Persistent Investigator",
-          "The Sword of Hercules"
-        ],
-        "tips": [
-          "Get The Thunderquack into play before challenging so kills are worth 3 lore.",
-          "Challenge on your turn, since the leader only triggers during your turn.",
-          "Use Challenger boosts to win fights against bigger characters.",
-          "Protect Darkwing Duck & Launchpad so it can keep earning lore."
-        ]
-      },
-      "cards": [
-        "1 Darkwing Duck - Crime Fighter",
-        "1 Nick Wilde - Sly Fox Sleuth",
-        "1 Judy Hopps - Snowball Patrol",
-        "1 Darkwing Duck - Drake Mallard",
-        "1 Basil - Practiced Detective",
-        "1 Daisy Duck - Ghost Finder",
-        "1 Minnie Mouse - Ghost Hunter",
-        "1 Basil - Of Baker Street",
-        "1 Darkwing Duck - Shadowy Superhero",
-        "1 Judy Hopps - On the Case",
-        "1 Francine - Eyeing the Evidence",
-        "1 Basil - Tenacious Mouse",
-        "1 Darkwing Duck - Dashing Gadgeteer",
-        "1 Judy Hopps - Uncovering Clues",
-        "1 Donald Duck - Ghost Hunter",
-        "1 Basil - Perceptive Investigator",
-        "1 McHorn - Ice-Cold Officer",
-        "1 Darkwing Duck - Darkwarrior",
-        "1 Genie - Investigative Mind",
-        "1 Nick Wilde - Persistent Investigator",
-        "1 Donald Duck - Focused Flatfoot",
-        "1 Judy Hopps - Lead Detective",
-        "1 Daisy Duck - Paranormal Investigator",
-        "1 Clawhauser - Donut Detective",
-        "1 Basil - Great Mouse Detective",
-        "4 Darkwing Duck & Launchpad - St. Canard's Finest",
-        "1 Darkwing Duck - Cool Under Pressure",
-        "1 Detective's Badge",
-        "1 Chief Bogo - Calling the Shots",
-        "1 The Sword of Hercules",
-        "1 The Thunderquack",
-        "1 Pawpsicle",
-        "1 Doc - Bold Knight",
-        "1 Robin Hood - Desert Wanderer",
-        "1 Robin Hood - Beloved Outlaw",
-        "1 Robin Hood - Champion of Sherwood",
-        "1 Thebes - The Big Olive",
-        "1 Imperial Bow",
-        "1 Aurora - Dreaming Guardian",
-        "1 Inkrunner",
-        "1 Judy Hopps - Helpful Officer",
-        "1 Higgins - Undercover Officer",
-        "1 Nick Wilde - Providing Backup",
-        "1 Clawhauser - Safety Officer",
-        "1 Nick Wilde - Toy Drive Officer",
-        "1 Elisa Maza - Hardworking Detective",
-        "1 Judy Hopps - Always Vigilant",
-        "1 Goofy - Ghost Hunter",
-        "1 Fangmeyer - Icy Officer",
-        "1 Nick Wilde - Inquisitive Harbormaster",
-        "1 The Black Cauldron",
-        "1 Raging Storm",
-        "1 Judy Hopps - Day Camp Instructor",
-        "1 Mickey Mouse - Best in Town",
-        "1 Chernabog - Evildoer",
-        "1 Rapunzel - Gifted with Healing",
-        "1 Ohana Means Family"
-      ]
-    },
-    {
       "name": "John Silver Pirate Locations",
       "coconut": {
         "name": "John Silver - Greedy Treasure Seeker",
@@ -2471,11 +2471,11 @@
       "summary": "A widely liked community deck (147 likes). A location swarm where John Silver - Greedy Treasure Seeker gains Resist and lore for each location, and the leader can trade your hand for cards equal to a questing character's lore at a location.",
       "stats": {
         "winRate": 20.9,
-        "playRate": 2.6,
-        "metaShare": 4,
+        "playRate": 2.5,
+        "metaShare": 3.9,
         "games": 177,
-        "winRateChange": 8.7,
-        "playRateChange": 1.6,
+        "winRateChange": 6.8,
+        "playRateChange": 1.1,
         "source": "duels.ink (leader)"
       },
       "strategy": {
@@ -2583,7 +2583,7 @@
         "metaShare": 5.6,
         "games": 278,
         "winRateChange": 9.8,
-        "playRateChange": 0.4,
+        "playRateChange": 0.3,
         "source": "duels.ink (leader)"
       },
       "strategy": {
