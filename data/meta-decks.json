@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "notes": "",
   "overview": {
     "title": "The meta right now",
@@ -8,8 +8,8 @@
     "sourceUrl": "https://duels.ink/stats/core-bo1",
     "format": "Core BO1",
     "period": "Set 14 season",
-    "games": 1611476,
-    "summary": "Online stats, Core BO1, Set 14 season: 1,611,476 games by 18,220 players, averaging 10 turns (7m 16s); the player going first wins 57.03%. Most-played archetypes: Emerald/Steel Midrange (53.49% win rate), Amber/Sapphire Detectives (52.6% win rate), Amber/Emerald Circle of Life (51.79% win rate).",
+    "games": 1632570,
+    "summary": "Online stats, Core BO1, Set 14 season: 1,632,570 games by 18,297 players, averaging 10 turns (7m 16s); the player going first wins 57.04%. Most-played archetypes: Emerald/Steel Midrange (53.48% win rate), Amber/Sapphire Detectives (52.59% win rate), Amber/Emerald Circle of Life (51.77% win rate).",
     "trends": [
       "Full week of Dec 20 (Dec 20–26) vs the week of Dec 13:",
       "Rising: Amber/Amethyst Midrange, share +10.4 pts, 51.4% win rate this week.",
@@ -18,7 +18,7 @@
       "Falling: Amethyst/Ruby Midrange, share −2.5 pts, 50.82% win rate this week.",
       "Falling: Amber/Steel Rockstar Aggro, share −2.3 pts, 53.25% win rate this week.",
       "Falling: Amber/Emerald Aggro Songs, share −2.3 pts, 49.99% win rate this week.",
-      "Into Amber/Sapphire Detectives, the best online matchup is Amber/Amethyst Aggro (68.23%) and the worst is Amber/Ruby Boosties (29.18%)."
+      "Into Amber/Sapphire Detectives, the best online matchup is Amber/Amethyst Aggro (68.32%) and the worst is Amber/Ruby Boosties (29.39%)."
     ],
     "inkPairs": [
       {
@@ -26,9 +26,9 @@
           "Amber",
           "Emerald"
         ],
-        "playRate": 16.3,
-        "winRate": 51.03,
-        "games": 525481
+        "playRate": 16.32,
+        "winRate": 51.04,
+        "games": 532761
       },
       {
         "inks": [
@@ -37,79 +37,79 @@
         ],
         "playRate": 14.89,
         "winRate": 50.99,
-        "games": 479762
+        "games": 486086
       },
       {
         "inks": [
           "Emerald",
           "Steel"
         ],
-        "playRate": 11.64,
-        "winRate": 52.23,
-        "games": 375051
+        "playRate": 11.59,
+        "winRate": 52.21,
+        "games": 378332
       },
       {
         "inks": [
           "Amethyst",
           "Steel"
         ],
-        "playRate": 9.18,
+        "playRate": 9.19,
         "winRate": 50.41,
-        "games": 295938
+        "games": 300075
       },
       {
         "inks": [
           "Amber",
           "Amethyst"
         ],
-        "playRate": 8.92,
-        "winRate": 51.15,
-        "games": 287368
+        "playRate": 8.97,
+        "winRate": 51.16,
+        "games": 292993
       },
       {
         "inks": [
           "Amber",
           "Steel"
         ],
-        "playRate": 6.64,
-        "winRate": 51.52,
-        "games": 214022
+        "playRate": 6.63,
+        "winRate": 51.51,
+        "games": 216591
       },
       {
         "inks": [
           "Amethyst",
           "Ruby"
         ],
-        "playRate": 5.78,
+        "playRate": 5.75,
         "winRate": 49.67,
-        "games": 186385
+        "games": 187860
       },
       {
         "inks": [
           "Amethyst",
           "Emerald"
         ],
-        "playRate": 4.92,
-        "winRate": 48.99,
-        "games": 158479
+        "playRate": 4.91,
+        "winRate": 49,
+        "games": 160304
       },
       {
         "inks": [
           "Amber",
           "Ruby"
         ],
-        "playRate": 4.89,
-        "winRate": 46.14,
-        "games": 157763
+        "playRate": 4.88,
+        "winRate": 46.15,
+        "games": 159251
       },
       {
         "inks": [
           "Emerald",
           "Ruby"
         ],
-        "playRate": 4.73,
-        "winRate": 47.35,
-        "games": 152435
+        "playRate": 4.75,
+        "winRate": 47.36,
+        "games": 155204
       },
       {
         "inks": [
@@ -117,17 +117,17 @@
           "Sapphire"
         ],
         "playRate": 4.26,
-        "winRate": 47.87,
-        "games": 137364
+        "winRate": 47.86,
+        "games": 139015
       },
       {
         "inks": [
           "Sapphire",
           "Steel"
         ],
-        "playRate": 3.87,
-        "winRate": 47.67,
-        "games": 124729
+        "playRate": 3.88,
+        "winRate": 47.66,
+        "games": 126655
       },
       {
         "inks": [
@@ -135,17 +135,17 @@
           "Steel"
         ],
         "playRate": 1.73,
-        "winRate": 43.32,
-        "games": 55886
+        "winRate": 43.37,
+        "games": 56647
       },
       {
         "inks": [
           "Amethyst",
           "Sapphire"
         ],
-        "playRate": 1.35,
-        "winRate": 46.28,
-        "games": 43605
+        "playRate": 1.36,
+        "winRate": 46.31,
+        "games": 44333
       },
       {
         "inks": [
@@ -153,8 +153,8 @@
           "Sapphire"
         ],
         "playRate": 0.86,
-        "winRate": 40.25,
-        "games": 27670
+        "winRate": 40.28,
+        "games": 27980
       }
     ]
   },
@@ -169,13 +169,13 @@
     "source": "https://duels.ink/stats/core-bo1",
     "queue": "Core BO1",
     "season": "Set 14",
-    "fetchedAt": "2026-12-30T14:04:21-06:00",
+    "fetchedAt": "2026-12-31T14:03:51-06:00",
     "overview": {
-      "games": 1611476,
-      "players": 18220,
+      "games": 1632570,
+      "players": 18297,
       "avgTurns": 10,
       "avgGameLength": "7m 16s",
-      "goingFirstWinRate": 57.03
+      "goingFirstWinRate": 57.04
     },
     "colorPairs": [
       {
@@ -183,9 +183,9 @@
           "Amber",
           "Emerald"
         ],
-        "winRate": 51.03,
-        "games": 525481,
-        "metaShare": 16.3
+        "winRate": 51.04,
+        "games": 532761,
+        "metaShare": 16.32
       },
       {
         "inks": [
@@ -193,7 +193,7 @@
           "Sapphire"
         ],
         "winRate": 50.99,
-        "games": 479762,
+        "games": 486086,
         "metaShare": 14.89
       },
       {
@@ -201,9 +201,9 @@
           "Emerald",
           "Steel"
         ],
-        "winRate": 52.23,
-        "games": 375051,
-        "metaShare": 11.64
+        "winRate": 52.21,
+        "games": 378332,
+        "metaShare": 11.59
       },
       {
         "inks": [
@@ -211,26 +211,26 @@
           "Steel"
         ],
         "winRate": 50.41,
-        "games": 295938,
-        "metaShare": 9.18
+        "games": 300075,
+        "metaShare": 9.19
       },
       {
         "inks": [
           "Amber",
           "Amethyst"
         ],
-        "winRate": 51.15,
-        "games": 287368,
-        "metaShare": 8.92
+        "winRate": 51.16,
+        "games": 292993,
+        "metaShare": 8.97
       },
       {
         "inks": [
           "Amber",
           "Steel"
         ],
-        "winRate": 51.52,
-        "games": 214022,
-        "metaShare": 6.64
+        "winRate": 51.51,
+        "games": 216591,
+        "metaShare": 6.63
       },
       {
         "inks": [
@@ -238,43 +238,43 @@
           "Ruby"
         ],
         "winRate": 49.67,
-        "games": 186385,
-        "metaShare": 5.78
+        "games": 187860,
+        "metaShare": 5.75
       },
       {
         "inks": [
           "Amethyst",
           "Emerald"
         ],
-        "winRate": 48.99,
-        "games": 158479,
-        "metaShare": 4.92
+        "winRate": 49,
+        "games": 160304,
+        "metaShare": 4.91
       },
       {
         "inks": [
           "Amber",
           "Ruby"
         ],
-        "winRate": 46.14,
-        "games": 157763,
-        "metaShare": 4.89
+        "winRate": 46.15,
+        "games": 159251,
+        "metaShare": 4.88
       },
       {
         "inks": [
           "Emerald",
           "Ruby"
         ],
-        "winRate": 47.35,
-        "games": 152435,
-        "metaShare": 4.73
+        "winRate": 47.36,
+        "games": 155204,
+        "metaShare": 4.75
       },
       {
         "inks": [
           "Emerald",
           "Sapphire"
         ],
-        "winRate": 47.87,
-        "games": 137364,
+        "winRate": 47.86,
+        "games": 139015,
         "metaShare": 4.26
       },
       {
@@ -282,17 +282,17 @@
           "Sapphire",
           "Steel"
         ],
-        "winRate": 47.67,
-        "games": 124729,
-        "metaShare": 3.87
+        "winRate": 47.66,
+        "games": 126655,
+        "metaShare": 3.88
       },
       {
         "inks": [
           "Ruby",
           "Steel"
         ],
-        "winRate": 43.32,
-        "games": 55886,
+        "winRate": 43.37,
+        "games": 56647,
         "metaShare": 1.73
       },
       {
@@ -300,33 +300,33 @@
           "Amethyst",
           "Sapphire"
         ],
-        "winRate": 46.28,
-        "games": 43605,
-        "metaShare": 1.35
+        "winRate": 46.31,
+        "games": 44333,
+        "metaShare": 1.36
       },
       {
         "inks": [
           "Ruby",
           "Sapphire"
         ],
-        "winRate": 40.25,
-        "games": 27670,
+        "winRate": 40.28,
+        "games": 27980,
         "metaShare": 0.86
       },
       {
         "inks": [
           "Emerald"
         ],
-        "winRate": 39.52,
-        "games": 458,
+        "winRate": 39.41,
+        "games": 472,
         "metaShare": 0.01
       },
       {
         "inks": [
           "Amethyst"
         ],
-        "winRate": 38.83,
-        "games": 206,
+        "winRate": 39.57,
+        "games": 230,
         "metaShare": 0.01
       },
       {
@@ -341,8 +341,8 @@
         "inks": [
           "Steel"
         ],
-        "winRate": 41.82,
-        "games": 110,
+        "winRate": 41.44,
+        "games": 111,
         "metaShare": 0
       },
       {
@@ -379,9 +379,9 @@
           "Emerald",
           "Steel"
         ],
-        "decks": 21714,
-        "games": 327374,
-        "winRate": 53.49,
+        "decks": 21836,
+        "games": 329938,
+        "winRate": 53.48,
         "shareThisWeek": 12.99,
         "shareLastWeek": 12.2,
         "shareChange": 0.79
@@ -392,9 +392,9 @@
           "Amber",
           "Sapphire"
         ],
-        "decks": 19870,
-        "games": 303882,
-        "winRate": 52.6,
+        "decks": 20110,
+        "games": 308840,
+        "winRate": 52.59,
         "shareThisWeek": 20.8,
         "shareLastWeek": 20.81,
         "shareChange": -0.01
@@ -405,9 +405,9 @@
           "Amber",
           "Emerald"
         ],
-        "decks": 19313,
-        "games": 265109,
-        "winRate": 51.79,
+        "decks": 19502,
+        "games": 268107,
+        "winRate": 51.77,
         "shareThisWeek": 12.93,
         "shareLastWeek": 13.4,
         "shareChange": -0.47
@@ -418,8 +418,8 @@
           "Amethyst",
           "Steel"
         ],
-        "decks": 17643,
-        "games": 194892,
+        "decks": 17834,
+        "games": 197428,
         "winRate": 52.14,
         "shareThisWeek": 14.53,
         "shareLastWeek": 15.88,
@@ -431,25 +431,12 @@
           "Amber",
           "Emerald"
         ],
-        "decks": 7207,
-        "games": 135128,
-        "winRate": 52.71,
+        "decks": 7300,
+        "games": 137852,
+        "winRate": 52.72,
         "shareThisWeek": 12.43,
         "shareLastWeek": 12.05,
         "shareChange": 0.38
-      },
-      {
-        "name": "Amber/Sapphire Control",
-        "inks": [
-          "Amber",
-          "Sapphire"
-        ],
-        "decks": 10271,
-        "games": 130364,
-        "winRate": 49.11,
-        "shareThisWeek": 3.8,
-        "shareLastWeek": 4.67,
-        "shareChange": -0.87
       },
       {
         "name": "Amethyst/Ruby Midrange",
@@ -457,8 +444,8 @@
           "Amethyst",
           "Ruby"
         ],
-        "decks": 12358,
-        "games": 129806,
+        "decks": 12464,
+        "games": 130689,
         "winRate": 51.43,
         "shareThisWeek": 7.06,
         "shareLastWeek": 9.55,
@@ -470,12 +457,25 @@
           "Emerald",
           "Ruby"
         ],
-        "decks": 8970,
-        "games": 126759,
-        "winRate": 48.32,
+        "decks": 9073,
+        "games": 129297,
+        "winRate": 48.33,
         "shareThisWeek": 9.79,
         "shareLastWeek": 10.59,
         "shareChange": -0.8
+      },
+      {
+        "name": "Amber/Sapphire Control",
+        "inks": [
+          "Amber",
+          "Sapphire"
+        ],
+        "decks": 9977,
+        "games": 129119,
+        "winRate": 49.11,
+        "shareThisWeek": 3.8,
+        "shareLastWeek": 4.67,
+        "shareChange": -0.87
       },
       {
         "name": "Amber/Steel Rockstar Aggro",
@@ -483,9 +483,9 @@
           "Amber",
           "Steel"
         ],
-        "decks": 6291,
-        "games": 118681,
-        "winRate": 53.82,
+        "decks": 6378,
+        "games": 120262,
+        "winRate": 53.81,
         "shareThisWeek": 8.32,
         "shareLastWeek": 10.59,
         "shareChange": -2.28
@@ -496,8 +496,8 @@
           "Amethyst",
           "Emerald"
         ],
-        "decks": 9986,
-        "games": 111966,
+        "decks": 10136,
+        "games": 113428,
         "winRate": 50.12,
         "shareThisWeek": 7.39,
         "shareLastWeek": 7.19,
@@ -509,9 +509,9 @@
           "Amber",
           "Amethyst"
         ],
-        "decks": 9575,
-        "games": 107379,
-        "winRate": 51.64,
+        "decks": 9780,
+        "games": 110723,
+        "winRate": 51.63,
         "shareThisWeek": 17.88,
         "shareLastWeek": 7.52,
         "shareChange": 10.36
@@ -522,9 +522,9 @@
           "Emerald",
           "Sapphire"
         ],
-        "decks": 6276,
-        "games": 90476,
-        "winRate": 51.16,
+        "decks": 6345,
+        "games": 91380,
+        "winRate": 51.14,
         "shareThisWeek": 4.33,
         "shareLastWeek": 4.41,
         "shareChange": -0.07
@@ -535,9 +535,9 @@
           "Amber",
           "Amethyst"
         ],
-        "decks": 6160,
-        "games": 72564,
-        "winRate": 51.65,
+        "decks": 6183,
+        "games": 73501,
+        "winRate": 51.62,
         "shareThisWeek": 3.08,
         "shareLastWeek": 3.7,
         "shareChange": -0.63
@@ -548,12 +548,12 @@
           "Amber",
           "Ruby"
         ],
-        "decks": 5292,
-        "games": 68364,
-        "winRate": 48.03,
-        "shareThisWeek": 2.2,
+        "decks": 5373,
+        "games": 69126,
+        "winRate": 48.06,
+        "shareThisWeek": 2.47,
         "shareLastWeek": 2.89,
-        "shareChange": -0.69
+        "shareChange": -0.42
       },
       {
         "name": "Sapphire/Steel Big Ramp",
@@ -561,9 +561,9 @@
           "Sapphire",
           "Steel"
         ],
-        "decks": 3598,
-        "games": 57281,
-        "winRate": 49.98,
+        "decks": 3646,
+        "games": 58196,
+        "winRate": 49.96,
         "shareThisWeek": 4.4,
         "shareLastWeek": 5.22,
         "shareChange": -0.81
@@ -617,75 +617,75 @@
           "winRate": 49.99
         },
         {
-          "name": "Amethyst/Sapphire Midrange",
-          "shareChange": -1.62,
-          "winRate": 49.37
-        },
-        {
           "name": "Amethyst/Steel Midrange",
           "shareChange": -1.35,
           "winRate": 51.78
+        },
+        {
+          "name": "Amethyst/Sapphire Midrange",
+          "shareChange": -1.35,
+          "winRate": 50.51
         }
       ]
     },
     "topDeck": {
       "deck": "Amber/Sapphire Detectives",
       "name": "Amber/Sapphire Detectives",
-      "winRate": 52.6,
-      "games": 303882,
+      "winRate": 52.59,
+      "games": 308840,
       "minGames": 1000,
       "bestInto": [
         {
           "name": "Amber/Amethyst Aggro",
-          "winRate": 68.23,
-          "games": 3982
+          "winRate": 68.32,
+          "games": 4015
         },
         {
           "name": "Amber/Emerald Princess Aggro",
           "winRate": 67.93,
-          "games": 12880
+          "games": 13214
         },
         {
           "name": "Amber/Emerald Aggro Songs",
-          "winRate": 61.09,
-          "games": 5868
+          "winRate": 61.05,
+          "games": 5928
         },
         {
           "name": "Amber/Steel Rockstar Aggro",
-          "winRate": 58.86,
-          "games": 12280
+          "winRate": 58.87,
+          "games": 12446
         },
         {
           "name": "Emerald/Steel Midrange",
           "winRate": 56.95,
-          "games": 30022
+          "games": 30315
         }
       ],
       "worstInto": [
         {
           "name": "Amber/Ruby Boosties",
-          "winRate": 29.18,
-          "games": 1179
+          "winRate": 29.39,
+          "games": 1201
         },
         {
           "name": "Amber/Ruby",
-          "winRate": 32.17,
-          "games": 1371
+          "winRate": 32.18,
+          "games": 1383
         },
         {
           "name": "Emerald/Ruby Action Retro",
-          "winRate": 34.95,
-          "games": 13004
+          "winRate": 34.88,
+          "games": 13316
         },
         {
           "name": "Amber/Sapphire Control",
-          "winRate": 36.37,
-          "games": 2095
+          "winRate": 36.61,
+          "games": 2333
         },
         {
           "name": "Amber/Sapphire Control",
-          "winRate": 37.42,
-          "games": 10268
+          "winRate": 37.43,
+          "games": 10145
         }
       ]
     }
@@ -707,9 +707,9 @@
       "author": "Kurt Spice, DLC London Main Event 1 Winner",
       "summary": "31 top-cut slots (51 weighted) and 4 wins across the last 30 big Core events (Nov 21–Dec 20). DLC London Main Event 1 Winner (Kurt Spice). Core tournament stats: 13.2% meta share, 55% win rate, Tier 1, 1.15x conversion and 94 Top 8s. At DLC Tampa (final) it put two lists in the Top 8: Scott's \"Fetty GUUap\" 3rd (13-3-1, 29% Spicy) and Doug Rice's \"DougTectives\" Top 8 (13-3-0, 29% Spicy). A Judy Hopps and Nick Wilde Detective tribal midrange deck. Spicy rating: about 34-40% for this list; the Tampa Top 8 lists (Scott, Doug Rice) are 29%.",
       "stats": {
-        "winRate": 52.6,
-        "playRate": 9.43,
-        "games": 303882,
+        "winRate": 52.59,
+        "playRate": 9.46,
+        "games": 308840,
         "winRateChange": 0.1,
         "playRateChange": -0.01,
         "source": "duels.ink"
@@ -775,8 +775,8 @@
       "duelsInk": {
         "archetype": "Amber/Sapphire Detectives",
         "match": "exact",
-        "games": 303882,
-        "winRate": 52.6,
+        "games": 308840,
+        "winRate": 52.59,
         "vsPairBaseline": 1.17,
         "url": "https://duels.ink/stats/core-bo1"
       }
@@ -797,9 +797,9 @@
       "author": "Songs Liga fest, Top 4 at 2ª Final Circuito Liga Lorcana, Dec 13 2026 (player Thiago Sezotzki)",
       "summary": "23 top-cut slots (36 weighted) and 3 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 13.8% meta share, 56% win rate, Tier 1. At DLC Tampa (final), FPG_Casemind's Circle finished Top 8 (12-2-2) and Haymak3r's \"Phillip! In the Discard\" took Top 4 (13-3-1, 49% Spicy). A songs deck that sings cheap removal and card advantage, then closes with Circle of Life and big singers. Spicy rating: 45% for this Liga list; Haymak3r's Tampa Top 4 list is 49%. Note: this tournament list is registered at 61 cards.",
       "stats": {
-        "winRate": 51.79,
-        "playRate": 8.23,
-        "games": 265109,
+        "winRate": 51.77,
+        "playRate": 8.21,
+        "games": 268107,
         "winRateChange": 0.57,
         "playRateChange": -0.23,
         "source": "duels.ink"
@@ -863,9 +863,9 @@
       "duelsInk": {
         "archetype": "Amber/Emerald Circle of Life",
         "match": "exact",
-        "games": 265109,
-        "winRate": 51.79,
-        "vsPairBaseline": -0.02,
+        "games": 268107,
+        "winRate": 51.77,
+        "vsPairBaseline": -0.04,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -885,9 +885,9 @@
       "author": "Danilo Ribeiro (Sertralina), 1st at 2ª Final Circuito Liga Lorcana, Dec 13 2026 (111 players)",
       "summary": "21 top-cut slots (29 weighted) and 1 win across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 13.6% meta share, 54% win rate, Tier 1. At DLC Tampa (final), RSG Anatidae's Evasive list \"Touch\" finished Top 8 (12-2-2, 26% Spicy). Evasive and tricky characters race for lore while Steel removal and Strength of a Raging Fire clear the way. Spicy rating: 25% (a very mainstream build).",
       "stats": {
-        "winRate": 53.49,
-        "playRate": 10.16,
-        "games": 327374,
+        "winRate": 53.48,
+        "playRate": 10.1,
+        "games": 329938,
         "winRateChange": 0.92,
         "playRateChange": 0.4,
         "source": "duels.ink"
@@ -952,9 +952,9 @@
       "duelsInk": {
         "archetype": "Emerald/Steel Midrange",
         "match": "exact",
-        "games": 327374,
-        "winRate": 53.49,
-        "vsPairBaseline": 0.0,
+        "games": 329938,
+        "winRate": 53.48,
+        "vsPairBaseline": -0.0,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -974,10 +974,10 @@
       "author": "(Set 14) Y/P Rapunzel",
       "summary": "16 top-cut slots (27 weighted) and 3 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 5.5% meta share, 55% win rate, Tier 2. DLC Tampa winner: Jsho's \"YP DKP Special\" (15-2-1) won Main Event 1; coverage reports the champion piloted Amber/Amethyst (yellow/purple). (RL) doutor's \"Tampa YP\" also finished Top 8 (12-3-1, 41% Spicy). All characters: a fast Amber/Amethyst early game that hands off to Hades, Luisa Madrigal and Demona. Spicy rating: 43% for this list; the Tampa Top 8 list is 41%.",
       "stats": {
-        "winRate": 51.15,
-        "playRate": 8.92,
-        "games": 287368,
-        "winRateOnPlay": 60.61,
+        "winRate": 51.16,
+        "playRate": 8.97,
+        "games": 292993,
+        "winRateOnPlay": 60.64,
         "winRateChange": -0.16,
         "playRateChange": 4.43,
         "source": "duels.ink (Amber/Amethyst color pair, pair-level)"
@@ -1032,8 +1032,8 @@
       "duelsInk": {
         "archetype": "Amber/Amethyst",
         "match": "pair",
-        "games": 287368,
-        "winRate": 51.15,
+        "games": 292993,
+        "winRate": 51.16,
         "vsPairBaseline": null,
         "url": "https://duels.ink/stats/core-bo1",
         "note": "Pair-level only: no online archetype reliably matches this deck, so these are Amber/Amethyst color-pair stats."
@@ -1055,9 +1055,9 @@
       "author": "Aiden, 1st Place The Collector Store $5,000 CCQ, Dec 12 2026",
       "summary": "16 top-cut slots (26 weighted) and 4 wins across the last 30 big Core events (Nov 21–Dec 20). Spicy standout: 77% Spicy rating on this list, with Tampa Elinor/aggro lists rated 74-77%. This Amber/Emerald aggro list won The Collector Store $5,000 CCQ. Tournament stats list Amber/Emerald Aggro (4.1%) and Elinor (2.3%) separately, 6.4% combined, and Justin Nguyen's Elinor list \"GY Aggro\" finished 2nd at DLC Tampa (14-3-1). It floods the board with cheap characters and races to 20 lore.",
       "stats": {
-        "winRate": 52.71,
-        "playRate": 4.19,
-        "games": 135128,
+        "winRate": 52.72,
+        "playRate": 4.22,
+        "games": 137852,
         "winRateChange": -0.47,
         "playRateChange": 0.19,
         "source": "duels.ink"
@@ -1119,9 +1119,9 @@
       "duelsInk": {
         "archetype": "Amber/Emerald Princess Aggro",
         "match": "exact",
-        "games": 135128,
-        "winRate": 52.71,
-        "vsPairBaseline": 0.9,
+        "games": 137852,
+        "winRate": 52.72,
+        "vsPairBaseline": 0.91,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -1141,9 +1141,9 @@
       "author": "Leviathan Week 10 Meta Update",
       "summary": "19 top-cut slots (26 weighted) and 1 win across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 5.3% meta share, 55% win rate, Tier 2. Emerald/Ruby songs and actions control: only 24 characters, with 19 songs and 10 actions controlling the board until The Leviathan, Olaf and Prince Phillip close. Spicy rating: about 12-17%.",
       "stats": {
-        "winRate": 48.32,
-        "playRate": 3.93,
-        "games": 126759,
+        "winRate": 48.33,
+        "playRate": 3.96,
+        "games": 129297,
         "winRateChange": -0.7,
         "playRateChange": -0.4,
         "source": "duels.ink (Emerald/Ruby Action Retro, close match)"
@@ -1206,9 +1206,9 @@
       "duelsInk": {
         "archetype": "Emerald/Ruby Action Retro",
         "match": "close",
-        "games": 126759,
-        "winRate": 48.32,
-        "vsPairBaseline": -0.0,
+        "games": 129297,
+        "winRate": 48.33,
+        "vsPairBaseline": 0.0,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -1230,7 +1230,7 @@
       "stats": {
         "winRate": 50.12,
         "playRate": 3.47,
-        "games": 111966,
+        "games": 113428,
         "winRateChange": -1.06,
         "playRateChange": 0.1,
         "source": "duels.ink"
@@ -1294,7 +1294,7 @@
       "duelsInk": {
         "archetype": "Amethyst/Emerald Retro Device",
         "match": "exact",
-        "games": 111966,
+        "games": 113428,
         "winRate": 50.12,
         "vsPairBaseline": 0.18,
         "url": "https://duels.ink/stats/core-bo1"
@@ -1318,7 +1318,7 @@
       "stats": {
         "winRate": 52.14,
         "playRate": 6.05,
-        "games": 194892,
+        "games": 197428,
         "winRateChange": -0.02,
         "playRateChange": -0.68,
         "source": "duels.ink"
@@ -1382,7 +1382,7 @@
       "duelsInk": {
         "archetype": "Amethyst/Steel Midrange",
         "match": "exact",
-        "games": 194892,
+        "games": 197428,
         "winRate": 52.14,
         "vsPairBaseline": -0.0,
         "url": "https://duels.ink/stats/core-bo1"
@@ -1404,9 +1404,9 @@
       "author": "MichaelW788, Top 32 DLC Tampa Main Event",
       "summary": "11 top-cut slots (15 weighted) and 2 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 4.3% meta share, 46% win rate, Tier R. MichaelW788 made Top 32 at DLC Tampa (45% Spicy). A Lilo & Stitch aggro deck with 12 one-drops and 26 two-drops that shifts into Lilo & Stitch - Fun-Loving Friends. Spicy rating: 45%.",
       "stats": {
-        "winRate": 53.82,
+        "winRate": 53.81,
         "playRate": 3.68,
-        "games": 118681,
+        "games": 120262,
         "winRateChange": 0.52,
         "playRateChange": -1.14,
         "source": "duels.ink"
@@ -1464,9 +1464,9 @@
       "duelsInk": {
         "archetype": "Amber/Steel Rockstar Aggro",
         "match": "exact",
-        "games": 118681,
-        "winRate": 53.82,
-        "vsPairBaseline": 1.11,
+        "games": 120262,
+        "winRate": 53.81,
+        "vsPairBaseline": 1.13,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -1488,7 +1488,7 @@
       "stats": {
         "winRate": 49.6,
         "playRate": 1.62,
-        "games": 52273,
+        "games": 52834,
         "winRateChange": 0.54,
         "playRateChange": -1.14,
         "source": "duels.ink"
@@ -1550,7 +1550,7 @@
       "duelsInk": {
         "archetype": "Amber/Emerald Aggro Songs",
         "match": "exact",
-        "games": 52273,
+        "games": 52834,
         "winRate": 49.6,
         "vsPairBaseline": -2.21,
         "url": "https://duels.ink/stats/core-bo1"
@@ -1573,8 +1573,8 @@
       "summary": "8 top-cut slots (11 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 4.3% meta share, 49% win rate, Tier 3; the most popular Red/Purple variant. Efficient characters and Demona, Hades and Mulan close games. Spicy rating: 35%.",
       "stats": {
         "winRate": 51.43,
-        "playRate": 4.03,
-        "games": 129806,
+        "playRate": 4.0,
+        "games": 130689,
         "winRateChange": -0.14,
         "playRateChange": -1.25,
         "source": "duels.ink"
@@ -1633,7 +1633,7 @@
       "duelsInk": {
         "archetype": "Amethyst/Ruby Midrange",
         "match": "exact",
-        "games": 129806,
+        "games": 130689,
         "winRate": 51.43,
         "vsPairBaseline": 0.0,
         "url": "https://duels.ink/stats/core-bo1"
@@ -1655,9 +1655,9 @@
       "author": "Tournament list \"a t songs lives\" (DLC Tampa Main Event lists)",
       "summary": "2 top-cut slots (4 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20); 2nd at Desert Valley Showdown CCQ. Core tournament stats: 0.9% meta share, 43% win rate, Tier R. Rated 67% Spicy at DLC Tampa. A Steelsong deck: singers like Angel - Siren Singer, Gazelle - Pop Diva and Ursula - Vanessa sing 18 songs, with Aurora - Delightful Musician and Ariel - Ethereal Voice rewarding songs. Spicy rating: 67%.",
       "stats": {
-        "winRate": 50.17,
-        "playRate": 1.61,
-        "games": 51903,
+        "winRate": 50.16,
+        "playRate": 1.66,
+        "games": 54094,
         "winRateChange": -2.36,
         "playRateChange": 0.09,
         "source": "duels.ink"
@@ -1715,9 +1715,9 @@
       "duelsInk": {
         "archetype": "Amber/Steel Lilo & Stitch Songs",
         "match": "exact",
-        "games": 51903,
-        "winRate": 50.17,
-        "vsPairBaseline": -2.54,
+        "games": 54094,
+        "winRate": 50.16,
+        "vsPairBaseline": -2.52,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -1737,9 +1737,9 @@
       "author": "Tournament list \"sapphire steel\" (DLC Tampa Main Event lists)",
       "summary": "2 top-cut slots (3 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 1.5% meta share, 44% win rate, Tier R. Rated 40% Spicy at DLC Tampa. A Darkwing Duck and Steel removal midrange deck with Merida - Formidable Archer and Three Arrows, Goliath, Tinker Bell - Giant Fairy and Darkwing Duck & Launchpad. Note: this list is registered at 62 cards. Spicy rating: 40%.",
       "stats": {
-        "winRate": 49.98,
+        "winRate": 49.96,
         "playRate": 1.78,
-        "games": 57281,
+        "games": 58196,
         "winRateChange": -1.8,
         "playRateChange": -0.41,
         "source": "duels.ink (Sapphire/Steel Big Ramp, close match)"
@@ -1801,9 +1801,9 @@
       "duelsInk": {
         "archetype": "Sapphire/Steel Big Ramp",
         "match": "close",
-        "games": 57281,
-        "winRate": 49.98,
-        "vsPairBaseline": 1.11,
+        "games": 58196,
+        "winRate": 49.96,
+        "vsPairBaseline": 1.1,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -1823,9 +1823,9 @@
       "author": "Tournament list \"malicious mouse and scary\" (DLC Tampa Main Event lists)",
       "summary": "1 top-cut slot (2 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 2.6% meta share, 41% win rate, Tier R. Rated 53% Spicy at DLC Tampa. A Mickey and Minnie midrange deck whose payoff is Mickey Mouse & Minnie Mouse - Adventuring Duo (5 lore), with songs, Milo Thatch and Prince Phillip - Vanquisher of Foes. Spicy rating: 53%.",
       "stats": {
-        "winRate": 51.16,
-        "playRate": 2.81,
-        "games": 90476,
+        "winRate": 51.14,
+        "playRate": 2.8,
+        "games": 91380,
         "winRateChange": 0.03,
         "playRateChange": -0.04,
         "source": "duels.ink (Emerald/Sapphire Mouse House, close match)"
@@ -1883,8 +1883,8 @@
       "duelsInk": {
         "archetype": "Emerald/Sapphire Mouse House",
         "match": "close",
-        "games": 90476,
-        "winRate": 51.16,
+        "games": 91380,
+        "winRate": 51.14,
         "vsPairBaseline": -0.0,
         "url": "https://duels.ink/stats/core-bo1"
       }
@@ -1905,9 +1905,9 @@
       "author": "Tournament list \"mel\" (DLC Tampa Main Event lists)",
       "summary": "1 top-cut slot (2 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20); Top 4 at 83% Spicy. Spicy standout: 84% Spicy at DLC Tampa. Core tournament stats: 1.1% meta share, 42% win rate, Tier 3. An all-character Amber/Amethyst swarm with 23 one-drops and 19 two-drops, built around the Pocahontas cards and cost reduction. Spicy rating: 84%.",
       "stats": {
-        "winRate": 52.48,
+        "winRate": 52.5,
         "playRate": 1.25,
-        "games": 40441,
+        "games": 40735,
         "winRateChange": -1.3,
         "playRateChange": -0.06,
         "source": "duels.ink"
@@ -1965,9 +1965,9 @@
       "duelsInk": {
         "archetype": "Amber/Amethyst Aggro",
         "match": "exact",
-        "games": 40441,
-        "winRate": 52.48,
-        "vsPairBaseline": 0.65,
+        "games": 40735,
+        "winRate": 52.5,
+        "vsPairBaseline": 0.68,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -1988,8 +1988,8 @@
       "summary": "1 top-cut slot (1 weighted) and 1 win across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 3.5% meta share, 42% win rate, Tier R. Rated 71% Spicy at DLC Tampa. A Princess ramp deck: Aurora - Holding Court, Hamm - Piggy Bank and Belle - Snowfield Strategist accelerate into 7- and 8-cost threats like Cinderella - Unintentional Icon, Hades - Infernal Schemer, Stitch - Carefree Surfer and Minnie Mouse - Urban Visionary. Spicy rating: 71%.",
       "stats": {
         "winRate": 49.11,
-        "playRate": 4.04,
-        "games": 130364,
+        "playRate": 3.95,
+        "games": 129119,
         "winRateChange": 2.94,
         "playRateChange": -0.43,
         "source": "duels.ink (Amber/Sapphire Control, close match)"
@@ -2042,9 +2042,9 @@
       "duelsInk": {
         "archetype": "Amber/Sapphire Control",
         "match": "close",
-        "games": 130364,
+        "games": 129119,
         "winRate": 49.11,
-        "vsPairBaseline": -2.32,
+        "vsPairBaseline": -2.31,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -2064,9 +2064,9 @@
       "author": "Tournament list \"yerple remember\" (DLC Tampa Main Event lists)",
       "summary": "1 top-cut slot (1 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 2.1% meta share, 53% win rate, Tier 3, 1.08x conversion and 17 Top 8s. An Amber/Amethyst midrange deck built around Merida - Wisp Conjurer drawing cards, with Junior Woodchuck Guidebook, Remember Me and Demona - Scourge of the Wyvern Clan for the late game. No Spicy rating was captured for this list.",
       "stats": {
-        "winRate": 51.65,
+        "winRate": 51.62,
         "playRate": 2.25,
-        "games": 72564,
+        "games": 73501,
         "winRateChange": 0.19,
         "playRateChange": -0.32,
         "source": "duels.ink"
@@ -2125,9 +2125,9 @@
       "duelsInk": {
         "archetype": "Amber/Amethyst Remember Merida",
         "match": "exact",
-        "games": 72564,
-        "winRate": 51.65,
-        "vsPairBaseline": -0.18,
+        "games": 73501,
+        "winRate": 51.62,
+        "vsPairBaseline": -0.2,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -2149,7 +2149,7 @@
       "stats": {
         "winRate": 52.14,
         "playRate": 6.05,
-        "games": 194892,
+        "games": 197428,
         "winRateChange": -0.02,
         "playRateChange": -0.68,
         "source": "duels.ink (Amethyst/Steel Midrange, shared pool)"
@@ -2207,7 +2207,7 @@
       "duelsInk": {
         "archetype": "Amethyst/Steel Midrange",
         "match": "close",
-        "games": 194892,
+        "games": 197428,
         "winRate": 52.14,
         "vsPairBaseline": -0.0,
         "url": "https://duels.ink/stats/core-bo1",
@@ -2230,11 +2230,11 @@
       "author": "Mana Kale, Top 128 DLC Tampa Main Event (8-2-2)",
       "summary": "0 top-cut slots (0 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20). Core tournament stats: 1.6% meta share, 53% win rate, Tier 3, 1.11x conversion. Mana Kale went 8-2-2 for Top 128 at DLC Tampa (62% Spicy). Only 21 characters: 31 actions and 8 items fill the discard so Olaf - Snowman of Action comes down cheap and drains 2 lore. Spicy rating: 62%.",
       "stats": {
-        "winRate": 48.03,
+        "winRate": 48.06,
         "playRate": 2.12,
-        "games": 68364,
-        "winRateChange": -1.58,
-        "playRateChange": -0.34,
+        "games": 69126,
+        "winRateChange": -0.64,
+        "playRateChange": -0.21,
         "source": "duels.ink"
       },
       "strategy": {
@@ -2292,9 +2292,9 @@
       "duelsInk": {
         "archetype": "Amber/Ruby Candle Control",
         "match": "exact",
-        "games": 68364,
-        "winRate": 48.03,
-        "vsPairBaseline": 0.04,
+        "games": 69126,
+        "winRate": 48.06,
+        "vsPairBaseline": 0.05,
         "url": "https://duels.ink/stats/core-bo1"
       }
     },
@@ -2313,10 +2313,10 @@
       "author": "Getyourgameon!, Top 64 DLC Tampa Main Event",
       "summary": "0 top-cut slots (0 weighted) and 0 wins across the last 30 big Core events (Nov 21–Dec 20); kept as the spicy pick. Standout spicy pick: 92% Spicy at DLC Tampa, where Getyourgameon! made Top 64. A songs-and-ping combo deck built on Merida - Formidable Archer, Paradise Falls - Exotic Destination and Touch the Sky. Spicy rating: 92%.",
       "stats": {
-        "winRate": 52.23,
-        "playRate": 11.64,
-        "games": 375051,
-        "winRateOnPlay": 60.09,
+        "winRate": 52.21,
+        "playRate": 11.59,
+        "games": 378332,
+        "winRateOnPlay": 60.08,
         "winRateChange": 0.73,
         "playRateChange": 0.85,
         "source": "duels.ink (Emerald/Steel color pair, pair-level)"
@@ -2376,8 +2376,8 @@
       "duelsInk": {
         "archetype": "Emerald/Steel",
         "match": "pair",
-        "games": 375051,
-        "winRate": 52.23,
+        "games": 378332,
+        "winRate": 52.21,
         "vsPairBaseline": null,
         "url": "https://duels.ink/stats/core-bo1",
         "note": "Pair-level only: no online archetype reliably matches this deck, so these are Emerald/Steel color-pair stats."
@@ -2397,11 +2397,11 @@
       "archetype": "Midrange",
       "source": "https://duels.ink/decks/01a10d85-55f6-7286-969c-f74e7799437a",
       "author": "Lord Enzo",
-      "summary": "Community deck \"Gargoyle Party Set 14 Yurple\" by Lord Enzo: 5 likes, 65 copies. Online stats map it to Amber/Amethyst Midrange (51.64% win rate over 107,379 games, 3.33% play rate), and it shares only 28% of its cards with Amber/Amethyst Midrange. The list is 61 cards. This list itself is 49.4% over 358 games.",
+      "summary": "Community deck \"Gargoyle Party Set 14 Yurple\" by Lord Enzo: 5 likes, 66 copies. Online stats map it to Amber/Amethyst Midrange (51.63% win rate over 110,723 games, 3.39% play rate), and it shares only 18% of its cards with Amber/Amethyst Midrange. The list is 61 cards. This list itself is 49.1% over 377 games.",
       "stats": {
-        "winRate": 51.64,
-        "playRate": 3.33,
-        "games": 107379,
+        "winRate": 51.63,
+        "playRate": 3.39,
+        "games": 110723,
         "winRateChange": -0.74,
         "playRateChange": 5.18,
         "source": "duels.ink"
@@ -2460,21 +2460,21 @@
       ],
       "community": {
         "likes": 5,
-        "copies": 65,
+        "copies": 66,
         "lists": [
           "Most Liked"
         ],
-        "deckWinRate": 49.4,
-        "deckGames": 358
+        "deckWinRate": 49.1,
+        "deckGames": 377
       },
       "duelsInk": {
         "archetype": "Amber/Amethyst Midrange",
         "match": "exact",
-        "games": 107379,
-        "winRate": 51.64,
+        "games": 110723,
+        "winRate": 51.63,
         "vsPairBaseline": -0.19,
         "url": "https://duels.ink/stats/core-bo1",
-        "note": "95.1% card overlap with the Amber/Amethyst Midrange cluster. This list itself is 49.4% over 358 games."
+        "note": "95.1% card overlap with the Amber/Amethyst Midrange cluster. This list itself is 49.1% over 377 games."
       }
     },
     {
@@ -2489,11 +2489,11 @@
       "archetype": "Midrange",
       "source": "https://duels.ink/decks/01a0d2f8-fa32-7f5c-b845-53c0d51578a2",
       "author": "precision creator",
-      "summary": "Community deck \"Robotic Inkdrop industries\" by precision creator: 6 likes, 202 copies. A Sapphire/Steel deck that shifts through Omnidroids, builds ink drops through challenges, and reuses Robots with Syndrome - Out for Revenge. The deck does not share its own stats, and no online archetype matches it (best overlap 15%), so the online numbers shown are for all Sapphire/Steel decks.",
+      "summary": "Community deck \"Robotic Inkdrop industries\" by precision creator: 6 likes, 203 copies. A Sapphire/Steel deck that shifts through Omnidroids, builds ink drops through challenges, and reuses Robots with Syndrome - Out for Revenge. The deck does not share its own stats, and no online archetype matches it (best overlap 15%), so the online numbers shown are for all Sapphire/Steel decks.",
       "stats": {
-        "winRate": 47.67,
-        "playRate": 3.87,
-        "games": 124729,
+        "winRate": 47.66,
+        "playRate": 3.88,
+        "games": 126655,
         "source": "duels.ink (Sapphire/Steel color pair, pair-level; this deck shares no stats and has no archetype match)"
       },
       "strategy": {
@@ -2553,7 +2553,7 @@
       ],
       "community": {
         "likes": 6,
-        "copies": 202,
+        "copies": 203,
         "lists": [
           "Trending",
           "Most Liked"
@@ -2562,8 +2562,8 @@
       "duelsInk": {
         "archetype": "Sapphire/Steel",
         "match": "pair",
-        "games": 124729,
-        "winRate": 47.67,
+        "games": 126655,
+        "winRate": 47.66,
         "vsPairBaseline": null,
         "url": "https://duels.ink/stats/core-bo1",
         "note": "Pair-level only: this deck shares no stats of its own, and no online archetype matches it (closest is Sapphire/Steel Ariel Songs at 15% overlap), so these are Sapphire/Steel color-pair stats."
@@ -2581,11 +2581,11 @@
       "archetype": "Midrange",
       "source": "https://duels.ink/decks/01a0d200-0a37-7917-b767-c8ef29113139",
       "author": "precision creator",
-      "summary": "Community deck \"Villians\" by precision creator: 11 likes, 254 copies. An Amethyst/Steel Villains deck built on Maleficent, Diablo and ink drops, closing with Maleficent & Diablo - Evil Incarnate and Madam Mim - Resourceful Trickster. The deck does not share its own stats, and no online archetype matches it (best overlap 30%), so the online numbers shown are for all Amethyst/Steel decks.",
+      "summary": "Community deck \"Villians\" by precision creator: 11 likes, 256 copies. An Amethyst/Steel Villains deck built on Maleficent, Diablo and ink drops, closing with Maleficent & Diablo - Evil Incarnate and Madam Mim - Resourceful Trickster. The deck does not share its own stats, and no online archetype matches it (best overlap 30%), so the online numbers shown are for all Amethyst/Steel decks.",
       "stats": {
         "winRate": 50.41,
-        "playRate": 9.18,
-        "games": 295938,
+        "playRate": 9.19,
+        "games": 300075,
         "source": "duels.ink (Amethyst/Steel color pair, pair-level; this deck shares no stats and has no archetype match)"
       },
       "strategy": {
@@ -2638,7 +2638,7 @@
       ],
       "community": {
         "likes": 11,
-        "copies": 254,
+        "copies": 256,
         "lists": [
           "Trending",
           "Most Liked"
@@ -2647,7 +2647,7 @@
       "duelsInk": {
         "archetype": "Amethyst/Steel",
         "match": "pair",
-        "games": 295938,
+        "games": 300075,
         "winRate": 50.41,
         "vsPairBaseline": null,
         "url": "https://duels.ink/stats/core-bo1",
@@ -2666,12 +2666,12 @@
       "archetype": "Midrange",
       "source": "https://duels.ink/decks/01a17911-0a4d-7c47-b6ce-fda84b2f37e5",
       "author": "Soitsu",
-      "summary": "Community deck \"Medieval Mayhem\" by Soitsu: 1 like, 131 copies. An Amethyst/Steel Arthur and Merida deck that uses locations, ink drops and damage actions. This list is 50.5% over 1,474 games (55.5% on the play, 44.8% on the draw). No online archetype matches it (best overlap 15%), so the stats shown are this list's own.",
+      "summary": "Community deck \"Medieval Mayhem\" by Soitsu: 2 likes, 133 copies. An Amethyst/Steel Arthur and Merida deck that uses locations, ink drops and damage actions. This list is 50.1% over 1,503 games (55.3% on the play, 44.3% on the draw). No online archetype matches it (best overlap 20%), so the stats shown are this list's own.",
       "stats": {
-        "winRate": 50.5,
-        "games": 1474,
-        "winRateOnPlay": 55.5,
-        "winRateOnDraw": 44.8,
+        "winRate": 50.1,
+        "games": 1503,
+        "winRateOnPlay": 55.3,
+        "winRateOnDraw": 44.3,
         "source": "duels.ink (this deck's own shared stats; no archetype match)"
       },
       "strategy": {
@@ -2696,12 +2696,12 @@
           {
             "vs": "Sapphire/Steel Princesses",
             "outlook": "unfavored",
-            "note": "The deck's own shared stats show 27.6% over 58 games against Sapphire/Steel decks."
+            "note": "The deck's own shared stats show 28.8% over 59 games against Sapphire/Steel decks."
           },
           {
             "vs": "Emerald/Steel Evasive",
             "outlook": "even",
-            "note": "The deck's own shared stats show 59.4% over 143 games against Emerald/Steel decks. Windstorm deals extra damage to opposing Evasive characters."
+            "note": "The deck's own shared stats show 58.5% over 147 games against Emerald/Steel decks. Windstorm deals extra damage to opposing Evasive characters."
           }
         ]
       },
@@ -2731,22 +2731,22 @@
         "4 Arthur - Jousting Knight"
       ],
       "community": {
-        "likes": 1,
-        "copies": 131,
+        "likes": 2,
+        "copies": 133,
         "lists": [
           "Trending"
         ],
-        "deckWinRate": 50.5,
-        "deckGames": 1474
+        "deckWinRate": 50.1,
+        "deckGames": 1503
       },
       "duelsInk": {
         "archetype": "Amethyst/Steel Arthur & Merida (this list)",
         "match": "deck",
-        "games": 1474,
-        "winRate": 50.5,
+        "games": 1503,
+        "winRate": 50.1,
         "vsPairBaseline": null,
         "url": "https://duels.ink/decks/01a17911-0a4d-7c47-b6ce-fda84b2f37e5",
-        "note": "No online archetype matches this list (closest is Amethyst/Steel Midrange at 15% overlap), so these are the deck's own shared stats."
+        "note": "No online archetype matches this list (closest is Amethyst/Steel Midrange at 20% overlap), so these are the deck's own shared stats."
       }
     }
   ]
