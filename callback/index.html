@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Tesla login complete</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; background: #fff; color: #111; }
+textarea { box-sizing: border-box; width: 100%; min-height: 9rem; padding: .75rem; font: 1rem monospace; overflow-wrap: anywhere; }
+button { margin-top: .75rem; padding: .6rem 1.2rem; font-size: 1rem; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Tesla login complete</h1>
+<p>Tesla login complete. Copy this page's full URL and paste it back to Tesla Bot.</p>
+<label for="url">Full URL</label>
+<textarea id="url" readonly spellcheck="false"></textarea><br>
+<button id="copy" type="button">Copy URL</button>
+<p id="status" role="status"></p>
+<script>
+(() => {
+  const box = document.getElementById("url");
+  const button = document.getElementById("copy");
+  const status = document.getElementById("status");
+  box.value = window.location.href;
+  box.addEventListener("click", () => box.select());
+  const selectAll = () => {
+    box.focus();
+    box.select();
+    box.setSelectionRange(0, box.value.length);
+  };
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(box.value);
+      status.textContent = "Copied.";
+    } catch {
+      selectAll();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch {}
+      status.textContent = ok ? "Copied." : "URL selected. Copy it manually.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
